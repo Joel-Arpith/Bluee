@@ -1,0 +1,2042 @@
+[
+  {
+    "name": "A. LIQUIDITY CONCEPTS \u2192 ATOMIC TOPI.txt",
+    "path": "files\\A. LIQUIDITY CONCEPTS \u2192 ATOMIC TOPI.txt",
+    "type": "txt"
+  },
+  {
+    "name": "all_files.txt",
+    "path": "files\\all_files.txt",
+    "type": "txt"
+  },
+  {
+    "name": "README_LIQUIDITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\README_LIQUIDITY.md",
+    "type": "md"
+  },
+  {
+    "name": "DERIVED_LIQUIDITY_LOCATIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\DERIVED_LIQUIDITY_LOCATIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "EQUAL_HIGHS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\EQUAL_HIGHS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "EQUAL_LOWS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\EQUAL_LOWS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_EQH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\LIQUIDITY_OBSERVATIONS_EQH.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_EQUAL_LOWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\LIQUIDITY_OBSERVATIONS_EQUAL_LOWS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_LIQUIDITY_CONTEXTS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\STRUCTURAL_LIQUIDITY_CONTEXTS.md",
+    "type": "md"
+  },
+  {
+    "name": "TIME_ANCHORED_LIQUIDITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A1_Liquidity_Location\\TIME_ANCHORED_LIQUIDITY.md",
+    "type": "md"
+  },
+  {
+    "name": "BODY_WICK_SWEEPS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\BODY_WICK_SWEEPS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_BODY_WICK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_BODY_WICK.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_MULTI_CANDLE_GRIND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_MULTI_CANDLE_GRIND.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_SINGLE_CANDLE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_SINGLE_CANDLE.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_STOP_RUN_NO_DISPLACEMENT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_STOP_RUN_NO_DISPLACEMENT.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_STOP_RUN_WITH_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_STOP_RUN_WITH_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_WICK_ONLY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\LIQUIDITY_OBSERVATIONS_WICK_ONLY.md",
+    "type": "md"
+  },
+  {
+    "name": "MULTI_CANDLE_GRIND_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\MULTI_CANDLE_GRIND_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "SINGLE_CANDLE_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\SINGLE_CANDLE_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "STOP_RUN_EXPANSION_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\STOP_RUN_EXPANSION_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "STOP_RUN_NO_DISPLACEMENT_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\STOP_RUN_NO_DISPLACEMENT_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "WICK_ONLY_SWEEPS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A2_Liquidity_Collection\\WICK_ONLY_SWEEPS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "CHOP_AFTER_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\CHOP_AFTER_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTINUATION_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\CONTINUATION_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "DELAYED_REVERSAL_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\DELAYED_REVERSAL_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "FAKE_REVERSAL_CONTINUATION_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\FAKE_REVERSAL_CONTINUATION_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "IMMEDIATE_REVERSAL_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\IMMEDIATE_REVERSAL_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_CHOP_AFTER_LIQUIDITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\LIQUIDITY_OBSERVATIONS_CHOP_AFTER_LIQUIDITY.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_CONTINUATION_AFTER_SWEEP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\LIQUIDITY_OBSERVATIONS_CONTINUATION_AFTER_SWEEP.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_DELAYED_REVERSAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\LIQUIDITY_OBSERVATIONS_DELAYED_REVERSAL.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_FAKE_REVERSAL_CONTINUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\LIQUIDITY_OBSERVATIONS_FAKE_REVERSAL_CONTINUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_IMMEDIATE_REVERSAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A3_Post_Liquidity_Behavior\\LIQUIDITY_OBSERVATIONS_IMMEDIATE_REVERSAL.md",
+    "type": "md"
+  },
+  {
+    "name": "ASYMMETRIC_HUNTS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\ASYMMETRIC_HUNTS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "BUY_SIDE_LIQUIDITY_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\BUY_SIDE_LIQUIDITY_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "DUAL_SIDE_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\DUAL_SIDE_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_ASYMMETRIC_HUNTS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\LIQUIDITY_OBSERVATIONS_ASYMMETRIC_HUNTS.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_BUY_SIDE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\LIQUIDITY_OBSERVATIONS_BUY_SIDE.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_DUAL_SIDE_SWEEPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\LIQUIDITY_OBSERVATIONS_DUAL_SIDE_SWEEPS.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_OBSERVATIONS_SELL_SIDE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\LIQUIDITY_OBSERVATIONS_SELL_SIDE.md",
+    "type": "md"
+  },
+  {
+    "name": "SELL_SIDE_LIQUIDITY_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A4_Buy_vs_Sell_Side\\SELL_SIDE_LIQUIDITY_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "COMPRESSION_BEFORE_SWEEP_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\COMPRESSION_BEFORE_SWEEP_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "COUNTER_HTF_SWEEP_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\COUNTER_HTF_SWEEP_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "EQUAL_WICK_CLUSTERS_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\EQUAL_WICK_CLUSTERS_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_asymmetric_hunts.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_asymmetric_hunts.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_body_wick_sweeps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_body_wick_sweeps.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_buyside_liquidity.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_buyside_liquidity.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_chop_after_grab.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_chop_after_grab.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_compression.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_compression.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_continuation_sweeps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_continuation_sweeps.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_delayed_reversal.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_delayed_reversal.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_dual_sweeps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_dual_sweeps.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_equal_highs.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_equal_highs.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_equal_lows.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_equal_lows.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_expansion_sweeps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_expansion_sweeps.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_fake_reversals.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_fake_reversals.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_immediate_reversal.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_immediate_reversal.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_liquidity_ladders.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_liquidity_ladders.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_lower_wicks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_lower_wicks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_low_volatility.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_low_volatility.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_multi_candle.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_multi_candle.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_news_liquidity.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_news_liquidity.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_no_displacement.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_no_displacement.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_sellside_liquidity.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_sellside_liquidity.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_single_candle.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_single_candle.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_sweep_reversal.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_sweep_reversal.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_upper_wicks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_upper_wicks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_wick_clusters.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_wick_clusters.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_wick_sweeps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_wick_sweeps.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_wrong_session.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\failed_wrong_session.md",
+    "type": "md"
+  },
+  {
+    "name": "HTF_BIAS_FAILURE_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\HTF_BIAS_FAILURE_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_DISABLE_LOW_VOLATILITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LIQUIDITY_DISABLE_LOW_VOLATILITY.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_DISABLE_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LIQUIDITY_DISABLE_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_DISABLE_SWEEP_NO_REVERSAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LIQUIDITY_DISABLE_SWEEP_NO_REVERSAL.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_DISABLE_WRONG_SESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LIQUIDITY_DISABLE_WRONG_SESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_LADDERS_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LIQUIDITY_LADDERS_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "LOWER_WICK_DOMINANCE_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LOWER_WICK_DOMINANCE_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "LOW_VOLATILITY_SWEEP_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LOW_VOLATILITY_SWEEP_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "LOW_VOLATILITY_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\LOW_VOLATILITY_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_FALSE_LIQUIDITY_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\NEWS_FALSE_LIQUIDITY_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_INDUCED_LIQUIDITY_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\NEWS_INDUCED_LIQUIDITY_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "SWEEP_FAILURE_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\SWEEP_FAILURE_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "UPPER_WICK_DOMINANCE_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\UPPER_WICK_DOMINANCE_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "WRONG_SESSION_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A5_Failed_Liquidity\\WRONG_SESSION_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "COMPRESSION_BEFORE_SWEEP_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\COMPRESSION_BEFORE_SWEEP_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "EQUAL_WICK_CLUSTERS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\EQUAL_WICK_CLUSTERS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LIQUIDITY_LADDERS_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\LIQUIDITY_LADDERS_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LONG_LOWER_WICK_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\LONG_LOWER_WICK_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "LONG_UPPER_WICK_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\LONG_UPPER_WICK_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "VISUAL_OBSERVATIONS_COMPRESSION_BEFORE_SWEEP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\VISUAL_OBSERVATIONS_COMPRESSION_BEFORE_SWEEP.md",
+    "type": "md"
+  },
+  {
+    "name": "VISUAL_OBSERVATIONS_EQUAL_WICK_CLUSTERS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\VISUAL_OBSERVATIONS_EQUAL_WICK_CLUSTERS.md",
+    "type": "md"
+  },
+  {
+    "name": "VISUAL_OBSERVATIONS_LIQUIDITY_LADDERS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\VISUAL_OBSERVATIONS_LIQUIDITY_LADDERS.md",
+    "type": "md"
+  },
+  {
+    "name": "VISUAL_OBSERVATIONS_LOWER_WICK_DOMINANCE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\VISUAL_OBSERVATIONS_LOWER_WICK_DOMINANCE.md",
+    "type": "md"
+  },
+  {
+    "name": "VISUAL_OBSERVATIONS_UPPER_WICK_DOMINANCE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\A_LIQUIDITY_CONCEPTS\\A6_Visual_Microstructures\\VISUAL_OBSERVATIONS_UPPER_WICK_DOMINANCE.md",
+    "type": "md"
+  },
+  {
+    "name": "README_MARKET_STRUCTURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\README_MARKET_STRUCTURE.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.1_clean_BOS_baseline.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.1_clean_BOS_baseline.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.2_BOS_Failures.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.2_BOS_Failures.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.2_BOS_failure_conditions.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.2_BOS_failure_conditions.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.3_CHoCH_success_conditions.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.3_CHoCH_success_conditions.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.4_CHoCH_Failures.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.4_CHoCH_Failures.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.4_CHoCH_failure_conditions.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.4_CHoCH_failure_conditions.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.5_labeling_perception_errors.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.5_labeling_perception_errors.md",
+    "type": "md"
+  },
+  {
+    "name": "B1.5_Structure_Mislabeling.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\B1.5_Structure_Mislabeling.md",
+    "type": "md"
+  },
+  {
+    "name": "BOS_FAILURE_HTF_LTF_CONFLICT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\BOS_FAILURE_HTF_LTF_CONFLICT.md",
+    "type": "md"
+  },
+  {
+    "name": "CHoCH_FAILURE_HTF_LTF_CONFLICT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\CHoCH_FAILURE_HTF_LTF_CONFLICT.md",
+    "type": "md"
+  },
+  {
+    "name": "CHoCH_VALID_HTF_CONFIRMED.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\CHoCH_VALID_HTF_CONFIRMED.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_BASELINE_CHoCH_VALID.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\STRUCTURAL_BASELINE_CHoCH_VALID.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_CHoCH_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\STRUCTURAL_OBSERVATIONS_CHoCH_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_STRUCTURE_MISLABELING.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\STRUCTURAL_OBSERVATIONS_STRUCTURE_MISLABELING.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURE_MISLABELING_HTF_LTF.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B1_BOS_vs_CHoCH\\STRUCTURE_MISLABELING_HTF_LTF.md",
+    "type": "md"
+  },
+  {
+    "name": "B2.1_internal_structure_behavior.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\B2.1_internal_structure_behavior.md",
+    "type": "md"
+  },
+  {
+    "name": "B2.2_external_structure_failure.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\B2.2_external_structure_failure.md",
+    "type": "md"
+  },
+  {
+    "name": "B2.4_External_Structure_Traps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\B2.4_External_Structure_Traps.md",
+    "type": "md"
+  },
+  {
+    "name": "INTERNAL_TO_EXTERNAL_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\INTERNAL_TO_EXTERNAL_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_INTERNAL_STRUCTURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\STRUCTURAL_OBSERVATIONS_INTERNAL_STRUCTURE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_INTERNAL_VS_EXTERNAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B2_Internal_vs_External_Structure\\STRUCTURAL_OBSERVATIONS_INTERNAL_VS_EXTERNAL.md",
+    "type": "md"
+  },
+  {
+    "name": "B3.1_LTF_breaks_HTF_intact.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\B3.1_LTF_breaks_HTF_intact.md",
+    "type": "md"
+  },
+  {
+    "name": "B3.2_alignment_failure_conditions.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\B3.2_alignment_failure_conditions.md",
+    "type": "md"
+  },
+  {
+    "name": "B3.3_HTF_Range_LTF_Traps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\B3.3_HTF_Range_LTF_Traps.md",
+    "type": "md"
+  },
+  {
+    "name": "B3.4_HTF_structure_lag.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\B3.4_HTF_structure_lag.md",
+    "type": "md"
+  },
+  {
+    "name": "HTF_INTACT_LTF_BREAKS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\HTF_INTACT_LTF_BREAKS.md",
+    "type": "md"
+  },
+  {
+    "name": "HTF_RANGE_LTF_NOISE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\HTF_RANGE_LTF_NOISE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_HTF_LTF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B3_HTF_vs_LTF_Traps\\STRUCTURAL_OBSERVATIONS_HTF_LTF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "B4.1_classic_fake_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\B4.1_classic_fake_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "B4.2_Weak_Structure_Breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\B4.2_Weak_Structure_Breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "B4.3_news_induced_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\B4.3_news_induced_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_BOS_patterns.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_BOS_patterns.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_CHoCH_patterns.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_CHoCH_patterns.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_compression_structure_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_compression_structure_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_external_structure.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_external_structure.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_HTF_LTF_alignment.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_HTF_LTF_alignment.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_HTF_structure_lag.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_HTF_structure_lag.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_low_energy_structure_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_low_energy_structure_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_news_structure_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_news_structure_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_structure_mislabeling.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_structure_mislabeling.md",
+    "type": "md"
+  },
+  {
+    "name": "failed_weak_structure_breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\failed_weak_structure_breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "multi_break_confusion.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\multi_break_confusion.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_FAILED_STRUCTURE_BREAKS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B4_Failed_Structure_Breaks\\STRUCTURAL_OBSERVATIONS_FAILED_STRUCTURE_BREAKS.md",
+    "type": "md"
+  },
+  {
+    "name": "B5.1_no_displacement_behavior.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\B5.1_no_displacement_behavior.md",
+    "type": "md"
+  },
+  {
+    "name": "B5.2_Low_Energy_Breaks.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\B5.2_Low_Energy_Breaks.md",
+    "type": "md"
+  },
+  {
+    "name": "B5.3_time_based_failure.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\B5.3_time_based_failure.md",
+    "type": "md"
+  },
+  {
+    "name": "B5.4_Compression_Traps.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\B5.4_Compression_Traps.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OBSERVATIONS_NO_DISPLACEMENT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\STRUCTURAL_OBSERVATIONS_NO_DISPLACEMENT.md",
+    "type": "md"
+  },
+  {
+    "name": "TIME_BASED_STRUCTURE_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\B_MARKET_STRUCTURE\\B5_No_Displacement_Breaks\\TIME_BASED_STRUCTURE_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "README_FAILURE_PATTERN_MINING.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\README_FAILURE_PATTERN_MINING.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_FAKE_BREAKOUT_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C1_Fake_Breakouts\\CONTEXTUAL_FAKE_BREAKOUT_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_DELAY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C1_Fake_Breakouts\\EXECUTION_DELAY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_FAKE_BREAKOUT_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C1_Fake_Breakouts\\RAW_FAKE_BREAKOUT_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_FAKE_BREAKOUT_CONFIDENCE_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C1_Fake_Breakouts\\SKEPTIC_FAKE_BREAKOUT_CONFIDENCE_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_FAKE_BREAKOUT_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C1_Fake_Breakouts\\STRUCTURED_FAKE_BREAKOUT_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_NO_FOLLOW_THROUGH_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C2_No_Follow_Through\\CONTEXTUAL_NO_FOLLOW_THROUGH_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_DELAY_NO_FOLLOW_THROUGH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C2_No_Follow_Through\\EXECUTION_DELAY_NO_FOLLOW_THROUGH.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_NO_FOLLOW_THROUGH_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C2_No_Follow_Through\\RAW_NO_FOLLOW_THROUGH_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_NO_FOLLOW_THROUGH_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C2_No_Follow_Through\\SKEPTIC_NO_FOLLOW_THROUGH_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_NO_FOLLOW_THROUGH_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C2_No_Follow_Through\\STRUCTURED_NO_FOLLOW_THROUGH_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_REVERSAL_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C3_Continuation_Instead_of_Reversal\\CONTEXTUAL_REVERSAL_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_DELAY_REVERSAL_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C3_Continuation_Instead_of_Reversal\\EXECUTION_DELAY_REVERSAL_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_REVERSAL_FAILURES_CONTINUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C3_Continuation_Instead_of_Reversal\\RAW_REVERSAL_FAILURES_CONTINUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_REVERSAL_CONFIDENCE_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C3_Continuation_Instead_of_Reversal\\SKEPTIC_REVERSAL_CONFIDENCE_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_REVERSAL_CONTINUATION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C3_Continuation_Instead_of_Reversal\\STRUCTURED_REVERSAL_CONTINUATION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_LATE_ENTRY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C4_Late_Entries_After_Confirmation\\CONTEXTUAL_LATE_ENTRY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_DELAY_CONFIRMATION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C4_Late_Entries_After_Confirmation\\EXECUTION_DELAY_CONFIRMATION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_LATE_ENTRY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C4_Late_Entries_After_Confirmation\\RAW_LATE_ENTRY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_CONFIRMATION_DELAY_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C4_Late_Entries_After_Confirmation\\SKEPTIC_CONFIRMATION_DELAY_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_LATE_ENTRY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C4_Late_Entries_After_Confirmation\\STRUCTURED_LATE_ENTRY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_TEXTBOOK_SETUP_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C5_Textbook_Setup_Failures\\CONTEXTUAL_TEXTBOOK_SETUP_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_DECAY_TEXTBOOK_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C5_Textbook_Setup_Failures\\EXECUTION_DECAY_TEXTBOOK_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_TEXTBOOK_SETUP_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C5_Textbook_Setup_Failures\\RAW_TEXTBOOK_SETUP_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_TEXTBOOK_VALIDITY_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C5_Textbook_Setup_Failures\\SKEPTIC_TEXTBOOK_VALIDITY_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_TEXTBOOK_SETUP_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\C_FAILURE_PATTERN_MINING\\C5_Textbook_Setup_Failures\\STRUCTURED_TEXTBOOK_SETUP_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "README_TIME_SESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\README_TIME_SESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_ASIA_SESSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D1_Asia_Session_Behavior\\CONTEXTUAL_ASIA_SESSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_ASIA_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D1_Asia_Session_Behavior\\EXECUTION_TIMING_ASIA_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_ASIA_SESSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D1_Asia_Session_Behavior\\RAW_ASIA_SESSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_ASIA_SESSION_BELIEF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D1_Asia_Session_Behavior\\SKEPTIC_ASIA_SESSION_BELIEF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_ASIA_SESSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D1_Asia_Session_Behavior\\STRUCTURED_ASIA_SESSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_LONDON_SESSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D2_London_Session_Manipulation\\CONTEXTUAL_LONDON_SESSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_LONDON_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D2_London_Session_Manipulation\\EXECUTION_TIMING_LONDON_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_LONDON_SESSION_MANIPULATION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D2_London_Session_Manipulation\\RAW_LONDON_SESSION_MANIPULATION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_LONDON_SESSION_BELIEF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D2_London_Session_Manipulation\\SKEPTIC_LONDON_SESSION_BELIEF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_LONDON_SESSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D2_London_Session_Manipulation\\STRUCTURED_LONDON_SESSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_NY_EXPANSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D3_New_York_Expansion\\CONTEXTUAL_NY_EXPANSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_NY_EXPANSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D3_New_York_Expansion\\EXECUTION_TIMING_NY_EXPANSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_NY_EXPANSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D3_New_York_Expansion\\RAW_NY_EXPANSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_NY_EXPANSION_BELIEF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D3_New_York_Expansion\\SKEPTIC_NY_EXPANSION_BELIEF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_NY_EXPANSION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D3_New_York_Expansion\\STRUCTURED_NY_EXPANSION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_SESSION_TRANSITION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D4_Session_Transitions\\CONTEXTUAL_SESSION_TRANSITION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_SESSION_TRANSITION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D4_Session_Transitions\\EXECUTION_TIMING_SESSION_TRANSITION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_SESSION_TRANSITION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D4_Session_Transitions\\RAW_SESSION_TRANSITION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_SESSION_TRANSITION_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D4_Session_Transitions\\SKEPTIC_SESSION_TRANSITION_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_SESSION_TRANSITION_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D4_Session_Transitions\\STRUCTURED_SESSION_TRANSITION_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_DEAD_ZONE_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D5_Dead_Zones_and_Chop\\CONTEXTUAL_DEAD_ZONE_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_DEAD_ZONE_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D5_Dead_Zones_and_Chop\\EXECUTION_TIMING_DEAD_ZONE_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_DEAD_ZONE_CHOP_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D5_Dead_Zones_and_Chop\\RAW_DEAD_ZONE_CHOP_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_DEAD_ZONE_BELIEF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D5_Dead_Zones_and_Chop\\SKEPTIC_DEAD_ZONE_BELIEF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURED_DEAD_ZONE_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D5_Dead_Zones_and_Chop\\STRUCTURED_DEAD_ZONE_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "ASIA_RANGE_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\ASIA_RANGE_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_TIME_OF_DAY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\CONTEXTUAL_TIME_OF_DAY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "EXECUTION_TIMING_TIME_OF_DAY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\EXECUTION_TIMING_TIME_OF_DAY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "KILLZONE_CONFIRMATION_BIAS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\KILLZONE_CONFIRMATION_BIAS.md",
+    "type": "md"
+  },
+  {
+    "name": "LONDON_OPEN_MYTHS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\LONDON_OPEN_MYTHS.md",
+    "type": "md"
+  },
+  {
+    "name": "NY_REVERSAL_FALLACY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\NY_REVERSAL_FALLACY.md",
+    "type": "md"
+  },
+  {
+    "name": "RAW_TIME_OF_DAY_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\RAW_TIME_OF_DAY_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "SKEPTIC_TIME_OF_DAY_BELIEF_TRAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\D_TIME_AND_SESSION_BEHAVIOR\\D6_Time_Of_Day_Failures\\SKEPTIC_TIME_OF_DAY_BELIEF_TRAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "README_E_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\README_E_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "RANGE_IDENTIFICATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\RANGE_IDENTIFICATION.md",
+    "type": "md"
+  },
+  {
+    "name": "TREND_IDENTIFICATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\TREND_IDENTIFICATION.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_MISATTRIBUTION_REGIME_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.10_Regime_Misclassification\\CONTEXT_MISATTRIBUTION_REGIME_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_MISCLASSIFICATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.10_Regime_Misclassification\\GLOBAL_INVALIDATION_MISCLASSIFICATION.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_MISCLASSIFICATION_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.10_Regime_Misclassification\\REGIME_MISCLASSIFICATION_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_MISREADS_REGIME_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.10_Regime_Misclassification\\VOLATILITY_MISREADS_REGIME_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_DISTORTION_DIRECTIONAL_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.1_Sustained_Directional_Movement\\NEWS_DISTORTION_DIRECTIONAL_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_SUSTAINED_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.1_Sustained_Directional_Movement\\REGIME_CLASSIFICATION_SUSTAINED_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_SUSTAINED_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.1_Sustained_Directional_Movement\\STRATEGY_INVALIDATION_SUSTAINED_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_SUPPORT_FOR_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.1_Sustained_Directional_Movement\\VOLATILITY_SUPPORT_FOR_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_IMPACT_ON_ROTATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.2_Rotational_Behavior\\NEWS_IMPACT_ON_ROTATION.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_ROTATIONAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.2_Rotational_Behavior\\REGIME_CLASSIFICATION_ROTATIONAL.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_ROTATIONAL_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.2_Rotational_Behavior\\STRATEGY_INVALIDATION_ROTATIONAL_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_SUPPORT_FOR_ROTATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.2_Rotational_Behavior\\VOLATILITY_SUPPORT_FOR_ROTATION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_DISTORTION_FALSE_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.3_False_Trend_Appearance\\NEWS_DISTORTION_FALSE_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_MISCLASSIFICATION_FALSE_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.3_False_Trend_Appearance\\REGIME_MISCLASSIFICATION_FALSE_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_FALSE_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.3_False_Trend_Appearance\\STRATEGY_INVALIDATION_FALSE_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONTRADICTIONS_FALSE_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.3_False_Trend_Appearance\\VOLATILITY_CONTRADICTIONS_FALSE_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_CONTEXT_TREND_EXHAUSTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.4_Trend_Exhaustion_No_Reversal\\NEWS_CONTEXT_TREND_EXHAUSTION.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_DEGRADATION_TREND_EXHAUSTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.4_Trend_Exhaustion_No_Reversal\\REGIME_DEGRADATION_TREND_EXHAUSTION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_TREND_EXHAUSTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.4_Trend_Exhaustion_No_Reversal\\STRATEGY_INVALIDATION_TREND_EXHAUSTION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_DECAY_TREND_EXHAUSTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.4_Trend_Exhaustion_No_Reversal\\VOLATILITY_DECAY_TREND_EXHAUSTION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_PARTICIPATION_MICRO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.5_Micro_Trend_Inside_Macro_Range\\NEWS_PARTICIPATION_MICRO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_SCOPE_CONFLICT_MICRO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.5_Micro_Trend_Inside_Macro_Range\\REGIME_SCOPE_CONFLICT_MICRO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_SCOPE_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.5_Micro_Trend_Inside_Macro_Range\\STRATEGY_INVALIDATION_SCOPE_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONTAINMENT_MICRO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.5_Micro_Trend_Inside_Macro_Range\\VOLATILITY_CONTAINMENT_MICRO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_SESSION_LTF_NOISE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.6_Macro_Trend_LTF_Rotation\\NEWS_SESSION_LTF_NOISE.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_HIERARCHY_MACRO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.6_Macro_Trend_LTF_Rotation\\REGIME_HIERARCHY_MACRO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_NOISE_VS_DAMAGE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.6_Macro_Trend_LTF_Rotation\\STRATEGY_INVALIDATION_NOISE_VS_DAMAGE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_NOISE_LTF_ROTATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.6_Macro_Trend_LTF_Rotation\\VOLATILITY_NOISE_LTF_ROTATION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_FALSE_BREAKOUTS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.7_Failed_Breakout_Regime\\NEWS_FALSE_BREAKOUTS.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_FAILED_BREAKOUT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.7_Failed_Breakout_Regime\\REGIME_CLASSIFICATION_FAILED_BREAKOUT.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_FAILED_BREAKOUT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.7_Failed_Breakout_Regime\\STRATEGY_INVALIDATION_FAILED_BREAKOUT.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_FAILURE_BREAKOUT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.7_Failed_Breakout_Regime\\VOLATILITY_FAILURE_BREAKOUT.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_SATURATION_PERSISTENCE_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.8_Trend_Persistence_Degradation\\NEWS_SATURATION_PERSISTENCE_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_PERSISTENCE_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.8_Trend_Persistence_Degradation\\REGIME_CLASSIFICATION_PERSISTENCE_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_PERSISTENCE_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.8_Trend_Persistence_Degradation\\STRATEGY_INVALIDATION_PERSISTENCE_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_EFFICIENCY_LOSS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.8_Trend_Persistence_Degradation\\VOLATILITY_EFFICIENCY_LOSS.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_CONTEXT_OVERLAP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.9_Structural_Overlap\\NEWS_CONTEXT_OVERLAP.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_STRUCTURAL_OVERLAP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.9_Structural_Overlap\\REGIME_CLASSIFICATION_STRUCTURAL_OVERLAP.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_STRUCTURAL_OVERLAP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.9_Structural_Overlap\\STRATEGY_INVALIDATION_STRUCTURAL_OVERLAP.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONTRADICTIONS_OVERLAP.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E1_TREND_VS_RANGE\\E1.9_Structural_Overlap\\VOLATILITY_CONTRADICTIONS_OVERLAP.md",
+    "type": "md"
+  },
+  {
+    "name": "COMPRESSION_MODE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\COMPRESSION_MODE.md",
+    "type": "md"
+  },
+  {
+    "name": "EXPANSION_MODE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\EXPANSION_MODE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOL_1_HIGH_VOLATILITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\VOL_1_HIGH_VOLATILITY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOL_2_LOW_VOLATILITY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\VOL_2_LOW_VOLATILITY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOL_3_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\VOL_3_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOL_4_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\VOL_4_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOL_5_VOLATILITY_SHOCK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\VOL_5_VOLATILITY_SHOCK.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_BLINDNESS_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.10_Volatility_Mismatch_Failures\\CONTEXTUAL_BLINDNESS_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.10_Volatility_Mismatch_Failures\\GLOBAL_INVALIDATION_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_BREAKDOWN_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.10_Volatility_Mismatch_Failures\\STRUCTURAL_BREAKDOWN_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_MISMATCH_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.10_Volatility_Mismatch_Failures\\VOLATILITY_MISMATCH_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_ABSENCE_VOLATILITY_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.1_Low_Volatility_Compression\\NEWS_ABSENCE_VOLATILITY_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.1_Low_Volatility_Compression\\STRATEGY_INVALIDATION_VOLATILITY_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_DEGRADATION_UNDER_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.1_Low_Volatility_Compression\\STRUCTURAL_DEGRADATION_UNDER_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.1_Low_Volatility_Compression\\VOLATILITY_CLASSIFICATION_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_SHOCK_VOLATILITY_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.2_High_Volatility_Expansion\\NEWS_SHOCK_VOLATILITY_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.2_High_Volatility_Expansion\\STRATEGY_INVALIDATION_VOLATILITY_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_BREAKDOWN_VOLATILITY_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.2_High_Volatility_Expansion\\STRUCTURAL_BREAKDOWN_VOLATILITY_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.2_High_Volatility_Expansion\\VOLATILITY_CLASSIFICATION_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_AFTERSHOCK_VOLATILITY_CONTRACTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.3_Contraction_After_Expansion\\NEWS_AFTERSHOCK_VOLATILITY_CONTRACTION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_POST_EXPANSION_CONTRACTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.3_Contraction_After_Expansion\\STRATEGY_INVALIDATION_POST_EXPANSION_CONTRACTION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_DAMAGE_POST_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.3_Contraction_After_Expansion\\STRUCTURAL_DAMAGE_POST_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_POST_EXPANSION_CONTRACTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.3_Contraction_After_Expansion\\VOLATILITY_CLASSIFICATION_POST_EXPANSION_CONTRACTION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_DRIVEN_EXPANSION_POST_COMPRESSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.4_Expansion_After_Compression\\NEWS_DRIVEN_EXPANSION_POST_COMPRESSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_POST_COMPRESSION_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.4_Expansion_After_Compression\\STRATEGY_INVALIDATION_POST_COMPRESSION_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_RESPONSE_POST_COMPRESSION_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.4_Expansion_After_Compression\\STRUCTURAL_RESPONSE_POST_COMPRESSION_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_POST_COMPRESSION_EXPANSION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.4_Expansion_After_Compression\\VOLATILITY_CLASSIFICATION_POST_COMPRESSION_EXPANSION.md",
+    "type": "md"
+  },
+  {
+    "name": "EXOGENOUS_EVENT_VOLATILITY_SHOCK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.5_Sudden_Volatility_Shocks\\EXOGENOUS_EVENT_VOLATILITY_SHOCK.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_SHOCK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.5_Sudden_Volatility_Shocks\\STRATEGY_INVALIDATION_VOLATILITY_SHOCK.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_INVALIDATION_SUDDEN_SHOCKS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.5_Sudden_Volatility_Shocks\\STRUCTURAL_INVALIDATION_SUDDEN_SHOCKS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_SUDDEN_SHOCK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.5_Sudden_Volatility_Shocks\\VOLATILITY_CLASSIFICATION_SUDDEN_SHOCK.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_PERSISTENCE_SUSTAINED_ELEVATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.6_Sustained_Elevated_Volatility\\CONTEXT_PERSISTENCE_SUSTAINED_ELEVATION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_SUSTAINED_ELEVATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.6_Sustained_Elevated_Volatility\\STRATEGY_INVALIDATION_SUSTAINED_ELEVATION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_RELIABILITY_SUSTAINED_ELEVATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.6_Sustained_Elevated_Volatility\\STRUCTURAL_RELIABILITY_SUSTAINED_ELEVATION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_SUSTAINED_ELEVATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.6_Sustained_Elevated_Volatility\\VOLATILITY_CLASSIFICATION_SUSTAINED_ELEVATION.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_PARTICIPATION_VOLATILITY_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.7_Volatility_Decay\\CONTEXT_PARTICIPATION_VOLATILITY_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.7_Volatility_Decay\\STRATEGY_INVALIDATION_VOLATILITY_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_BEHAVIOR_UNDER_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.7_Volatility_Decay\\STRUCTURAL_BEHAVIOR_UNDER_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.7_Volatility_Decay\\VOLATILITY_CLASSIFICATION_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_DRIVERS_VOLATILITY_ASYMMETRY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.8_Volatility_Asymmetry\\CONTEXT_DRIVERS_VOLATILITY_ASYMMETRY.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_ASYMMETRY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.8_Volatility_Asymmetry\\STRATEGY_INVALIDATION_VOLATILITY_ASYMMETRY.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_DISTORTION_VOLATILITY_ASYMMETRY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.8_Volatility_Asymmetry\\STRUCTURAL_DISTORTION_VOLATILITY_ASYMMETRY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_ASYMMETRY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.8_Volatility_Asymmetry\\VOLATILITY_CLASSIFICATION_ASYMMETRY.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_DRIVERS_VOLATILITY_DRIFT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.9_Volatility_Regime_Drift\\CONTEXT_DRIVERS_VOLATILITY_DRIFT.md",
+    "type": "md"
+  },
+  {
+    "name": "STRATEGY_INVALIDATION_VOLATILITY_DRIFT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.9_Volatility_Regime_Drift\\STRATEGY_INVALIDATION_VOLATILITY_DRIFT.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_MISALIGNMENT_VOLATILITY_DRIFT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.9_Volatility_Regime_Drift\\STRUCTURAL_MISALIGNMENT_VOLATILITY_DRIFT.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CLASSIFICATION_REGIME_DRIFT.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E2_VOLATILITY_STATE\\E2.9_Volatility_Regime_Drift\\VOLATILITY_CLASSIFICATION_REGIME_DRIFT.md",
+    "type": "md"
+  },
+  {
+    "name": "00_ROLE_DEFINITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_CONDITIONS\\00_ROLE_DEFINITION.md",
+    "type": "md"
+  },
+  {
+    "name": "01_TEMPLATE_NEWS_EVALUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_CONDITIONS\\01_TEMPLATE_NEWS_EVALUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_REGIME_CLASSIFICATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_CONDITIONS\\NEWS_REGIME_CLASSIFICATION.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_NO_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.1_No_News_Structural_Behavior\\GLOBAL_INVALIDATION_NO_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_EFFECTS_NO_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.1_No_News_Structural_Behavior\\PARTICIPATION_EFFECTS_NO_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_CLASSIFICATION_NO_NEWS_STRUCTURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.1_No_News_Structural_Behavior\\REGIME_CLASSIFICATION_NO_NEWS_STRUCTURE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_BEHAVIOR_NO_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.1_No_News_Structural_Behavior\\VOLATILITY_BEHAVIOR_NO_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_SCHEDULED_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.2_Scheduled_News_Distortion\\GLOBAL_INVALIDATION_SCHEDULED_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_DISTORTION_SCHEDULED_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.2_Scheduled_News_Distortion\\PARTICIPATION_DISTORTION_SCHEDULED_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_DISTORTION_PRE_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.2_Scheduled_News_Distortion\\STRUCTURAL_DISTORTION_PRE_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_DISTORTION_SCHEDULED_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.2_Scheduled_News_Distortion\\VOLATILITY_DISTORTION_SCHEDULED_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_IMMEDIATE_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.3_Immediate_Post_News_Distortion\\GLOBAL_INVALIDATION_IMMEDIATE_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_REBALANCING_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.3_Immediate_Post_News_Distortion\\PARTICIPATION_REBALANCING_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_INSTABILITY_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.3_Immediate_Post_News_Distortion\\STRUCTURAL_INSTABILITY_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_AFTERSHOCK_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.3_Immediate_Post_News_Distortion\\VOLATILITY_AFTERSHOCK_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_DELAYED_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.4_Delayed_Post_News_Repricing\\GLOBAL_INVALIDATION_DELAYED_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_REENGAGEMENT_DELAYED_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.4_Delayed_Post_News_Repricing\\PARTICIPATION_REENGAGEMENT_DELAYED_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_REALIGNMENT_DELAYED_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.4_Delayed_Post_News_Repricing\\STRUCTURAL_REALIGNMENT_DELAYED_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_NORMALIZATION_LAG.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.4_Delayed_Post_News_Repricing\\VOLATILITY_NORMALIZATION_LAG.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_NEWS_ABSORPTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.5_News_Absorption_Without_Direction\\GLOBAL_INVALIDATION_NEWS_ABSORPTION.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_NORMALIZATION_NO_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.5_News_Absorption_Without_Direction\\PARTICIPATION_NORMALIZATION_NO_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURE_NEWS_ABSORPTION_NO_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.5_News_Absorption_Without_Direction\\STRUCTURE_NEWS_ABSORPTION_NO_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_DISSIPATION_NO_DIRECTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.5_News_Absorption_Without_Direction\\VOLATILITY_DISSIPATION_NO_DIRECTION.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_FALSE_CONTINUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.6_False_Directional_Continuation\\GLOBAL_INVALIDATION_FALSE_CONTINUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_DROPOFF_FALSE_CONTINUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.6_False_Directional_Continuation\\PARTICIPATION_DROPOFF_FALSE_CONTINUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURE_FALSE_DIRECTIONAL_CONTINUATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.6_False_Directional_Continuation\\STRUCTURE_FALSE_DIRECTIONAL_CONTINUATION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONFIRMATION_FAILURE_POST_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E3_NEWS_VS_NO_NEWS\\E3.6_False_Directional_Continuation\\VOLATILITY_CONFIRMATION_FAILURE_POST_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "TRANSITION_SIGNALS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\TRANSITION_SIGNALS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_UNCERTAINTY_WINDOWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.10_Transition_Uncertainty_Windows\\GLOBAL_INVALIDATION_UNCERTAINTY_WINDOWS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_AMBIGUITY_WINDOWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.10_Transition_Uncertainty_Windows\\PARTICIPATION_AMBIGUITY_WINDOWS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_UNCERTAINTY_WINDOWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.10_Transition_Uncertainty_Windows\\STRUCTURAL_UNCERTAINTY_WINDOWS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_INDETERMINACY_WINDOWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.10_Transition_Uncertainty_Windows\\VOLATILITY_INDETERMINACY_WINDOWS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_TREND_TO_RANGE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.1_Trend_to_Range\\GLOBAL_INVALIDATION_TREND_TO_RANGE.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_WITHDRAWAL_TREND_TO_RANGE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.1_Trend_to_Range\\PARTICIPATION_WITHDRAWAL_TREND_TO_RANGE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_TRANSITION_TREND_TO_RANGE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.1_Trend_to_Range\\STRUCTURAL_TRANSITION_TREND_TO_RANGE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_TRANSITION_TREND_TO_RANGE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.1_Trend_to_Range\\VOLATILITY_TRANSITION_TREND_TO_RANGE.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_RANGE_TO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.2_Range_to_Trend\\GLOBAL_INVALIDATION_RANGE_TO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_COMMITMENT_RANGE_TO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.2_Range_to_Trend\\PARTICIPATION_COMMITMENT_RANGE_TO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_EMERGENCE_RANGE_TO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.2_Range_to_Trend\\STRUCTURAL_EMERGENCE_RANGE_TO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_RELEASE_RANGE_TO_TREND.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.2_Range_to_Trend\\VOLATILITY_RELEASE_RANGE_TO_TREND.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_DRIVERS_LOW_TO_HIGH_VOL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.3_LowVol_to_HighVol\\CONTEXT_DRIVERS_LOW_TO_HIGH_VOL.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_LOW_TO_HIGH_VOL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.3_LowVol_to_HighVol\\GLOBAL_INVALIDATION_LOW_TO_HIGH_VOL.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_RESPONSE_LOW_TO_HIGH_VOL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.3_LowVol_to_HighVol\\STRUCTURAL_RESPONSE_LOW_TO_HIGH_VOL.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_TRANSITION_LOW_TO_HIGH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.3_LowVol_to_HighVol\\VOLATILITY_TRANSITION_LOW_TO_HIGH.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXT_QUIET_HIGH_TO_LOW_VOL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.4_HighVol_to_LowVol\\CONTEXT_QUIET_HIGH_TO_LOW_VOL.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_FALSE_CALM.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.4_HighVol_to_LowVol\\GLOBAL_INVALIDATION_FALSE_CALM.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_PERSISTENCE_POST_VOL_COLLAPSE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.4_HighVol_to_LowVol\\STRUCTURAL_PERSISTENCE_POST_VOL_COLLAPSE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_COLLAPSE_HIGH_TO_LOW.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.4_HighVol_to_LowVol\\VOLATILITY_COLLAPSE_HIGH_TO_LOW.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_UNCONFIRMED_TRANSITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.5_Structural_Transition_Without_Confirmation\\GLOBAL_INVALIDATION_UNCONFIRMED_TRANSITION.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_ABSENCE_UNCONFIRMED_TRANSITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.5_Structural_Transition_Without_Confirmation\\PARTICIPATION_ABSENCE_UNCONFIRMED_TRANSITION.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_SHIFT_WITHOUT_CONFIRMATION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.5_Structural_Transition_Without_Confirmation\\STRUCTURAL_SHIFT_WITHOUT_CONFIRMATION.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_FAKE_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.6_Fake_Transition_Signals\\GLOBAL_INVALIDATION_FAKE_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_MISDIRECTION_FAKE_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.6_Fake_Transition_Signals\\PARTICIPATION_MISDIRECTION_FAKE_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_FAKE_TRANSITION_MARKERS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.6_Fake_Transition_Signals\\STRUCTURAL_FAKE_TRANSITION_MARKERS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_DECEPTION_FAKE_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.6_Fake_Transition_Signals\\VOLATILITY_DECEPTION_FAKE_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_LATE_RECOGNITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.7_Transition_Lag_Late_Recognition\\GLOBAL_INVALIDATION_LATE_RECOGNITION.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_LEAD_RECOGNITION_LAG.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.7_Transition_Lag_Late_Recognition\\PARTICIPATION_LEAD_RECOGNITION_LAG.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_LAG_LATE_RECOGNITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.7_Transition_Lag_Late_Recognition\\STRUCTURAL_LAG_LATE_RECOGNITION.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_LAG_EARLY_SIGNAL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.7_Transition_Lag_Late_Recognition\\VOLATILITY_LAG_EARLY_SIGNAL.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_MIXED_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.8_Mixed_Regime_Overlap\\GLOBAL_INVALIDATION_MIXED_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_CONFLICT_MIXED_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.8_Mixed_Regime_Overlap\\PARTICIPATION_CONFLICT_MIXED_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_OVERLAP_MIXED_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.8_Mixed_Regime_Overlap\\STRUCTURAL_OVERLAP_MIXED_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONTRADICTIONS_MIXED_REGIME.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.8_Mixed_Regime_Overlap\\VOLATILITY_CONTRADICTIONS_MIXED_REGIME.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_FAILURE_CLUSTERS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.9_Transition_Induced_Failure_Clusters\\GLOBAL_INVALIDATION_FAILURE_CLUSTERS.md",
+    "type": "md"
+  },
+  {
+    "name": "PARTICIPATION_CASCADE_FAILURES_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.9_Transition_Induced_Failure_Clusters\\PARTICIPATION_CASCADE_FAILURES_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_FAILURE_CLUSTERS_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.9_Transition_Induced_Failure_Clusters\\STRUCTURAL_FAILURE_CLUSTERS_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_FAILURE_CHAINS_TRANSITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E4_REGIME_TRANSITIONS\\E4.9_Transition_Induced_Failure_Clusters\\VOLATILITY_FAILURE_CHAINS_TRANSITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "GATEKEEPER_PROTOCOL.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\GATEKEEPER_PROTOCOL.md",
+    "type": "md"
+  },
+  {
+    "name": "INVALIDATION_CONDITIONS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\INVALIDATION_CONDITIONS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_FAILURE_CONVERGENCE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.10_Global_Disable\\GLOBAL_FAILURE_CONVERGENCE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "MASTER_GLOBAL_DISABLE_RULESET.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.10_Global_Disable\\MASTER_GLOBAL_DISABLE_RULESET.md",
+    "type": "md"
+  },
+  {
+    "name": "SYSTEM_BLINDNESS_OVERRIDE_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.10_Global_Disable\\SYSTEM_BLINDNESS_OVERRIDE_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CHAOS_STATES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.10_Global_Disable\\VOLATILITY_CHAOS_STATES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_BLINDNESS_REGIME_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.1_Regime_Mismatch\\CONTEXTUAL_BLINDNESS_REGIME_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_REGIME_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.1_Regime_Mismatch\\GLOBAL_INVALIDATION_REGIME_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "REGIME_MISMATCH_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.1_Regime_Mismatch\\REGIME_MISMATCH_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_MISALIGNMENT_REGIME_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.1_Regime_Mismatch\\VOLATILITY_MISALIGNMENT_REGIME_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_BLINDNESS_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.2_Volatility_Mismatch\\CONTEXTUAL_BLINDNESS_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.2_Volatility_Mismatch\\GLOBAL_INVALIDATION_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_BREAKDOWN_VOLATILITY_MISMATCH.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.2_Volatility_Mismatch\\STRUCTURAL_BREAKDOWN_VOLATILITY_MISMATCH.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_MISMATCH_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.2_Volatility_Mismatch\\VOLATILITY_MISMATCH_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_JUSTIFICATION_NEWS_RISK.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.3_News_Based_Invalidation\\CONTEXTUAL_JUSTIFICATION_NEWS_RISK.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.3_News_Based_Invalidation\\GLOBAL_INVALIDATION_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "NEWS_PROXIMITY_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.3_News_Based_Invalidation\\NEWS_PROXIMITY_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_DISTORTION_NEWS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.3_News_Based_Invalidation\\VOLATILITY_DISTORTION_NEWS.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_PRESSURE_TRANSITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.4_Transition_Period_Invalidation\\CONTEXTUAL_PRESSURE_TRANSITION.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_TRANSITION_PERIOD.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.4_Transition_Period_Invalidation\\GLOBAL_INVALIDATION_TRANSITION_PERIOD.md",
+    "type": "md"
+  },
+  {
+    "name": "TRANSITION_PERIOD_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.4_Transition_Period_Invalidation\\TRANSITION_PERIOD_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_INSTABILITY_TRANSITION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.4_Transition_Period_Invalidation\\VOLATILITY_INSTABILITY_TRANSITION.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_OVERCONFIDENCE_STRUCTURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.5_Structural_Assumption_Failure\\CONTEXTUAL_OVERCONFIDENCE_STRUCTURE.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_STRUCTURAL_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.5_Structural_Assumption_Failure\\GLOBAL_INVALIDATION_STRUCTURAL_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "STRUCTURAL_ASSUMPTION_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.5_Structural_Assumption_Failure\\STRUCTURAL_ASSUMPTION_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_STRUCTURE_DECOUPLING.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.5_Structural_Assumption_Failure\\VOLATILITY_STRUCTURE_DECOUPLING.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_JUSTIFICATION_REPEATED_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.6_Repeated_Failure_Threshold\\CONTEXTUAL_JUSTIFICATION_REPEATED_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_REPEATED_FAILURE.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.6_Repeated_Failure_Threshold\\GLOBAL_INVALIDATION_REPEATED_FAILURE.md",
+    "type": "md"
+  },
+  {
+    "name": "REPEATED_FAILURE_CLUSTER_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.6_Repeated_Failure_Threshold\\REPEATED_FAILURE_CLUSTER_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONTEXT_REPEATED_FAILURES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.6_Repeated_Failure_Threshold\\VOLATILITY_CONTEXT_REPEATED_FAILURES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONFIDENCE_DECAY_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.7_Confidence_Decay\\CONFIDENCE_DECAY_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_PRESSURE_CONFIDENCE_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.7_Confidence_Decay\\CONTEXTUAL_PRESSURE_CONFIDENCE_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_CONFIDENCE_DECAY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.7_Confidence_Decay\\GLOBAL_INVALIDATION_CONFIDENCE_DECAY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_CONFIDENCE_INTERACTION.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.7_Confidence_Decay\\VOLATILITY_CONFIDENCE_INTERACTION.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_OVERCONFIDENCE_DATA_LIMITS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.8_Data_Sufficiency_Failure\\CONTEXTUAL_OVERCONFIDENCE_DATA_LIMITS.md",
+    "type": "md"
+  },
+  {
+    "name": "DATA_INSUFFICIENCY_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.8_Data_Sufficiency_Failure\\DATA_INSUFFICIENCY_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_DATA_INSUFFICIENCY.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.8_Data_Sufficiency_Failure\\GLOBAL_INVALIDATION_DATA_INSUFFICIENCY.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_MISREAD_DATA_GAPS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.8_Data_Sufficiency_Failure\\VOLATILITY_MISREAD_DATA_GAPS.md",
+    "type": "md"
+  },
+  {
+    "name": "CONFLICTING_REGIME_FAILURE_CASES.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.9_Conflicting_Regime_Signals\\CONFLICTING_REGIME_FAILURE_CASES.md",
+    "type": "md"
+  },
+  {
+    "name": "CONTEXTUAL_OVERRIDE_CONFLICTS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.9_Conflicting_Regime_Signals\\CONTEXTUAL_OVERRIDE_CONFLICTS.md",
+    "type": "md"
+  },
+  {
+    "name": "GLOBAL_INVALIDATION_CONFLICTING_SIGNALS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.9_Conflicting_Regime_Signals\\GLOBAL_INVALIDATION_CONFLICTING_SIGNALS.md",
+    "type": "md"
+  },
+  {
+    "name": "VOLATILITY_STRUCTURE_CONFLICTS.md",
+    "path": "files\\LAYER_1_ANTIGRAVITY\\E_REGIME_DETECTION\\E5_STRATEGY_INVALIDATION\\E5.9_Conflicting_Regime_Signals\\VOLATILITY_STRUCTURE_CONFLICTS.md",
+    "type": "md"
+  },
+  {
+    "name": "failure_overrides.log",
+    "path": "files\\LAYER_2\\failure_overrides.log",
+    "type": "log"
+  },
+  {
+    "name": "LAYER_2_PHASES.png",
+    "path": "files\\LAYER_2\\LAYER_2_PHASES.png",
+    "type": "png"
+  },
+  {
+    "name": "permission_matrix.yaml",
+    "path": "files\\LAYER_2\\permission_matrix.yaml",
+    "type": "yaml"
+  },
+  {
+    "name": "README.md",
+    "path": "files\\LAYER_2\\README.md",
+    "type": "md"
+  },
+  {
+    "name": "regime_states.json",
+    "path": "files\\LAYER_2\\regime_states.json",
+    "type": "json"
+  },
+  {
+    "name": "_axis_evaluator_DRAFT.md",
+    "path": "files\\LAYER_2\\_axis_evaluator_DRAFT.md",
+    "type": "md"
+  }
+]
