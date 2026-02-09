@@ -1,0 +1,142 @@
+{
+    "Bullish Breaker Block": {
+        "Definition": "A high that was broken (creating a higher high) and then broken back down, but later acts as support. It's a failed Order Block that flips its role.",
+        "Identification": "The last up-close candle (high) prior to a lower low, which is then broken to the upside. Price returns to this high to bounce.",
+        "Role": "Support/Resistance Flip. It mitigates the losses of the smart money who bought the tops.",
+        "Invalidation": "Price closes below the body of the breaker block.",
+        "Psych_Trap": "Thinking it's resistance because it was a high. It is now support.",
+        "Trend_Context": "Reversal or deep pullback entry.",
+        "Range_Context": "Mid-range pivot.",
+        "Volatility_Interaction": "Often formed during stop runs."
+    },
+    "Bearish Breaker Block": {
+        "Definition": "A low that was broken (creating a lower low) and then broken back up, but later acts as resistance. A failed support that becomes substantial resistance.",
+        "Identification": "The last down-close candle (low) prior to a higher high, which is then broken to the downside. Price returns to this low to reject.",
+        "Role": "Resistance. Smart money mitigating underwater long positions.",
+        "Invalidation": "Price closes above the body of the breaker block.",
+        "Psych_Trap": "Buying the 'retest' of support, not realizing it has flipped to resistance.",
+        "Trend_Context": "Reversal or deep pullback.",
+        "Range_Context": "Sweep and reverse point.",
+        "Volatility_Interaction": "High volatility creation."
+    },
+    "Mitigation Block": {
+        "Definition": "Similar to a Breaker, but it failed to make a higher high (bearish) or lower low (bullish) before breaking structure.",
+        "Identification": "A swing point that failed to grab liquidity before breaking down/up. The retest of this point is the mitigation.",
+        "Role": "Second chance entry. Institutions mitigating orders without a liquidity grab.",
+        "Invalidation": "Close beyond the block.",
+        "Psych_Trap": "Ignoring it because it didn't sweep liquidity (unlike a Breaker).",
+        "Trend_Context": "Continuation.",
+        "Range_Context": "Standard S/R flip.",
+        "Volatility_Interaction": "Lower volatility than Breakers."
+    },
+    "Rejection Block": {
+        "Definition": "Price manipulation that targets the highs/lows of long wicks rather than the bodies of candles.",
+        "Identification": "Long wicks at swing highs or lows. The 'Rejection Block' is the range of the wick itself.",
+        "Role": "Liquidity distribution. Price trades up to the wick high to unload, not to break out.",
+        "Invalidation": "Strong close beyond the wick.",
+        "Psych_Trap": "Setting stops at the candle body close instead of the wick extreme.",
+        "Trend_Context": "Exhaustion point.",
+        "Range_Context": "Sweep target.",
+        "Volatility_Interaction": "Highwick volatility."
+    },
+    "Propulsion Block": {
+        "Definition": "An Order Block that forms inside a larger, parent Order Block. It acts as a continuation accelerant.",
+        "Identification": "A new order block forming immediately after price taps a higher timeframe OB.",
+        "Role": "Acceleration. It confirms the higher timeframe level is holding.",
+        "Invalidation": "Close below the Propulsion Block.",
+        "Psych_Trap": "Waiting for a deeper retrace to the original OB, missing the move.",
+        "Trend_Context": "Strong trending environments.",
+        "Range_Context": "Breakout confirmation.",
+        "Volatility_Interaction": "Expands volatility."
+    },
+    "Vacuum Block": {
+        "Definition": "A gap created by a liquidity event (like news) where little trading occurred. It is not an imbalance but a total absence of liquidity.",
+        "Identification": "Gaps on lower timeframes caused by efficient price jumps.",
+        "Role": "Magnet. Price returns to fill the vacuum to ensure fair value.",
+        "Invalidation": "Price leaves it unfilled for an extended period (Runaway Gap).",
+        "Psych_Trap": "Trading inside the vacuum where spreads are wide and slippage is high.",
+        "Trend_Context": "Event-driven moves.",
+        "Range_Context": "Gap close.",
+        "Volatility_Interaction": "Extreme."
+    },
+    "Inversion Fair Value Gap": {
+        "Definition": "A Fair Value Gap that has been broken/invalidated but then acts as support/resistance in the opposite direction.",
+        "Identification": "A Bearish FVG that price closed above. It now acts as Support.",
+        "Role": "Support/Resistance Flip. Indicates a change in state of delivery.",
+        "Invalidation": "Price closes back below the Inversion FVG.",
+        "Psych_Trap": "Selling the FVG because it 'should' be resistance, ignoring the change of character.",
+        "Trend_Context": "Reversal signal.",
+        "Range_Context": "Pivot point.",
+        "Volatility_Interaction": "High."
+    },
+    "Liquidity Void": {
+        "Definition": "A large range of price delivery in one direction with very little counter-party trading (long candles).",
+        "Identification": "Multiple consecutive large candles in one direction with small wicks.",
+        "Role": "Inefficiency. Price often retraces to 'refill' this void to equilibrium.",
+        "Invalidation": "Continuation without refill (strong momentum).",
+        "Psych_Trap": "Chasing the void. The snaps back are violent.",
+        "Trend_Context": "Impulse leg.",
+        "Range_Context": "V-Reversal.",
+        "Volatility_Interaction": "High."
+    },
+    "Power of 3 (AMD)": {
+        "Definition": "Accumulation, Manipulation, Distribution. The daily or session profile logic.",
+        "Identification": "Consolidation (A), Fakeout/Judas Swing (M), Trend (D).",
+        "Role": "Session Structure. Defines the narrative of the day.",
+        "Invalidation": "Direct trending without manipulation (rare).",
+        "Psych_Trap": "Getting trapped in the Manipulation phase (Inducement).",
+        "Trend_Context": "The 'D' phase is the trend.",
+        "Range_Context": "A and M occur within the range.",
+        "Volatility_Interaction": "M phase uses volatility to clear stops."
+    },
+    "Optimal Trade Entry (OTE)": {
+        "Definition": "A specific Fibonacci retracement zone (62-79%) used for low-risk entries.",
+        "Identification": "Drawing fibs from swing low to swing high. The zone between 0.618 and 0.786.",
+        "Role": "Discount/Premium entry. High R:R location.",
+        "Invalidation": "Close beyond the 1.0 (Swing Point).",
+        "Psych_Trap": "Entering at 50% (Equilibrium) which is often not deep enough.",
+        "Trend_Context": "Pullback target.",
+        "Range_Context": "Fade extremity.",
+        "Volatility_Interaction": "Price wicks into OTE."
+    },
+    "Silver Bullet": {
+        "Definition": "A time-based setup occurring at specific hours (e.g., 10-11 AM NY) targeting a liquidity pool.",
+        "Identification": "A displacement into a FVG formed during the Silver Bullet hour.",
+        "Role": "High probability scalp. Aligns time and price.",
+        "Invalidation": "No setup forms during the hour.",
+        "Psych_Trap": "Forcing a trade outside the time window.",
+        "Trend_Context": "Continuation.",
+        "Range_Context": "Range rotation.",
+        "Volatility_Interaction": "Specific hourly volatility."
+    },
+    "Turtle Soup": {
+        "Definition": "A reversal pattern where price sweeps a 20-day high/low and immediately reverses.",
+        "Identification": "Fresh 20-day low followed by a bullish engulfing/reversal.",
+        "Role": "Major Trend Reversal.",
+        "Invalidation": "Continuation beyond the sweep.",
+        "Psych_Trap": "Selling the breakout of the 20-day low.",
+        "Trend_Context": "Counter-trend (until it becomes the trend).",
+        "Range_Context": "Range expansion failure.",
+        "Volatility_Interaction": "Stop run volatility."
+    },
+    "Volume Imbalance": {
+        "Definition": "A specific inequality between the close of one candle and the open of the next, where bodies do not overlap but wicks might.",
+        "Identification": "Small gap between candle bodies.",
+        "Role": "Magnet. Price draws to close the body gap.",
+        "Invalidation": "Body closure fills the gap.",
+        "Psych_Trap": "Ignoring it because it looks like continuous price action.",
+        "Trend_Context": "Intra-leg target.",
+        "Range_Context": "Micro-magnet.",
+        "Volatility_Interaction": "Low."
+    },
+    "Balanced Price Range (BPR)": {
+        "Definition": "Overlapping Fair Value Gaps (one bullish, one bearish) that indicate a balanced market state.",
+        "Identification": "A Bullish FVG that is immediately overlapped by a Bearish FVG (or vice versa).",
+        "Role": "Re-delivery. Price has negotiated this area well.",
+        "Invalidation": "Breakout from the BPR.",
+        "Psych_Trap": "Trading inside the BPR (Chop).",
+        "Trend_Context": "Pause/Transition.",
+        "Range_Context": "Equilibrium.",
+        "Volatility_Interaction": "Dampening."
+    }
+}

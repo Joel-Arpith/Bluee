@@ -1,0 +1,153 @@
+{
+    // --- SERIES G: GAP STRATEGIES & CANDLESTICK MASTERY ---
+    "Opening Range Breakout (5m)": {
+        "Definition": "Price breaking the High or Low of the first 5-minute candle.",
+        "Identification": "A candle closing outside the initial 5m range.",
+        "Role": "Momentum Injection. The scalpers have chosen a side.",
+        "Invalidation": "Return into the range.",
+        "Psych_Trap": "Chasing the breakout without a retest.",
+        "Trend_Context": "Usually the start of the morning leg.",
+        "Range_Context": "Often keeps expanding.",
+        "Volatility_Interaction": "High vol opens make this strategy dangerous (whipsaw)."
+    },
+    "Opening Range Reversal": {
+        "Definition": "Price breaking out of the OR and immediately failing, trapping breakouts.",
+        "Identification": "Breakout followed by an engulfing reversal candle back into range.",
+        "Role": "Liquidity Grab. Trapping the opening rush.",
+        "Invalidation": "Price holds the breakout level.",
+        "Psych_Trap": "Thinking 'The breakout is real this time'.",
+        "Trend_Context": "Counter-trend signal.",
+        "Range_Context": "Fade the breakout.",
+        "Volatility_Interaction": "Standard behavior in chop."
+    },
+    "Gap Fill Bounce": {
+        "Definition": "Price returning to the previous day's close and reversing.",
+        "Identification": "Touch of previous close level.",
+        "Role": "Support/Resistance. The gap acts as a vacuum.",
+        "Invalidation": "Price trades through the gap.",
+        "Psych_Trap": "Shorting the fill (expecting it to go lower).",
+        "Trend_Context": "Pullback entry.",
+        "Range_Context": "Range rotation point.",
+        "Volatility_Interaction": "N/A."
+    },
+    "Runaway Gap": {
+        "Definition": "A price gap that occurs in the middle of a trend, signaling acceleration.",
+        "Identification": "Gap on high volume that does not fill.",
+        "Role": "Measurement. Usually marks the halfway point of the move.",
+        "Invalidation": "Fill within 2 days.",
+        "Psych_Trap": "Waiting for the fill. It won't fill.",
+        "Trend_Context": "Strong trend confirmation.",
+        "Range_Context": "Breakout signal.",
+        "Volatility_Interaction": "High."
+    },
+    "Exhaustion Gap": {
+        "Definition": "A gap at the end of a trend signaling the final climax.",
+        "Identification": "Gap on massive volume but price stalls.",
+        "Role": "Termination. The last buyers are in.",
+        "Invalidation": "Continuation.",
+        "Psych_Trap": "Buying the final gap.",
+        "Trend_Context": "End of trend.",
+        "Range_Context": "Reversal at edges.",
+        "Volatility_Interaction": "Peak."
+    },
+    "Island Reversal": {
+        "Definition": "Price gaps up, consolidates, then gaps down, leaving an 'island' of price action.",
+        "Identification": "Isolated cluster of candles separated by gaps.",
+        "Role": "Reversal. Trapped traders on the island.",
+        "Invalidation": "Fill of the second gap.",
+        "Psych_Trap": "Holding positions on the island hoping for a save.",
+        "Trend_Context": "Major top/bottom signal.",
+        "Range_Context": "Rare.",
+        "Volatility_Interaction": "Extreme."
+    },
+    "Abandoned Baby Pattern": {
+        "Definition": "A specific Doji Island Reversal (Gap Up, Doji, Gap Down).",
+        "Identification": "Three candle pattern with gaps.",
+        "Role": "Reversal.",
+        "Invalidation": "Gap fill.",
+        "Psych_Trap": "Ignoring the rarity. It works when it appears.",
+        "Trend_Context": "Top.",
+        "Range_Context": "N/A.",
+        "Volatility_Interaction": "High."
+    },
+    "Kicker Pattern": {
+        "Definition": "Price gaps in the opposite direction of the previous candle's trend and runs.",
+        "Identification": "Red candle followed by Gap Up Green candle (or vice versa).",
+        "Role": "Shock. Immediate sentiment shift.",
+        "Invalidation": "Fill.",
+        "Psych_Trap": "Fading the kick. It implies massive news.",
+        "Trend_Context": "Trend start.",
+        "Range_Context": "Breakout.",
+        "Volatility_Interaction": "Max."
+    },
+    "Three Line Strike": {
+        "Definition": "Three green candles followed by one massive red candle erasing them (bearish).",
+        "Identification": "Engulfing of 3 prior candles.",
+        "Role": "Profit Taking or Reversal.",
+        "Invalidation": "Recovery of the strike low.",
+        "Psych_Trap": "Buying the dip of the strike candle.",
+        "Trend_Context": "Deep pullback.",
+        "Range_Context": "Reversal.",
+        "Volatility_Interaction": "High."
+    },
+    "Gap and Go": {
+        "Definition": "Price gaps up and immediately continues higher without looking back.",
+        "Identification": "Opening tick is the low of the day.",
+        "Role": "Urgency.",
+        "Invalidation": "Break of opening low.",
+        "Psych_Trap": "Shorting the open.",
+        "Trend_Context": "Trend Day.",
+        "Range_Context": "Breakout.",
+        "Volatility_Interaction": "Momemtum."
+    },
+    "Common Gap": {
+        "Definition": "Small gaps within a trading range that fill immediately.",
+        "Identification": "Low volume gaps.",
+        "Role": "Noise.",
+        "Invalidation": "Becomes a Breakaway Gap.",
+        "Psych_Trap": "Assigning significance to it.",
+        "Trend_Context": "N/A.",
+        "Range_Context": "Standard.",
+        "Volatility_Interaction": "Low."
+    },
+    "Breakaway Gap": {
+        "Definition": "A gap that breaks a significant support or resistance level.",
+        "Identification": "Gap clearing structure.",
+        "Role": "Initiation.",
+        "Invalidation": "Fill.",
+        "Psych_Trap": "Fading the breakout.",
+        "Trend_Context": "Start of trend.",
+        "Range_Context": "End of range.",
+        "Volatility_Interaction": "Expansion."
+    },
+    "Inside Day Failure": {
+        "Definition": "Price breaks out of an Inside Day range and fails.",
+        "Identification": "Fakeout of yesterday's range.",
+        "Role": "Trap.",
+        "Invalidation": "Continuation.",
+        "Psych_Trap": "Trading the breakout blindly.",
+        "Trend_Context": "Pause.",
+        "Range_Context": "Standard.",
+        "Volatility_Interaction": "Correction."
+    },
+    "Outside Day Reversal": {
+        "Definition": "Price takes out yesterday's High and Low and closes opposite.",
+        "Identification": "Engulfing candle.",
+        "Role": "Expansion/Reversal.",
+        "Invalidation": "Continuation.",
+        "Psych_Trap": "Getting chopped in the expansion.",
+        "Trend_Context": "Reversal.",
+        "Range_Context": "Expansion.",
+        "Volatility_Interaction": "High."
+    },
+    "Narrow Range 7 (NR7)": {
+        "Definition": "The day with the smallest range of the last 7 days.",
+        "Identification": "Visual contraction.",
+        "Role": "Setup. Precedes expansion (NR7 -> Expansion).",
+        "Invalidation": "Another inside day.",
+        "Psych_Trap": "Boredom.",
+        "Trend_Context": "Continuation.",
+        "Range_Context": "Coiling.",
+        "Volatility_Interaction": "Low."
+    }
+}
