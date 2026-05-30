@@ -1,0 +1,49 @@
+{
+  "concept_name": "Liquidity Ladders",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥3 sequential swing points each at a new, monotonically-stepped level.",
+    "Step spacing within instrument-appropriate range.",
+    "Bars between swings show overlap/grind (not impulsive trend candles).",
+    "HTF context permits (not inside an impulsive trending regime where ladder logic does not apply)."
+  ],
+  "optional_conditions": [
+    "Asia ladder (00:00–07:00 GMT) → high probability of London sweep at open.",
+    "Ladder forms at or just below a major HTF S/R level (target compounding).",
+    "Volume flat across all steps (grind signature).",
+    "Spread tightening across the ladder formation.",
+    "Counter-trend retail commentary identifying the levels (reflexive signal)."
+  ],
+  "false_positives": [
+    "**Looks like a ladder, is actually a trend:** Sequential new highs in an impulsive uptrend are not a \"ladder to be swept\" — they are the trend. Diagnosis: ADX(14), bar size, volume profile.",
+    "**Looks like a deep sweep terminating a ladder, is actually a single shallow hunt:** A single-rung clearance with quick resumption is healthy, not termination. Diagnosis: count rungs cleared in one bar — 1 rung = shallow, 3+ rungs = deep.",
+    "**Looks like a healthy ladder, is actually approaching termination:** Increasing volume across steps while shape remains intact signals incoming termination. Diagnosis: volume trend across the ladder, not just one bar.",
+    "**Looks like a London-engineered ladder, is actually a low-volume Asia drift (A5.1):** Asia low-vol drift can create staircase-looking swings that have no stop concentration to clear. Diagnosis: validate volume and ATR; A5.1 disable may apply."
+  ],
+  "failure_modes": [
+    "**The Ladder Counter:** Places counter-trend limit orders at each rung. As the ladder terminates, each limit fills in sequence and stops out as the cascade continues — maximum-loss profile.",
+    "**The Single-Step Fader:** Fades the shallow single-step hunt. Trend resumes immediately, the fade is stopped out within minutes — misreads continuation as reversal.",
+    "**The Ladder Confusion Trader:** Treats a trending market's sequential new highs as \"ladder liquidity to be swept.\" Sequential new highs ARE the trend; shorting them is fading the dominant flow.",
+    "**The London Ladder Long (Premature):** Buys the Asia lower-high ladder at the upper step before London has determined direction. London may extend the ladder one more step before sweeping — premature entry gets clipped."
+  ],
+  "invalid_if": [
+    "Deep sweep (3+ rungs in one bar) + retracement >100% of ladder base → ladder terminated, original-direction trades void.",
+    "HTF MSS shifts trend direction → ladder context inverts.",
+    "News event during ladder formation → defer to A5.3; ladder context may not survive the print.",
+    "20+ bars without retest of any rung → ladder stale."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A6_Visual_Microstructures/A6.3_Liquidity_Ladders/A6.3_Liquidity_Ladders.md",
+  "schema_version": "1.0"
+}

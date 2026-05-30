@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.10 — Transition Uncertainty Windows",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "range"
+  ],
+  "volatility": "low",
+  "session": "london",
+  "event": "compression",
+  "outcome": "ambiguous",
+  "necessary_conditions": [
+    "Engulfing-pattern detector (bullish/bearish).",
+    "Bar-overlap and two-sided-wick detector.",
+    "Choppiness Index or equivalent (e.g. ADX, efficiency ratio).",
+    "Session and hour-of-day tagging.",
+    "Signal-event log capable of pairing opposing signals within a window."
+  ],
+  "optional_conditions": [
+    "Spread/commission cost feed for target-floor computation.",
+    "HTF context to confirm chop is at session-level, not HTF-level.",
+    "Options-expiry calendar (gamma pinning creates E4.10 zones around large strikes).",
+    "Cross-asset correlation collapse (multiple uncorrelated assets all in chop simultaneously)."
+  ],
+  "false_positives": [
+    "**Looks like E4.10, is actually E4.8:** signals appear to cancel but the conflict is multi-timeframe — fractal mixed regime, not single-scale uncertainty.",
+    "**Looks like E4.10, is actually E4.4:** vol is collapsing but with no signal generation at all — high→low transition, not Fog of War.",
+    "**Looks like E4.10, is actually E4.6 chain:** every \"cancellation\" is a `liquidity_sweep` and reclaim — manipulated `fakeout` events, not equilibrium.",
+    "**Looks like E4.10, is actually `pre_news`:** signals cancel because participants are flat; the window has a known end-time at the release — operationally distinct.",
+    "**Looks like E4.10, is actually a small range:** Choppiness > 60 inside a defined channel where range strategies still work — context overrides."
+  ],
+  "failure_modes": [
+    "**The Pattern Projection:** drawing flags or pennants over messy overlapping candles — projecting order onto chaos.",
+    "**The Prediction:** \"it HAS to move soon\" — chop can persist for days; options decay and swap costs accumulate while the trader waits.",
+    "**The Scalp Trap:** trading 1-min inside 5-min Barbed Wire when spread + commission + slippage > 2-pip target — mathematically doomed.",
+    "**The Recency Bias:** trading based on the last 5 minutes' direction while ignoring the prior 30 minutes of chop — every entry is reversed by mean-reversion.",
+    "**Volume-Vacuum Long:** entering long because volume is low and \"must be accumulation\" — low volume in chop is absence, not preparation."
+  ],
+  "invalid_if": [
+    "Impulse Break (Re-enable #1) fires → withdraw E4.10, accept the breakout side as the new regime candidate (validate with E4.2 checks).",
+    "Structural Definition (Re-enable #2) defines a usable range → demote E4.10 to a defined `range` regime.",
+    "Catalyst arrival (news release, session open) ends the window with a clean directional move → withdraw and re-classify as the new regime print."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.10_Transition_Uncertainty_Windows/E4.10_Transition_Uncertainty_Windows.md",
+  "schema_version": "1.0"
+}

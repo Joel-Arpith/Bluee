@@ -1,0 +1,64 @@
+{
+  "concept_name": "E3.6 — False Directional Continuation",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "transition"
+  ],
+  "volatility": "any",
+  "session": "new_york",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "E3.0 classifier emits `post`.",
+    "News Candle high and low are tracked from the release minute.",
+    "A directional break of either level has occurred."
+  ],
+  "optional_conditions": [
+    "A momentum oscillator is configured for the asset (most reliable confirming signal).",
+    "VWAP is being tracked for the session (enables the VWAP stretch check).",
+    "E5.6 cluster is active (operator likely to chase the false continuation — raises execution risk)."
+  ],
+  "false_positives": [
+    "**Looks like E3.6, is actually E3.4:** the apparent false continuation is the genuine delayed real move arriving late. The diagnostic: E3.4 has the breakout AFTER T+45 with structural integrity; E3.6 has the breakout BEFORE T+45 and shows volume decay.",
+    "**Looks like E3.6, is actually E3.5:** the supposed false break is actually symmetric range testing — neither side commits. Route to E3.5.",
+    "**Looks like E3.6, is actually E3.3:** the trap is occurring inside the T+0 to T+30 chaos window where structure is still meaningless. Treat as E3.3 noise, not E3.6 trap.",
+    "**Looks like E3.6, is actually E5.10:** the \"trap\" is a black-swan reversal too large to be a simple liquidity-seeking move. Escalate to E5.10."
+  ],
+  "failure_modes": [
+    "**Head-Fake:** algo 1 triggers stops above the News High; algo 2 sells those fills back to retail.",
+    "**One-Way Door violation:** strategy enters expecting \"no resistance above\" because the level was just broken; resistance was the absent buy-side flow, not a level on the chart.",
+    "**Volume Lie:** trader trusts the breakout candle's volume; the *next* candle's collapse tells the truth.",
+    "**Breakout Add-On:** trader pyramids into the false continuation.",
+    "**Pullback Buy:** trader buys the pullback to the broken level expecting it to act as support; it doesn't.",
+    "**Validation Bias:** trader's fundamental read agrees with the apparent direction; ignores the technical exit signs.",
+    "**One-Pump Wonder (Volume Decay):** continuation candle has high volume, the next 3 candles have decaying volume — strategy interprets the high-volume bar in isolation.",
+    "**Delta Divergence (Effort vs Result):** new highs with falling cumulative delta — the buying is being absorbed.",
+    "**Orphaned High:** the high prints, then the next 30 minutes trade in the lower half of the breakout candle.",
+    "**Retail Chasing:** the slow-moving discretionary trader sees the move late and enters at the worst price.",
+    "**Lack of Passive Resistance:** strategy assumes the level \"broke for a reason\" — the reason was stop hunting, not flow.",
+    "**Confusing Drift for Trend:** post-breakout sideways drift interpreted as healthy continuation; it is exhaustion.",
+    "**Flag Buyer:** every flag pattern in E3.6 fails — the underlying continuation isn't real.",
+    "**Breakout Trader:** the canonical worst possible entry in this regime.",
+    "**Rubber Band Effect:** price snaps back through the News Candle with no warning.",
+    "**Liquidity Trap:** strategy provides liquidity at the apparent breakout level; absorbed by sellers who knew the move was unsponsored.",
+    "**Rapid Stall:** volatility decays inside 3 candles — trader expects continuation, gets reversal.",
+    "**Re-Entry (Kill Shot):** trader stopped out, re-enters thinking the second attempt will work; the second leg is the trap clearing in the *opposite* direction.",
+    "**Hollow Push:** breakout occurs but with no follow-through bar; the push had no body behind it.",
+    "**One-Pump Failure:** the spike is the whole move; there is no second leg.",
+    "**Asymmetric Wick Expansion:** long upper wicks at 25–40% of range while price drifts up — sellers stepping in on every probe.",
+    "**Technical Break Chase:** trader trusts the technical break in isolation, ignoring the volume/divergence evidence.",
+    "**Retest Fade:** strategy fades the retest of the broken level expecting reversal; the reversal eventually arrives but the fade entry is poorly placed."
+  ],
+  "invalid_if": [
+    "The Trap Clearing path triggers (re-enable in *opposite* direction).",
+    "Consolidation Reset path triggers.",
+    "E5.10 supersedes.",
+    "E3.5 absorption signature emerges (the supposed trap was actually symmetric absorption)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_VS_NO_NEWS/E3.6_False_Directional_Continuation/E3.6_False_Directional_Continuation.md",
+  "schema_version": "1.0"
+}

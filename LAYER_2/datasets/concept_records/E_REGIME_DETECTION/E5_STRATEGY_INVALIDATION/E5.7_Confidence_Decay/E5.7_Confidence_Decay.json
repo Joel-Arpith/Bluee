@@ -1,0 +1,48 @@
+{
+  "concept_name": "E5.7 — Confidence Decay",
+  "concept_type": "invalidation",
+  "regime": [],
+  "volatility": "unstable",
+  "session": "new_york",
+  "event": "confidence_decay",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "The execution layer is timestamping signals, fills, and order modifications.",
+    "A pre-trade checklist exists in machine-readable form (for the Checklist Validation re-enable step).",
+    "A baseline position size is defined per strategy."
+  ],
+  "optional_conditions": [
+    "E5.6 (Repeated Failure Threshold) is also active — confidence decay is the most common downstream effect of a recent loss cluster.",
+    "Recent slippage events have been logged (slippage drives the \"Slippage Tilt\" sub-failure)."
+  ],
+  "false_positives": [
+    "**Looks like E5.7, is actually E5.6:** the symptom is hesitation but the cause is a fresh loss cluster — fix E5.6 first.",
+    "**Looks like E5.7, is actually E5.8:** the high latency is the result of a feed lag, not trader hesitation. Route to E5.8.",
+    "**Looks like E5.7, is actually E5.2:** the resizing happened because ATR changed — sizing was correct, the volatility envelope shifted. Route to E5.2.",
+    "**Looks like E5.7, is actually E5.10:** the click-spam pattern coincides with an active Black Swan trigger. E5.10 supersedes."
+  ],
+  "failure_modes": [
+    "**The Hesitation Tax:** every entry is late by 1–2 minutes, eroding expected value via worse fills.",
+    "**Over-Confirmation:** trader waits for a third confirmation that the strategy's spec does not require — by then the move is mostly complete.",
+    "**Execution Inconsistency:** identical setups receive different sizing, stops, or entry triggers across sessions.",
+    "**The Gun Shy Trader:** trader skips valid signals to avoid further loss after a recent string.",
+    "**The God Mode Complex:** trader doubles position sizes after a winning streak without changing stop distance.",
+    "**The Make-Back Mentality:** sizing inflates specifically on the trade following a loss.",
+    "**The Deer in Headlights:** trader receives the signal, recognizes it, and does nothing.",
+    "**Phantom Patterning:** trader sees patterns the strategy never coded — discretionary overlays on systematic signals.",
+    "**The Slippage Tilt:** a single bad fill produces over-correction (e.g., cancelling the next 5 limit orders).",
+    "**The Safety Size-Down:** position size shrinks after every fill until the strategy can no longer cover costs.",
+    "**The 4 PM Hero:** late-session impulsive trades made to \"finish green.\"",
+    "**The Twitter Follower:** entries triggered by external commentary, not by the strategy's signals."
+  ],
+  "invalid_if": [
+    "The execution contract is officially updated and the measured behavior is in-spec under the new contract.",
+    "The trader is replaced (in a team setting) — counters reset for the new operator.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.7_Confidence_Decay/E5.7_Confidence_Decay.md",
+  "schema_version": "1.0"
+}

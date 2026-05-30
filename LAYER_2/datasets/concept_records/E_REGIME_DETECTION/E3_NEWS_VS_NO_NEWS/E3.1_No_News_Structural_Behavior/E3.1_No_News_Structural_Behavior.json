@@ -1,0 +1,47 @@
+{
+  "concept_name": "E3.1 — No-News Structural Behavior",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "E3.0 classifier is running and has emitted `none` for the current bar.",
+    "Volume series is available with `>= 20` trading days of history for the 20-day average.",
+    "An ADR baseline exists for the asset."
+  ],
+  "optional_conditions": [
+    "Asset is on the major-pair or major-index list (the participation rules are tuned to high-liquidity assets).",
+    "The \"Slow Bleed Reversal\" / \"Ghost Trend\" patterns are visible on the asset's last 4 hours (raises severity, often pairs with E5.5 structural breakdown)."
+  ],
+  "false_positives": [
+    "**Looks like E3.1, is actually E5.8:** the volume reading is wrong because the feed is dropping ticks. Route to E5.8 first.",
+    "**Looks like E3.1, is actually E2 compression:** the compression is real and could resolve into expansion. E3.1 specifically requires *both* low volume AND extended duration; if duration short, route to E2.",
+    "**Looks like E3.1, is actually E3.5:** the no-news state arose after an absorbed event, not from a baseline absence. Route to E3.5.",
+    "**Looks like E3.1, is actually E5.6:** the operator is taking trades in a session where they would not normally (forcing E3.1 violations); the symptom is E5.6 tilt, not E3.1."
+  ],
+  "failure_modes": [
+    "**The \"Technical Pattern\" Illusion:** 2 PM EST, no news, a perfect head-and-shoulders forms; pattern drifts back inside its range over the next 90 minutes because no flow supports the breakdown.",
+    "**The \"Session Hope\":** trader bets `asia` session will trend simply because the prior `new_york` close was directional; participation is too low to carry over.",
+    "**The \"Drift\" Breakout:** price floats above resistance on near-zero volume; the `london` open invalidates the apparent breakout.",
+    "**The \"Slow-Bleed\" Reversal:** rounded top/bottom with no V-shape resolution — strategies built to fade extremes fire late, on what is effectively distribution.",
+    "**Ghost Trends:** price trends for 2 hours while volume declines every candle — appears tradable, isn't.",
+    "**Ping-Pong:** algos cycle price within a 5-pip range; manual scalpers pay spread every leg.",
+    "**No-Fuel Breakout:** the breakout candle clears the level but the next 3 candles fail to extend; structure is honest, energy is absent.",
+    "**Anticipation Long/Short:** position taken in advance of an expected session open or catalyst; the catalyst arrives but in the opposite direction."
+  ],
+  "invalid_if": [
+    "The E3.0 classifier promotes the label from `none` to `pre` or `active`.",
+    "A session-open re-enable condition triggers.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_VS_NO_NEWS/E3.1_No_News_Structural_Behavior/E3.1_No_News_Structural_Behavior.md",
+  "schema_version": "1.0"
+}

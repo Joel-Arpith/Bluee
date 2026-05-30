@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.3 — Low-Vol to High-Vol Transition",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "trend",
+    "range"
+  ],
+  "volatility": "low",
+  "session": "pre_news",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14) series and rolling mean range series at the working timeframe.",
+    "Volume or tick-volume series.",
+    "Session tag for distinguishing `dead` artifacts from real `expansion`.",
+    "An economic-calendar feed (or equivalent) to identify Step-Change catalysts."
+  ],
+  "optional_conditions": [
+    "Implied-volatility input (e.g. options IV) for confirmation of regime change rather than transient spike.",
+    "Cross-asset volatility (e.g. VIX, MOVE) for confirmation of macro-level transition.",
+    "Open interest or large-trade prints for hidden-coil identification.",
+    "Correlation breakdown across related instruments (rises conviction)."
+  ],
+  "false_positives": [
+    "**Looks like E4.3, is actually E4.6:** single wide bar that closes back within range within 1–2 bars — `fakeout` / `liquidity_sweep`.",
+    "**Looks like E4.3, is actually E4.8:** vol expanding in BOTH directions producing a megaphone — mixed regime, not a clean low→high transition.",
+    "**Looks like E4.3, is actually E4.10:** vol rises but signals immediately cancel one another (engulf, then opposite engulf) — uncertainty window.",
+    "**Looks like E4.3, is actually a data artifact:** Sigma Break with zero subsequent expansion — broker tick gap, recalibrate.",
+    "**Looks like E4.3, is actually pre-news pricing-in:** vol rises in the 15 minutes before scheduled release, then collapses on the actual print — see `pre_news`."
+  ],
+  "failure_modes": [
+    "**Fixed Risk Ruin:** a 10-pip stop calibrated on prior `low`-vol session vaporized by a 60-pip ATR jump.",
+    "**The Flash and Fade:** treating a stop-run spike + immediate V-shape recovery as regime change and entering on follow-through that never arrives.",
+    "**The Trend Assumption:** assuming vol expansion = trend; expansion can go BOTH ways (broadening / megaphone) before picking a direction.",
+    "**The Stale Baseline:** computing ATR over a window that still includes the pre-shock low-vol regime — parameter dilution underestimates the new variance.",
+    "**Step-Change Chase:** entering DURING the Step Change rather than after the new regime stabilizes — fills at slippage-blown prices."
+  ],
+  "invalid_if": [
+    "Expansion bar closes back within 0.5× ATR of prior close, AND next bar closes inside prior range → withdraw E4.3, label `fakeout`.",
+    "New ATR regime fails to persist (ATR returns to prior baseline within 1 hour) → withdraw label, treat as transient spike.",
+    "Higher-timeframe context shows the \"expansion\" is one bar of a known broader pattern (e.g. weekly opening drive) → demote severity."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.3_LowVol_to_HighVol/E4.3_LowVol_to_HighVol.md",
+  "schema_version": "1.0"
+}

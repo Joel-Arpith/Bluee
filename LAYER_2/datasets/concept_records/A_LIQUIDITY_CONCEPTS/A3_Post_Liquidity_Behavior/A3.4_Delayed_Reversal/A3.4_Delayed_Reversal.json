@@ -1,0 +1,53 @@
+{
+  "concept_name": "Delayed Reversal After Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "transition",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clear initial sweep of a tagged liquidity pool.",
+    "Time outside the level between 30 and 90 min (strict).",
+    "Consolidation range ≤10 pips from the swept level.",
+    "Consolidation breakout direction opposite to sweep.",
+    "5m MSS confirms in reversal direction.",
+    "Outside ±15 min red-folder news window."
+  ],
+  "optional_conditions": [
+    "HTF (1H/4H) bias aligns with reversal direction.",
+    "London 08:00–10:30 GMT or NY 14:00–16:00 GMT (highest-probability windows).",
+    "EQH/EQL cluster at the originally swept level.",
+    "Untouched opposite-side liquidity exists as reversal target.",
+    "Volume on reversal candle ≥2× consolidation mean.",
+    "Consolidation forms with progressively smaller candle ranges (compression signature)."
+  ],
+  "false_positives": [
+    "**Looks like Delayed Reversal, is actually A3.2 Continuation:** Consolidation forms, then breaks in SAME direction as sweep. Diagnosis — breakout direction is the binary discriminator.",
+    "**Looks like Delayed Reversal, is actually A3.3 Chop (unresolved):** Consolidation extends past 120 min without directional resolution. Diagnosis — clock-out at 90 min and reclassify.",
+    "**Looks like Delayed Reversal, is actually A3.5 Fake Reversal:** Reversal candle prints, counter-trend traders enter, then price re-sweeps the original level. Diagnosis — retracement <38.2% + no MSS = A3.5.",
+    "**Looks like Delayed Reversal, is actually news-driven mean-revert:** Consolidation breaks opposite of sweep on a news print. Diagnosis — calendar check; news-driven moves do not respect A3.4 timing."
+  ],
+  "failure_modes": [
+    "**The Premature Short:** Fading the consolidation at the swept level before the 30-min build completes — caught in the second-leg sweep that defines the trap.",
+    "**The 2-Hour Bag Holder:** Holding the reversal thesis past the 120-min acceptance threshold — converts to a losing A3.2 trend trade.",
+    "**The Re-Entry Short:** After A3.4 reversal hits and counter-trend trader exits at small loss, they re-enter on the next leg — gets hit by the real continuation in original sweep direction (this becomes A3.5 territory).",
+    "**The Wide-Stop Reversal:** Placing stop above/below the entire consolidation block — sized correctly, the trade rarely fills RR; sized wrong, the stop is too far for proper risk.",
+    "**The Asia A3.4 Trade:** Applying A3.4 to Asia-session post-sweep behavior — Asia is structural chop, not delayed trap."
+  ],
+  "invalid_if": [
+    "Time outside level exceeds 120 min — defer to A3.2 / range acceptance.",
+    "Consolidation breaks in SAME direction as initial sweep.",
+    "Consolidation widens beyond 15-pip range (regime ambiguity).",
+    "No 5m MSS within 6 bars of consolidation breakout.",
+    "Reversal stalls before reclaiming pre-sweep structure."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A3_Post_Liquidity_Behavior/A3.4_Delayed_Reversal/A3.4_Delayed_Reversal.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,41 @@
+{
+  "concept_name": "Session Transition Failures",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "regime_transition",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "An active inter-session handoff window.",
+    "Incoming participants pricing the prior session as opportunity, not anchor.",
+    "A liquidity discontinuity (delayed injection, settlement, or dual open/close flows)."
+  ],
+  "optional_conditions": [
+    "A Frankfurt/pre-open breakout serving as liquidity generation.",
+    "Portfolio rebalancing inside the London Fix.",
+    "A passive Asia drift feeding the opposing London move.",
+    "Lunch-hour participation drop deepening the dead zone."
+  ],
+  "false_positives": [
+    "**Continuation Relay:** looks like a Relay Failure but NY extends London on a conviction day; discriminator is London ADR consumption and news context.",
+    "**Real Overlap Break:** looks like whipsaw but is a clean directional close with volume; discriminator is survival of the 08:00–11:00 EST window.",
+    "**Persistent Fix Move:** looks like a snap-back artifact but holds past 11:30 EST; discriminator is post-window persistence."
+  ],
+  "failure_modes": [
+    "Expecting London to continue into NY: NY reverses the entire London move (Relay Failure).",
+    "Entering Frankfurt breakouts: London reverses them to fuel the real drive.",
+    "Trading the overlap with standard stops: dual flows whipsaw price to clear both sides.",
+    "Holding through 17:00 EST: rollover spread widening (~5×) triggers stops despite no price move."
+  ],
+  "invalid_if": [
+    "A conviction/news day converting the handoff into a clean continuation relay.",
+    "A directional close surviving the overlap window.",
+    "A Fix-window move that holds beyond 11:30 EST."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D4_Session_Transitions/D4.1_Session_Transition_Failures/D4.1_Session_Transition_Failures.md",
+  "schema_version": "1.0"
+}

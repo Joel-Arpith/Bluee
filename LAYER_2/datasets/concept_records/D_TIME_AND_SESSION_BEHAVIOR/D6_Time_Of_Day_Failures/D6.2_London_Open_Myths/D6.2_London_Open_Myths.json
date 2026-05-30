@@ -1,0 +1,39 @@
+{
+  "concept_name": "London Open Myths",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "expansion",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A trader holding a London Open behavior as inevitable.",
+    "A non-conforming environment (trend day / both-sided expansion / churn) contradicting the myth.",
+    "An action taken on the myth (fading a break, placing a stop at a London extreme, expecting clean direction)."
+  ],
+  "optional_conditions": [
+    "Late-Asia momentum continuing through London.",
+    "Strong-trend NY breaching London extremes.",
+    "A thick, multi-revisit range around the London open."
+  ],
+  "false_positives": [
+    "**Real Judas Day:** looks like the myth failing but the manipulation genuinely occurs; discriminator is the 2–5 candle reclaim.",
+    "**Rotational London Extreme:** looks like a stop-run risk but London legitimately marks the daily High/Low on a range day; discriminator is trend vs. rotation.",
+    "**Clean Injection:** looks like churn-risk but London clarifies one direction; discriminator is revisit count (<3)."
+  ],
+  "failure_modes": [
+    "Fading a genuine continuation break because it is \"manipulation time.\"",
+    "Placing stops above/below London extremes that trend days run.",
+    "Reading \"thick\" London volume as a clean directional signal and getting whipsawed by churn."
+  ],
+  "invalid_if": [
+    "A confirmed reclaim-within-2–5-candles Judas (Bank Run thesis valid that day).",
+    "A rotational day where London legitimately prints the daily extreme.",
+    "A clean single-direction injection with <3 revisits of the open."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D6_Time_Of_Day_Failures/D6.2_London_Open_Myths/D6.2_London_Open_Myths.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,47 @@
+{
+  "concept_name": "E2.1 — Low Volatility Compression",
+  "concept_type": "regime",
+  "regime": [
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14), NR-rank, and volume series are available on the operating timeframe.",
+    "A 100-bar baseline ATR is computable (no fresh-instrument cold-start).",
+    "A 20-bar volume median is computable.",
+    "Session classifier is active so `dead` / `pre_news` windows can be excluded."
+  ],
+  "optional_conditions": [
+    "Bollinger Band width is at a 100-bar minimum (confirms compression visually).",
+    "Higher-timeframe regime is also `range` (raises confidence).",
+    "ADX(14) is below 15 (confirms absence of directional pressure).",
+    "Order book depth is below its session median (confirms passive flow)."
+  ],
+  "false_positives": [
+    "**Looks like E2.1, is actually `pre_news` session lull:** ATR drops but a scheduled event is within 30 minutes — route to E4 transition, not compression.",
+    "**Looks like E2.1, is actually E2.7 (Volatility Decay):** ATR is below baseline but is still actively falling with a negative slope — this is decay, not a stable compression floor. Wait for the slope to flatten.",
+    "**Looks like E2.1, is actually E2.3 (Contraction After Expansion):** compression-grade ATR but the prior 1–2 hours contained a >3× ATR shock; this is post-shock contraction with unresolved structure, not benign compression.",
+    "**Looks like E2.1, is actually `dead` session artifact:** Asia lunch / late-US thinness — flag as session-driven, not regime."
+  ],
+  "failure_modes": [
+    "**The Anticipator:** entering a breakout before the ignition candle closes; the system buys the wick that gets sold back into the block.",
+    "**The Boredom Trade:** operator forces a trade during the coma because no signals are firing; nearly all such trades are scratches or losses on spread.",
+    "**The Reversal Fade:** fading the eventual breakout candle on the thesis that \"it's still compression\" — fades the regime change itself.",
+    "**The Turtle Head:** acting on a probe that pokes above/below the block without follow-through; the candle closes back inside and reverts.",
+    "**The Tight-Stop Bleed:** small stops calibrated to the coma get hit by every random tick because the noise floor IS the stop distance."
+  ],
+  "invalid_if": [
+    "The re-enable criteria fire (treated as a regime transition into `expansion` — see E2.4).",
+    "A scheduled news release occurs (label transitions to event-driven volatility — see E2.5 or E2.2).",
+    "ATR(14) crosses back above 0.75× baseline with rising slope for `>= 2` consecutive bars.",
+    "A structural break (BoS) prints on the operating timeframe with volume confirmation."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.1_Low_Volatility_Compression/E2.1_Low_Volatility_Compression.md",
+  "schema_version": "1.0"
+}

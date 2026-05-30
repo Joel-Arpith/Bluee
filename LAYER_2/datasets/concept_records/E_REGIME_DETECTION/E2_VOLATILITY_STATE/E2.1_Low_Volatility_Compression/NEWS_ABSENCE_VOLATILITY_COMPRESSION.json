@@ -1,0 +1,19 @@
+{
+  "concept_name": "News-Absence: Low-Volatility Compression",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.1,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.1_Low_Volatility_Compression/NEWS_ABSENCE_VOLATILITY_COMPRESSION.md",
+  "schema_version": "1.0"
+}

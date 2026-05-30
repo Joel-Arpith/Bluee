@@ -1,0 +1,48 @@
+{
+  "concept_name": "E2.2 — High Volatility Expansion",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "transition"
+  ],
+  "volatility": "high",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14), bar-range, and volume series available on the operating timeframe.",
+    "A 100-bar baseline ATR is computable.",
+    "Higher-timeframe structural reference points (H4 pivots, daily levels) loaded.",
+    "Spread feed available so spread-widening can be cross-checked."
+  ],
+  "optional_conditions": [
+    "Economic calendar shows an active high-impact release window (raises confidence and routes to E2.5 if shock-shaped).",
+    "Correlated assets are also in expansion (raises severity, suggests macro driver).",
+    "Order book depth has thinned to below session-median on the dominant side.",
+    "VIX (or equivalent vol index) is in its top decile."
+  ],
+  "false_positives": [
+    "**Looks like E2.2, is actually E2.5 (Sudden Volatility Shock):** range is large but lasts <15 minutes and reverts to pre-shock — route to E2.5, not E2.2.",
+    "**Looks like E2.2, is actually E2.4 (Expansion After Compression):** ATR is high but this is the first expansion candle out of a coil; needs follow-through before being labelled sustained expansion.",
+    "**Looks like E2.2, is actually E2.6 (Sustained Elevated Volatility):** high range but candles are directionally alternating rather than one-way — this is thrash, not expansion.",
+    "**Looks like E2.2, is actually a range-extreme sweep:** wide bar but closes back inside a defined range — this is a liquidity grab, not regime expansion."
+  ],
+  "failure_modes": [
+    "**The Overextended Fade:** counter-trend short into a parabolic lift on a \"must be exhaustion\" thesis; large candles signal ease of movement, not exhaustion.",
+    "**The Precision Limit:** placing a limit at an FVG or block during Level 2/3 expansion; the level gets sliced and the order fills mid-impulse.",
+    "**The News Scalp:** trying to mean-revert the news candle itself; spread widens past expected RR and slippage destroys the edge.",
+    "**The Parabolic Buy:** chasing the third+ extending bar at market; entries fill at the worst price of the impulse.",
+    "**The Structural Anchor:** assuming a daily pivot will hold during Level 3 expansion; it won't, by definition (Level 3 = structure failure ~90% of the time)."
+  ],
+  "invalid_if": [
+    "Re-enable criteria fire (downgrade to `medium` volatility, regime may shift to `trend` or `transition`).",
+    "A reversal candle prints with `>= 2×` ATR range against the impulse direction with volume — this is a regime flip, not a continuation.",
+    "A scheduled news event ends and price reverts inside the pre-news range within 60 minutes — relabel as E2.5 (event shock), retire E2.2.",
+    "Higher-timeframe structure confirms acceptance of new range — expansion has resolved into a new `trend` regime, label is retired."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.2_High_Volatility_Expansion/E2.2_High_Volatility_Expansion.md",
+  "schema_version": "1.0"
+}

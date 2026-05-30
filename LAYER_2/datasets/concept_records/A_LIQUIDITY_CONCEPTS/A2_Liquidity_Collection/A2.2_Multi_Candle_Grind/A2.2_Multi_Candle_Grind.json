@@ -1,0 +1,50 @@
+{
+  "concept_name": "A2.2 — Multi-Candle Grind",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "3+ consecutive bars with overlapping bodies.",
+    "Direction of drift toward an identifiable A1 level.",
+    "Measurable body-size trend across the grind.",
+    "Measurable volume trend across the grind."
+  ],
+  "optional_conditions": [
+    "Asia session timing for absorption context.",
+    "Trend context (HTF up or down) for continuation classification.",
+    "Cross-reference confluence with A1.3 reference levels at the drift target.",
+    "Volume profile showing the grind occurring in a low-volume node — supports absorption."
+  ],
+  "false_positives": [
+    "**Looks like a grind, is actually compression (E2.1):** boundaries are bilateral, not unidirectional; reclassify and apply compression rules.",
+    "**Looks like absorption, is actually exhaustion:** declining bars and volume in a late-stage trend signal trend exhaustion, not pre-sweep absorption.",
+    "**Looks like continuation grind, is actually a flag-to-failure:** grind looks trend-aligned but resolves against the trend on news — the divergence gate (volume) was missed.",
+    "**Looks like a grind, is actually `dead`-zone chop:** small bars without directional drift; no level is being approached.",
+    "**Looks like a grind, is actually two distinct moves:** first 2 bars are one micro-impulse, next 3 are another — not a single grind sequence."
+  ],
+  "failure_modes": [
+    "**The Continuation Fade:** Shorting a continuation grind into resistance because \"the level is obvious\" — the grind is accumulating breakout longs, the fade gets steamrolled on break.",
+    "**The Compression Confusion:** Treating an E2.1 compression box as a directional grind — taking a directional trade on a regime whose breakout direction is random.",
+    "**The Dead-Zone Grind Trade:** Trading a grind during lunch or late Asia — no catalyst to resolve the absorption, the trade times out.",
+    "**The First-Reversal-Bar Entry:** Entering counter-trend on the first bar that breaks the grind's overlap — one bar is not yet a sweep; require A2.1/A2.3 anatomy.",
+    "**The Absorption-Then-Trend-Trap:** Buying expected reversal off a \"decelerating grind\" that was actually exhaustion of a counter-trend — the reversal of the grind direction continues the larger trend."
+  ],
+  "invalid_if": [
+    "Grind boundary widens bilaterally into a defined box → reclassify as E2.1 compression.",
+    "A single impulsive body-dominant bar breaks the overlap pattern → grind is over; the next concept (sweep, breakout, or BOS) takes over.",
+    "News print during the grind window → grind classification invalidated; re-evaluate post-print.",
+    "Grind exceeds 10 bars without resolution → reclassify as compression or chop."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A2_Liquidity_Collection/A2.2_Multi_Candle_Grind/A2.2_Multi_Candle_Grind.md",
+  "schema_version": "1.0"
+}

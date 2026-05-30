@@ -1,0 +1,54 @@
+{
+  "concept_name": "Micro-Trend Inside Macro-Range",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "HTF (1H/4H) confirmed range with ≥2 boundary touches each side, ≥20 bars duration, overlap >75%.",
+    "LTF (5m/15m) shows valid HH/HL or LL/LH structure meeting E1.1 qualifiers.",
+    "LTF trend direction is BETWEEN macro-low and macro-high (not breaking either).",
+    "HTF oscillators neutral/ranging while LTF shows momentum."
+  ],
+  "optional_conditions": [
+    "Velocity decay as micro-trend approaches macro edge.",
+    "Idiosyncratic action (correlated assets NOT confirming).",
+    "Entire micro-trend fits inside 1–2 HTF candles.",
+    "HTF candle close inside range body (no outside close).",
+    "LTF momentum oscillators making divergence near macro edge.",
+    "Time-of-day approaching session-typical rotation completion."
+  ],
+  "false_positives": [
+    "**Looks like micro-in-macro, is actually a genuine breakout:** LTF trend that DOES break macro boundary and holds. Diagnosis: monitor body close at macro edge; if ≥3 LTF bars hold outside, withdraw E1.5, apply transition logic.",
+    "**Looks like micro-in-macro, is actually HTF trend with LTF noise (E1.6):** HTF is trending, LTF showing rotational micro-trends. Diagnosis: verify HTF is range, not trend, before applying E1.5.",
+    "**Looks like micro-in-macro, is actually Asia pre-London positioning:** LTF directional drift in dead session that breaks at London open. Diagnosis: time-of-day check.",
+    "**Looks like micro-in-macro, is actually structural overlap (E1.9):** broadening megaphone on HTF can look like range. Diagnosis: measure HTF boundary slope; flat = range, expanding = overlap.",
+    "**Looks like micro-in-macro, is actually exhaustion (E1.4):** LTF trend stalling near macro edge could be E1.4 exhaustion rather than terminal-zone deceleration. Diagnosis: E1.4 has velocity flatline regardless of macro context; E1.5 has velocity decay specifically near macro boundary."
+  ],
+  "failure_modes": [
+    "**Breakout hallucination:** trader extrapolates micro-momentum into macro-breakout expectation; holds position past macro boundary expecting \"blue sky\"; gets V-shape reversed. Detection: enforce macro boundary as hard target.",
+    "**Trailing stop gap-out:** trader uses LTF-based trailing stop; macro-boundary reversal candle gaps through stop, fills at far worse price. Detection: use macro-aware stops, exit at boundary not after.",
+    "**Timeframe confusion:** trader analyzes M5 trend, manages on H1; on H1 the position appears flat (inside-bar) and gets neglected. Detection: pick one timeframe per trade and stick to it.",
+    "**Late entry near macro edge:** trader enters LTF trend when price is already within 10% of macro boundary; almost no edge left. Detection: proximity check before entry; <10% proximity = no new entries.",
+    "**Counter-rotation entry against macro:** trader sees LTF trend, enters in micro direction, but the macro rotation already flipped (LTF lag); micro-trend dies immediately. Detection: confirm HTF candle direction aligns with intended micro entry.",
+    "**Misread HTF range as trend:** trader sees slight HTF tilt and labels HTF as trending, ignoring boundary structure; uses E1.6 framework instead of E1.5. Detection: require ≥2 HTF boundary touches each side to confirm range."
+  ],
+  "invalid_if": [
+    "LTF body close beyond macro boundary, holds ≥3 LTF bars without re-entry.",
+    "HTF CHoCH against the prior range structure (range itself invalidated).",
+    "HTF boundary touches exceed 4 each side without break (define wider range, re-measure proximity).",
+    "HTF candle closes outside the range with body majority outside.",
+    "Correlated assets begin confirming same direction (idiosyncratic claim withdrawn).",
+    "Tier-1 news event triggers structural break of HTF range."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.5_Micro_Trend_Inside_Macro_Range/E1.5_Micro_Trend_Inside_Macro_Range.md",
+  "schema_version": "1.0"
+}

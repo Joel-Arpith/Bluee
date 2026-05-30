@@ -1,0 +1,54 @@
+{
+  "concept_name": "E3.3 — Immediate Post-News Distortion",
+  "concept_type": "regime",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "high",
+  "session": "new_york",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "E3.0 classifier emits `active` or `post`.",
+    "Calendar confirms a Tier-1 or Tier-2 release within the prior 30 minutes, OR an unscheduled headline trigger fired.",
+    "1-minute bar data is available with `<= 5s` ingestion latency."
+  ],
+  "optional_conditions": [
+    "Position is open into the release (raises severity; permits risk-reduction closes, blocks adds and stop modifications).",
+    "E5.6 cluster is already active (the news event is being chased into existing tilt).",
+    "Asset is correlated with a major-cluster move (DXY, equities lead, currencies follow on lag)."
+  ],
+  "false_positives": [
+    "**Looks like E3.3, is actually E5.10:** the 1-minute range exceeds 5× ATR — escalate to E5.10 immediately.",
+    "**Looks like E3.3, is actually E3.4:** the volatility chaos is over but new structure has not yet formed — route to E3.4.",
+    "**Looks like E3.3, is actually E5.8:** the wick forest is a feed reconnection artifact, not real market behavior. Route to E5.8.",
+    "**Looks like E3.3, is actually E3.5:** the post-news volatility is being absorbed without directional commitment — both highs and lows are tested, neither holds. Route to E3.5.",
+    "**Looks like E3.3, is actually E3.6:** a clean directional break has occurred but is a trap that will reverse. Route to E3.6."
+  ],
+  "failure_modes": [
+    "**Whiff (Liquidity Gap):** price moves through 30 pips of empty book with no resting orders.",
+    "**Algo Fight (Rapid Alternation):** opposing HFT systems trade against each other inside a 5-pip range every 100ms.",
+    "**Ghost Structure (Overlapping Impulse):** a huge initial move and its reversal overlap 80–90% — both candles \"exist\" but no real structure was formed.",
+    "**News Scalper:** trader fires at T+30 seconds because the candle is green; the candle reverses by T+60 seconds.",
+    "**Fader:** trader shorts at T+5 minutes because price has \"moved too far\"; price continues.",
+    "**Reaction Trade:** entry on the second tick after release.",
+    "**Fading Hero:** trader counter-trades the move based on technical extension when extension is the dominant feature of the regime.",
+    "**Retest Lie:** price pulls back to a pre-news level; the level no longer exists — order book has been wiped.",
+    "**Volatility Spasms:** small position taken into a 5-sigma minute; instant stop-out.",
+    "**Intrabar Persistence (the Whip):** the 1-minute candle prints a wide range but closes near open; intrabar fills are all near the extremes.",
+    "**Liquidity Refill Spike:** late aftershock at T+5 to T+10 minutes when resting orders re-enter; replicates the original signal, traps replays.",
+    "**Retest Explosion:** the \"retest\" of the new range high explodes past it because there is no resistance yet.",
+    "**Fade Failure:** mean-reversion trade at the supposed extreme fails because the extreme has no defenders.",
+    "**Structure Trap:** the apparent new range is invalidated by the Echo spike at T+5 to T+10."
+  ],
+  "invalid_if": [
+    "Both re-enable criteria are met for `>= 3` consecutive bars.",
+    "Time exceeds T+30 minutes and no chaos signals remain — transition to E3.4 governance.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_VS_NO_NEWS/E3.3_Immediate_Post_News_Distortion/E3.3_Immediate_Post_News_Distortion.md",
+  "schema_version": "1.0"
+}

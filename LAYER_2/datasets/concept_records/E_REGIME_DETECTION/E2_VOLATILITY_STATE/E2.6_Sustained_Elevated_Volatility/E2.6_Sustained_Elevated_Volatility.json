@@ -1,0 +1,49 @@
+{
+  "concept_name": "E2.6 — Sustained Elevated Volatility",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "high",
+  "session": "london",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14), bar-direction, and bar-range series available on the operating timeframe.",
+    "A 100-bar baseline ATR is computable.",
+    "Strategy parameter history is available (so recalibration can be validated).",
+    "A consolidation-detector (sub-period of below-average range inside the elevated window) is implementable."
+  ],
+  "optional_conditions": [
+    "News calendar shows ongoing high-impact items spanning the elevated window (raises confidence the regime is information-driven).",
+    "Higher-timeframe volatility (e.g., daily ATR) is also elevated (confirms not a single-TF artifact).",
+    "VIX or equivalent vol index is in top quartile and stable (not spiking and reverting).",
+    "Correlated assets show the same sustained elevation (confirms macro driver)."
+  ],
+  "false_positives": [
+    "**Looks like E2.6, is actually E2.2 (`expansion`):** ATR is elevated and direction is consistent — this is one-way trend, not thrash. Recheck directional-consistency criterion.",
+    "**Looks like E2.6, is actually E2.7 (Volatility Decay):** ATR is elevated but actively falling — route to decay, not sustained elevation.",
+    "**Looks like E2.6, is actually E2.5 aftermath:** the elevation is the natural post-shock noise that will resolve within an hour — wait out the 60-minute cooldown before classifying.",
+    "**Looks like E2.6, is actually E2.9 (Regime Drift):** the elevation isn't 2× of an old baseline — the baseline itself has been creeping up over days, and current ATR is normal for the new baseline. Recompute baseline."
+  ],
+  "failure_modes": [
+    "**The Wide-Range Breakout Illusion:** treating each wide candle as a breakout signal; in a thrash regime, opposite-direction wide candles follow with high frequency.",
+    "**The Normalization Bias:** fading the elevated volatility on the thesis that \"it will revert\"; sustained elevation can last days, especially during ongoing news cycles.",
+    "**The Static-Stop Bleed:** running pre-elevation stop sizes; every legitimate signal stops out on noise before resolving.",
+    "**The Tight Re-Enable:** lifting the disable on the first 30-minute lull without confirming ATR slope and parameter recalibration; the regime resumes and prior signals are stopped immediately.",
+    "**The Confidence Inflation:** sizing up because \"the moves are big now\"; the larger moves are accompanied by larger noise — RR has not actually improved."
+  ],
+  "invalid_if": [
+    "ATR(14) decays to `< 1.5×` baseline for `>= 5` consecutive bars — relabel as E2.7 (decay) and proceed via that path.",
+    "Directional consistency rises (`>= 8 of 10` bars in same direction) — relabel as E2.2 expansion / `trend`.",
+    "The 100-bar baseline itself rises to absorb the elevation (drift overtake) — relabel as E2.9.",
+    "A fresh shock fires (E2.5 triggers) — E2.5 supersedes and the cooldown clock starts fresh."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.6_Sustained_Elevated_Volatility/E2.6_Sustained_Elevated_Volatility.md",
+  "schema_version": "1.0"
+}

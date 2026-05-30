@@ -1,0 +1,50 @@
+{
+  "concept_name": "E4.2 — Range to Trend",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "london",
+  "event": "fake_breakout",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clearly defined `range` regime (E2 range label active for ≥ 20 bars).",
+    "Volume or tick-volume series for breakout vs. interior comparison.",
+    "ATR(14) or equivalent for displacement and extension measurement.",
+    "VWAP or anchored VWAP to measure tether escape."
+  ],
+  "optional_conditions": [
+    "Higher-timeframe trend alignment (raises conviction substantially).",
+    "Order-book imbalance or footprint showing absorbed offers (upside) or bids (downside) at the boundary.",
+    "Open-interest or commitment data showing positioning ahead of the break.",
+    "Session = `london` open or `new_york` open (highest-quality breakouts)."
+  ],
+  "false_positives": [
+    "**Looks like E4.2, is actually E4.6:** single expansion candle clearing the level by ≤ 5 pips, immediate reclaim — `liquidity_sweep`, not initiation.",
+    "**Looks like E4.2, is actually E4.5:** \"soft break\" — price drifts past the level on sub-average volume with no displacement body and no role flip.",
+    "**Looks like E4.2, is actually E4.3:** vol expansion driven by `expansion`/shock that resolves as broadening, not trend — see E4.3 megaphone risk.",
+    "**Looks like E4.2, is actually E4.8:** Daily ranging, 15-min \"breakout\" — fractal conflict, the higher timeframe owns the trade.",
+    "**Looks like E4.2, is actually a channel:** post-break candle overlap > 50% — this is a sloped range, not a trend."
+  ],
+  "failure_modes": [
+    "**The Stop Order Entry:** resting buy-stop one pip above range high, filled at the absolute top tick by liquidity-providing market makers.",
+    "**The Anticipation Buy:** \"it has tested this so many times it must break\" — anticipatory entry into the very orders being filled against the trader.",
+    "**The FOMO Chase:** entering after the displacement leg is already > 3× ATR extended — buying maximum risk at minimum reward.",
+    "**Channel as Trend:** treating a sloped range with > 50% candle overlap as a trend and over-leveraging on continuation entries.",
+    "**News-Hook Trap:** break fires exactly 2 minutes before scheduled `pre_news` — entry is exit liquidity for pre-positioned flow."
+  ],
+  "invalid_if": [
+    "SFP within 1 bar of the displacement candle → withdraw E4.2, label `fakeout` (E4.6).",
+    "Price closes back inside the pre-break range within 3 bars → invalidate; treat retest direction as the dominant side.",
+    "Higher-timeframe `range` boundary in opposite direction is encountered before role-flip retest → demote conviction, expect mean reversion.",
+    "If post-break leg shows ≥ 50% body overlap across 5+ bars, re-label as channel / sloped range, not `trend`."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.2_Range_to_Trend/E4.2_Range_to_Trend.md",
+  "schema_version": "1.0"
+}

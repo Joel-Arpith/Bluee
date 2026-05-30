@@ -1,0 +1,47 @@
+{
+  "concept_name": "E2.8 — Volatility Asymmetry",
+  "concept_type": "regime",
+  "regime": [
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Per-bar direction and range data on the operating timeframe.",
+    "ATR(14) baseline available.",
+    "A 20-bar rolling window for VR computation.",
+    "Strategy class metadata (with-trend vs counter-trend) to know what to disable."
+  ],
+  "optional_conditions": [
+    "Order-book imbalance feed showing depth concentrated on one side (confirms asymmetry mechanically).",
+    "Higher-timeframe trend agrees with the skew direction (raises confidence).",
+    "Correlated assets show the same skew direction (confirms macro driver).",
+    "News flow has a directional bias (e.g., hawkish surprises align with bearish skew)."
+  ],
+  "false_positives": [
+    "**Looks like E2.8, is actually E2.2 (`expansion`):** large bars in one direction across 10+ bars but counter-direction bars are absent entirely — this is one-way expansion, not skewed asymmetry (true skew has small counter-bars, not no counter-bars).",
+    "**Looks like E2.8, is actually `trend`:** with-trend bars are larger but counter-bars are still `>= 0.5×` ATR — this is normal trending behavior, not the structural skew that disables fading.",
+    "**Looks like E2.8, is actually a single news-bar artifact:** the 20-bar window is dominated by one event candle — recompute excluding event bars.",
+    "**Looks like E2.8, is actually E2.6 (Sustained Elevated):** ATR is broadly high and bar variance is large, but direction is inconsistent — this is thrash, not skew. Check directional displacement."
+  ],
+  "failure_modes": [
+    "**The Exhaustion Misread:** treating large with-trend bars as exhaustion to fade; in a strong skew, large bars signal ease of movement, not exhaustion.",
+    "**The Correction Illusion:** treating a sharp counter-direction wick during a bullish skew as the start of a reversal; it is most often a liquidity reset that re-arms the dominant direction.",
+    "**The Pause-Bar Buy:** entering counter-trend on small consolidation bars assuming they are accumulation; in a skew, pause bars on the weak side are just absorption before the next impulse.",
+    "**The Symmetric-Stop Bleed:** using equal stop/target distances in a skewed regime; the counter-trend side has insufficient range to deliver target.",
+    "**The Skew-Continuation Chase:** assuming an extreme skew continues forever; extreme skews tend to resolve via violent two-sided regime changes — chasing the tail is high-tail-risk."
+  ],
+  "invalid_if": [
+    "VR recovers to `>= 0.85` for `>= 5` bars (symmetry restored).",
+    "Net displacement drops below 60% in either direction over the last 20 bars (balance restored).",
+    "A counter-direction bar `>= 2.0×` ATR baseline prints with volume confirmation — this is a regime-flip candidate; downgrade E2.8 and check for opposite-direction skew or expansion.",
+    "The higher-timeframe regime classifier reclassifies the asset to `range` — the local skew is a sub-window artifact, retire E2.8."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.8_Volatility_Asymmetry/E2.8_Volatility_Asymmetry.md",
+  "schema_version": "1.0"
+}

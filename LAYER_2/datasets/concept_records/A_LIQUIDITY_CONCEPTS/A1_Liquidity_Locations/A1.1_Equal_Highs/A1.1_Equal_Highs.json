@@ -1,0 +1,49 @@
+{
+  "concept_name": "A1.1 — Equal Highs (EQH)",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Two or more swing highs within a ≤ 2-pip band.",
+    "Clean swing structure at each touch (identifiable pullback between highs).",
+    "A recognizable HTF bias to qualify the sweep as distribution vs. acceleration.",
+    "Session tagging to determine likely sweep window."
+  ],
+  "optional_conditions": [
+    "Confluence with a reference level (PDH, PWH, round number) within 5 pips — raises conviction.",
+    "Declining volume across successive touches — supports distribution intent.",
+    "Asia retains EQH into London — primes the highest-probability London sweep.",
+    "HTF in premium zone (above 50% of swing range) — supports counter-trend sweep thesis."
+  ],
+  "false_positives": [
+    "**Looks like EQH, is actually sequential higher-highs:** each high is marginally higher than the last; treat as trend continuation, not BSL target.",
+    "**Looks like EQH, is actually a compression (E2.1):** the equal highs are one boundary of a compression box; breakout direction is random, do not pre-position for a sweep-reversal.",
+    "**Looks like EQH, is actually a news spike top:** the second high formed during a news candle; the cluster is synthetic, not organic.",
+    "**Looks like EQH being swept, is actually a BOS:** body closes outside and holds; the EQH was a continuation reload, not a distribution top.",
+    "**Looks like EQH reclaim, is actually a deeper pullback inside a trend:** reclaim is shallow and trend resumes — the \"reversal\" was a flag, not a turn."
+  ],
+  "failure_modes": [
+    "**The EQH Counter-Trend Short:** Shorting an EQH sweep in a strong bull trend — the sweep is acceleration fuel, the stops above feed the next leg up. Result: stopped out as the BSL clears and price extends.",
+    "**The First-Touch Reversal:** Entering counter-trend on the first sweep wick without waiting for body reclaim — wick may be the start of a body-wick sweep that continues, not a wick-only rejection.",
+    "**The Universal Sweep Assumption:** Assuming every EQH is a sweep target without checking whether HTF has approached a premium zone — EQH in the lower half of HTF range is more likely continuation than distribution.",
+    "**The Chop-EQH Trade:** Treating two random highs in a choppy session as a structural EQH — there is no order pool to sweep, the trade has no edge.",
+    "**The Acceptance Hold:** Holding a counter-trend short while price sits beyond the EQH for > 30 min — the level has been accepted, the thesis is invalidated, refusal to exit compounds the loss."
+  ],
+  "invalid_if": [
+    "Body close beyond the EQH band that holds ≥ 30 min → withdraw EQH-as-target, treat as BOS.",
+    "HTF prints `continuation` / expansion in the EQH direction → demote EQH severity; treat as fuel.",
+    "Two or more successive body closes outside the EQH band → distribution thesis dead; the cluster has been broken structurally.",
+    "News print confirms the breakout direction → withdraw EQH reversal expectation."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A1_Liquidity_Locations/A1.1_Equal_Highs/A1.1_Equal_Highs.md",
+  "schema_version": "1.0"
+}

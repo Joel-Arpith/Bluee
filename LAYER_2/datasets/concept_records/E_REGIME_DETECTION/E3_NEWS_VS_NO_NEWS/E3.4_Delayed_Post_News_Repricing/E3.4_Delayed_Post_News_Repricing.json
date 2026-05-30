@@ -1,0 +1,53 @@
+{
+  "concept_name": "E3.4 — Delayed Post-News Repricing",
+  "concept_type": "regime",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "E3.0 classifier emits `post`.",
+    "T+15 minutes have elapsed since the confirmed release.",
+    "ATR and spread normalization metrics are available per-bar."
+  ],
+  "optional_conditions": [
+    "A second scheduled event lies within the next 4 hours (E3.4 ends early; route to E3.2 for the second event).",
+    "Correlated assets are also in E3.4 (raises directional confidence for the session-handover re-enable).",
+    "E5.7 confidence decay was active during the release (raises operational risk on re-enable)."
+  ],
+  "false_positives": [
+    "**Looks like E3.4, is actually E3.3:** chaos hasn't actually subsided; spreads still wide. Stay in E3.3.",
+    "**Looks like E3.4, is actually E3.5:** ATR is fully normalized but no directional move is forming — this is absorption, not delay. Route to E3.5.",
+    "**Looks like E3.4, is actually E3.6:** an apparent directional break has occurred but is a trap. Route to E3.6.",
+    "**Looks like E3.4, is actually E1 normal trend:** post-event window has formally expired and a clean trend regime exists; promote to E1 with full structural re-enable.",
+    "**Looks like E3.4, is actually E5.10:** the secondary aftershock exceeds black-swan thresholds. Escalate to E5.10."
+  ],
+  "failure_modes": [
+    "**Chasing Algo:** trader buys the high at T+45 minutes — that high is short-covering by HFT desks closing their initial reaction trades, not real demand.",
+    "**Fundamental Bias:** trader treats their reading of the news content as a signal and trades into the apparent direction; institutional positioning is still rebalancing.",
+    "**Assumption of Clarity:** trader sees the post-news range and assumes the market has \"decided\" — institutions haven't yet committed.",
+    "**FOMO Chaser:** trader enters at T+60 because the move has gone \"far enough to be real\" — frequently the exhaustion point of the HFT leg.",
+    "**Fake Reversal Trader:** trader counter-trades at the post-news extreme expecting reversion; if the delayed real move agrees with the initial direction, the reversion fails.",
+    "**Saturated State:** trader holds a position from before the release through E3.3 and into E3.4 — the original thesis is dead but the position remains.",
+    "**Barbed Wire Decay:** price compresses, explodes, compresses, explodes — trader enters on the first explosion; second compression stops them out.",
+    "**Late Session Pulse:** news at 08:30 EST, no move; volatility expansion arrives at 14:00 EST — trader missed it because they had stopped paying attention by then.",
+    "**Volatility Normalization without Structure:** ATR is calm but no structural anchor exists — trades fire on small bars that turn into the start of the delayed move in the opposite direction.",
+    "**Return to Range Trap:** strategy fades the perceived range; price breaks the range on the delayed real move.",
+    "**Tight Stop Re-entry:** trader uses pre-news stop distances on post-news entries — ATR normalized but realized volatility per bar is still elevated.",
+    "**Messy Middle:** price oscillates inside News Candle range for 30–45 minutes — strategies fire on every false swing.",
+    "**First Flag Failure:** the canonical E3.4 failure — visible flag pattern fails the majority of the time in this window."
+  ],
+  "invalid_if": [
+    "A re-enable condition triggers.",
+    "Time exceeds T+90 minutes AND no E3.5 or E3.6 signature emerged AND ATR remains calm — promote to E1/E2 standard regime.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_VS_NO_NEWS/E3.4_Delayed_Post_News_Repricing/E3.4_Delayed_Post_News_Repricing.md",
+  "schema_version": "1.0"
+}

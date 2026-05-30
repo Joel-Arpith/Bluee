@@ -1,0 +1,54 @@
+{
+  "concept_name": "Sustained Directional Movement",
+  "concept_type": "regime",
+  "regime": [
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥2 valid HH/HL or LL/LH structural pairs on the operating timeframe.",
+    "BOS acceptance with no body close back inside the broken range within 3 bars.",
+    "Duration ≥2× average recent rotational swing duration.",
+    "Clearance of ≥2 distinct structural obstacles in the trend direction.",
+    "Minimum 5–8 bars of directional dominance."
+  ],
+  "optional_conditions": [
+    "Moving averages (20/50/200) fanning out in correct order for the trend direction.",
+    "Oscillators (RSI, Stochastic) pinned in overbought/oversold without correction.",
+    "Candle close persistence ≥7 consecutive (raises confidence from STRONG to HIGH).",
+    "Volume expansion on impulse legs vs. contraction on pullbacks.",
+    "Correlated assets confirming same directional bias.",
+    "HTF (4H/Daily) bias aligned with operating TF direction."
+  ],
+  "false_positives": [
+    "**Looks like sustained trend, is actually parabolic blow-off:** vertical acceleration with no pullbacks at all, candle ranges expanding 3×+ vs. average, ends in a single chaotic reversal candle. Diagnosis: measure pullback frequency — true sustained trends have rhythmic pullbacks every 5–10 bars; blow-offs have none.",
+    "**Looks like sustained trend, is actually a flag inside a range:** directional movement contained between a clearly defined macro support/resistance, with velocity decay as price approaches the macro boundary. Diagnosis: zoom out to HTF and check for horizontal range structure; if present, this is E1.5 (Micro-Trend Inside Macro-Range), not sustained direction.",
+    "**Looks like sustained trend, is actually news distortion:** sharp directional move triggered by a high-impact data release that fades within 30–60 minutes. Diagnosis: check the economic calendar; if a Tier-1 event fired within 60 minutes, require ≥3 post-news structural bars before labeling.",
+    "**Looks like sustained trend, is actually structural overlap (E1.9):** new HH prints but pullback retraces 80–100% of prior leg, broadening/megaphone pattern emerging. Diagnosis: measure overlap; >75% with new extremes = overlap, not trend.",
+    "**Looks like sustained trend, is actually a thin-market drift:** directional creep during Asia dead-zone with no London/NY participation. Diagnosis: check volume; <40% of 20-bar average = drift, demote label."
+  ],
+  "failure_modes": [
+    "**Climax failure:** trend accelerates parabolically then reverses violently; longs trapped at extreme. Detection: candle range >3× ATR with no pullback in prior 10 bars.",
+    "**Late entry on grinding leg:** trader enters near the top of a GRINDING phase mistaking it for fresh impulse; immediate 50–60% retracement triggers stop. Detection: overlap >50% before entry signal.",
+    "**Pullback overshoot:** strong trend prints a 61.8%+ pullback that fails to recover within 5 bars, invalidating the impulse-correction-impulse rhythm. Detection: monitor pullback depth in real-time vs. Fibonacci grid.",
+    "**News reversion:** sustained label assigned to a post-news directional move that mean-reverts after the catalyst fades. Detection: require ≥3 post-news structural bars before confirming.",
+    "**HTF counter-trend wall:** operating TF trend runs into a strong HTF resistance/support and reverses fully. Detection: cross-check Daily/4H key levels before sizing up.",
+    "**CHoCH against trend:** Change-of-Character prints against direction with body confirmation; structural label must be withdrawn immediately."
+  ],
+  "invalid_if": [
+    "Body close back inside the broken range within 3 bars of BOS (acceptance failure).",
+    "Pullback >61.8% of most recent impulse with no recovery within 5 bars.",
+    "CHoCH against trend direction with body close confirming.",
+    "Inter-leg overlap >50% for ≥2 consecutive legs (demote STRONG → GRINDING; demote GRINDING → range/transition).",
+    "Failure to clear next structural obstacle within 10 bars of BOS.",
+    "Loss of candle persistence: ≥3 consecutive opposite-color closes during a supposedly STRONG leg."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.1_Sustained_Directional_Movement/E1.1_Sustained_Directional_Movement.md",
+  "schema_version": "1.0"
+}

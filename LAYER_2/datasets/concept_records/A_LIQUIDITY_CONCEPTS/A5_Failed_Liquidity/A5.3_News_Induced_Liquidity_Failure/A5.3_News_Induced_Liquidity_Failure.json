@@ -1,0 +1,46 @@
+{
+  "concept_name": "News-Induced Liquidity Failure",
+  "concept_type": "liquidity",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "unstable",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A Tier-1 scheduled event exists within the disable window.",
+    "Current GMT time falls inside T-minus 30 min to T+30 min relative to that event.",
+    "Instrument is materially affected by the release (currency leg, index country, related commodity)."
+  ],
+  "optional_conditions": [
+    "Spread already widening pre-release (clean-deck signature).",
+    "Volume collapsed pre-release (limit-order withdrawal confirmation).",
+    "Multiple Tier-1 events in same window (compounding disable, e.g., NFP + Canadian employment).",
+    "Friday session amplifying post-event drift.",
+    "Central-bank press conference scheduled (extends disable)."
+  ],
+  "false_positives": [
+    "**Looks like a news sweep reversal, is actually book-thinning artifact:** The \"wick\" at T+1 is a spread spike, not a rejection candle. Diagnosis: check spread at the bar — if 5×+ pre-event median, it is artifact.",
+    "**Looks like normalized post-news flow, is actually mid-event:** ECB headline at 12:45 GMT followed by press conference at 13:30 GMT — the \"30-min normalized\" window between is a trap because the press conference resets volatility. Diagnosis: for CB decisions, T = press conference start.",
+    "**Looks like a re-sweep reversal, is actually continuation in news direction:** At T+45 the news direction resumes after a brief retracement. Diagnosis: require absorption wick (V-shape recapture ≥50% of news spike in <15 min) to confirm reversal; without it, continuation is base case.",
+    "**Looks like A5.3 news disable, is actually A5.2 wrong-session disable:** A 03:30 GMT release is news-driven, but the wrong-session classification can confuse the priority. Diagnosis: A5.3 always takes priority when a scheduled event is in window."
+  ],
+  "failure_modes": [
+    "**The News Candle Trader:** Enters on the news candle direction at T+0. Fills at 30–50 pip spread and gets immediate reversal as the book re-establishes. Maximum-loss profile.",
+    "**The Wick Reader:** Treats the news-candle wick as a sweep reversal signal. The wick is a spread artifact, not a structural rejection — frequently leads to entering opposite the eventual trend.",
+    "**The 5-Minute Hero:** Re-enters after the first apparent reversal at T+5. The second leg is frequently larger and in the OPPOSITE direction as positioning unwinds — a classic double-stop-out trade.",
+    "**The FOMC Direction Buyer:** Buys (or sells) the initial rate-decision direction at the headline. FOMC and ECB frequently reverse violently during the press conference 30–90 minutes later as forward guidance contradicts the headline."
+  ],
+  "invalid_if": [
+    "Time advances past T+30 min AND spread normalized AND volatility normalized → disable lifts.",
+    "Press conference ends and Q&A completes → CB disable lifts.",
+    "Friday 15:00 GMT post-NFP threshold passed → disable lifts.",
+    "Re-sweep reversal setup confirmed by absorption wick → disable lifts for that specific signal."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A5_Failed_Liquidity/A5.3_News_Induced_Liquidity_Failure/A5.3_News_Induced_Liquidity_Failure.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,36 @@
+{
+  "concept_name": "Textbook Setup Failures",
+  "concept_type": "failure",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "absorption",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A classically defined, visually clean pattern is present.",
+    "At least one trap or override driver is active (high observability, contextual override, HTF absorption, mechanical blindness, or execution decay).",
+    "The pattern fails — absorbed, reversed against consensus, or stopped by noise/spread."
+  ],
+  "optional_conditions": [
+    "A round-number target within 3 pips (raises observability-trap probability).",
+    "A correlated \"boss\" asset hitting resistance (raises C5.003 correlation-drag probability).",
+    "Bank holiday / dead-zone timing (raises C5.004 probability).",
+    "Degraded execution state: bored, tired, hesitating, or robotic (raises C5.010–C5.012 probability)."
+  ],
+  "false_positives": [
+    "Low-observability genuine edge: discriminator is that the pattern needs assistance to see and lacks a clean round-number target.",
+    "HTF-aligned classic pattern: distinguished from C5.005 by alignment with, not opposition to, Weekly/Daily flow.",
+    "Confluence in a trending regime: distinguished from C5.006 by rising ADX / expanding ATR rather than chop."
+  ],
+  "failure_modes": [],
+  "invalid_if": [
+    "Passage of the high-impact news event with normalized spreads cancels the NEWS_ALGO_OVERRIDE basis (C5.002).",
+    "A regime shift to trending (rising ADX, expanding ATR) cancels the INDICATOR_CONFLUENCE_LAG basis (C5.006).",
+    "Mitigation of the opposing Weekly/Daily zone cancels the HTF_WALL_COLLISION basis (C5.005)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.65,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/C_FAILURE_PATTERN_MINING/C5_Textbook_Setup_Failures/C5.1_Textbook_Setup_Failures/C5.1_Textbook_Setup_Failures.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,55 @@
+{
+  "concept_name": "Trend Exhaustion Without Reversal",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "transition"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Trend structure (HH/HL or LL/LH) still technically intact on operating TF.",
+    "Velocity flatline: <0.3 ATR net displacement over 10 bars.",
+    "At least 2 of: BOS follow-through decline ≥30%, ≥3 deepening pullbacks, impulse-vs-correction ratio <1.0, creep present.",
+    "No CHoCH printed against trend.",
+    "No defined range boundaries established."
+  ],
+  "optional_conditions": [
+    "Failure to accelerate on relevant catalysts.",
+    "Volume declining on each successive impulse.",
+    "Momentum divergence (RSI/Stochastic lower high vs. price higher high).",
+    "Correlated assets failing to confirm trend.",
+    "HTF showing exhaustion signals at higher resolution.",
+    "Time of day approaching session close (compounding exhaustion)."
+  ],
+  "false_positives": [
+    "**Looks like exhaustion, is actually pre-news compression:** small bodies, no acceleration, but resolves into Tier-1 catalyst expansion. Diagnosis: economic calendar; if Tier-1 within 60 minutes, suspend label.",
+    "**Looks like exhaustion, is actually a healthy deep pullback:** isolated 50–61.8% pullback midway through trend. Diagnosis: require ≥3 consecutive deepening pullbacks AND ≥5 bars creep.",
+    "**Looks like exhaustion, is actually E1.8 (persistence degradation):** velocity declining but still measurable. Diagnosis: E1.4 has velocity flatline (<0.3 ATR/10 bars); E1.8 retains measurable velocity.",
+    "**Looks like exhaustion, is actually E1.9 (structural overlap):** deep retracements coexisting with new HHs. Diagnosis: E1.9 has broadening megaphone; exhaustion has flat creep.",
+    "**Looks like exhaustion, is actually a session changeover:** Asia-to-London transition can produce a creep that resolves on London open. Diagnosis: session boundary check."
+  ],
+  "failure_modes": [
+    "**Late long entry on creep:** trader enters on a \"shallow pullback\" expecting continuation, but creep extends 10+ more bars with no progress, eventually reverses. Detection: creep ≥5 bars = withhold entries.",
+    "**Premature short entry:** trader fades exhaustion before CHoCH, gets stopped on the next marginal HH. Detection: require CHoCH for short entries; exhaustion alone is not reversal.",
+    "**Trailing stop strangulation:** trader trails stop on exhaustion-phase position; deepening pullbacks repeatedly stop position out at progressively worse levels. Detection: switch from trailing to swing-low stop in exhaustion.",
+    "**Catalyst trap:** trader holds expecting news to fuel acceleration; news prints and trend fails to respond, then reverses. Detection: pre-event flatten if exhaustion is active.",
+    "**Confusion with continuation flag:** trader treats creep as a bullish flag; flag breakout fails immediately. Detection: flags have angle against trend; creep is flat.",
+    "**Time decay attrition:** position held across exhaustion accumulates swap, financing, and opportunity cost with no progress. Detection: time-stop after 20 bars of flat behavior."
+  ],
+  "invalid_if": [
+    "Clean expansion candle (body >70% of ATR) in trend direction with BOS follow-through ≥5 bars.",
+    "CHoCH prints against trend with body close beyond protected pivot (transitions to reversal).",
+    "Horizontal boundaries form with ≥2 touches each side (transitions to range).",
+    "Impulse-to-correction time ratio flips back above 1.0 on new leg.",
+    "Velocity returns: ≥0.5 ATR net displacement on next 5 bars.",
+    "HTF regime changes from `trend` to `transition` or `range`."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.4_Trend_Exhaustion_No_Reversal/E1.4_Trend_Exhaustion_No_Reversal.md",
+  "schema_version": "1.0"
+}

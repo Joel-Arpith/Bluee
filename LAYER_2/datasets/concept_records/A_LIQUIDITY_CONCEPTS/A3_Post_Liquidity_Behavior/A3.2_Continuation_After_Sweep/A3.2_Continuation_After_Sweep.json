@@ -1,0 +1,52 @@
+{
+  "concept_name": "Continuation After Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "trend",
+    "range"
+  ],
+  "volatility": "medium",
+  "session": "new_york",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "HTF (1H/4H) trend regime confirmed (≥2 HH/HL or LH/LL).",
+    "Body close beyond the swept liquidity level.",
+    "Hold beyond level >30 min without body re-entry.",
+    "Daily range running ≥1.2×ATR(14) by the time of sweep.",
+    "Outside ±15 min red-folder news exclusion."
+  ],
+  "optional_conditions": [
+    "Volume on post-sweep bars ≥1.5× 20-bar average.",
+    "Railroad (3+ body-dominant candles) confirms.",
+    "Swept level coincides with HTF order block / FVG alignment.",
+    "NY session (13:30–17:00 GMT) — highest momentum window for continuation.",
+    "Untouched opposite-side liquidity exists as continuation target.",
+    "Retracement on first pullback <38.2% of expansion leg."
+  ],
+  "false_positives": [
+    "**Looks like Continuation, is actually A3.1 Immediate Reversal:** Wick beyond level but body closes back inside. Diagnosis — body close inside = A3.1, body beyond = A3.2.",
+    "**Looks like Continuation, is actually A3.4 Delayed Reversal:** Body closes beyond, holds 30–90 min, then reverses through the level. Diagnosis — hold-time alone is not sufficient; require Railroad sequence and volume confirmation.",
+    "**Looks like Continuation, is actually A3.3 Absorption Chop:** Body closes marginally beyond, then 5+ overlapping candles cluster at the level. Diagnosis — no Railroad + price within 50% of sweep extreme = absorption, not continuation.",
+    "**Looks like Continuation, is actually news-spike expansion:** Body close beyond level on news print, dies within 15 min. Diagnosis — calendar check; if release within ±15 min, attribute to news regime."
+  ],
+  "failure_modes": [
+    "**The Level Defender:** Placing counter-trend limit orders at the swept level expecting it to flip to support — works once in 5 and gets steamrolled on trend days.",
+    "**The Sweep Fader:** Shorting every BSL sweep / longing every SSL sweep regardless of HTF trend — produces consistent losses on trend days when every sweep is fuel.",
+    "**The Tight Stop Continuation:** Stop placed just behind the swept level — normal retest of the level triggers stop before continuation resumes.",
+    "**The Late Continuation Entry:** Entering after 5+ Railroad bars when expansion leg is largely complete — captures the last 20% with full retracement risk.",
+    "**The Range-Mistaken-For-Trend:** Trading A3.2 in a regime where 1H/4H shows clear range (no HH/HL sequence) — every \"continuation\" is a fakeout reverting to range mean."
+  ],
+  "invalid_if": [
+    "Body close back inside the swept level after acceptance.",
+    "Retracement >61.8% of expansion leg before next swing extension.",
+    "Volume contraction below 20-bar mean for 3+ consecutive bars during expansion.",
+    "HTF trend break (lower low in uptrend or higher high in downtrend).",
+    "Daily range drops below 1.0×ATR(14) during the supposed expansion."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A3_Post_Liquidity_Behavior/A3.2_Continuation_After_Sweep/A3.2_Continuation_After_Sweep.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "concept_name": "Fake Reversal / Stop-and-Continue",
+  "concept_type": "liquidity",
+  "regime": [
+    "trend"
+  ],
+  "volatility": "high",
+  "session": "new_york",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A prior sweep of tagged liquidity.",
+    "A reversal-pattern candle within 1–10 bars of the sweep.",
+    "Retracement <38.2% of sweep distance.",
+    "No 5m MSS / no break of 15m intermediate swing.",
+    "HTF trend aligns with sweep direction (continuation context)."
+  ],
+  "optional_conditions": [
+    "NY momentum window 13:30–16:00 GMT.",
+    "Pre-news window ±15 min.",
+    "Reversal candle body <1×ATR(5).",
+    "Stall zone width 5–10 pips (tight trap geometry).",
+    "Daily range ≥1.5×ATR(14) (high-momentum regime).",
+    "Recent prior A3.5 on the same instrument in current session (regime persistence)."
+  ],
+  "false_positives": [
+    "**Looks like Fake Reversal, is actually A3.1 Immediate Reversal:** Reversal candle prints; price retraces >50% with MSS. Diagnosis — 38.2% retrace + MSS is the discriminator. A3.5 < 38.2% / no MSS; A3.1 > 50% / MSS.",
+    "**Looks like Fake Reversal, is actually A3.4 Delayed Reversal:** Reversal pattern prints, holds for 30–90 min, then completes reversal. Diagnosis — A3.4 has the build phase; A3.5 has the immediate stop-out push.",
+    "**Looks like Fake Reversal, is actually A3.3 Exhaustion Chop:** Reversal candle followed by overlapping low-range bars and declining volume. Diagnosis — volume declining + no second sweep = A3.3; volume rising + second sweep = A3.5.",
+    "**Looks like Fake Reversal, is actually news whipsaw:** Pinbar reverses on news spike, mean-reverts on next print. Diagnosis — calendar check."
+  ],
+  "failure_modes": [
+    "**The Pinbar Believer:** Entering every pinbar after a sweep — works on A3.1, destroyed on A3.5. Diagnosis bias: ignoring retracement % and MSS requirement.",
+    "**The Double Down:** When the fake reversal moves 10 pips in trader's favor, trader adds to position — the stop-clearing sweep takes both entries.",
+    "**The Narrative Trade:** Fundamental analysis agrees with the reversal direction; trader overrides the sub-38% retracement rule because \"the macro is right\" — gets stop-clipped anyway.",
+    "**The Tight-Stop Reversal:** Reversal trader places stop just beyond the prior sweep extreme — A3.5 is engineered precisely to take this stop cluster.",
+    "**The Counter-Trend Hero:** Trading reversals against a confirmed HTF trend day (1H trend + daily range ≥1.5×ATR) — A3.5 is the dominant outcome of these setups, not A3.1."
+  ],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A3_Post_Liquidity_Behavior/A3.5_Fake_Reversal_Continuation/A3.5_Fake_Reversal_Continuation.md",
+  "schema_version": "1.0"
+}

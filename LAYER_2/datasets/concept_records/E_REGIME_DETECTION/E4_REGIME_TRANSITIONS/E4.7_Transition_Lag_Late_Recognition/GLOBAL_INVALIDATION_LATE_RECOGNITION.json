@@ -1,0 +1,19 @@
+{
+  "concept_name": "Global Invalidation: Transition Lag (Late Recognition)",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "regime_transition",
+  "outcome": "success",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.2,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.7_Transition_Lag_Late_Recognition/GLOBAL_INVALIDATION_LATE_RECOGNITION.md",
+  "schema_version": "1.0"
+}

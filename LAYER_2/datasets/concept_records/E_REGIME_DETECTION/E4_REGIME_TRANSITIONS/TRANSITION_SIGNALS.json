@@ -1,0 +1,22 @@
+{
+  "concept_name": "Regime Transition Signals",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "choch",
+  "outcome": "unresolved",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [
+    "**Fakeout:** Determining a transition has occurred when it is merely a stop hunt (Range -> Trend fakeout).",
+    "**Complex Pullback:** Mistaking a deep pullback for a trend-to-range transition."
+  ],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.25,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/TRANSITION_SIGNALS.md",
+  "schema_version": "1.0"
+}

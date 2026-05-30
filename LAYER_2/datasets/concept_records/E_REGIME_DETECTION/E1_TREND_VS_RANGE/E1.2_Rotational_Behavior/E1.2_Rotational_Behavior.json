@@ -1,0 +1,55 @@
+{
+  "concept_name": "Rotational / Mean-Reverting Behavior",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "transition"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Inter-leg overlap >75% on operating TF.",
+    "≥3 swing sequences (Up-Down-Up or Down-Up-Down) within the rotation window.",
+    "≥3 crosses through a 20-period MA over 20 bars.",
+    "Duration ≥20 bars on viewing TF.",
+    "No sustained BOS acceptance (every BOS reverses ≤2 bars)."
+  ],
+  "optional_conditions": [
+    "≥2 touches at each boundary (qualifies as DEFINED RANGE vs. CHOP).",
+    "Declining volume in range interior, spikes at boundaries.",
+    "Doji/spinning-top dominance (CHOP qualifier).",
+    "Symmetric oscillation around midpoint (buyers ≈ sellers).",
+    "Isolated expansion candles immediately eroded by small mixed-color candles.",
+    "HTF (4H/Daily) showing balance/consolidation aligned with operating TF rotation."
+  ],
+  "false_positives": [
+    "**Looks like rotation, is actually an early trend forming:** initial BOS in a former range prints with multiple overlapping retests before extending. Diagnosis: monitor BOS acceptance window; if body holds outside range >3 bars, withdraw rotation label and apply E1.1.",
+    "**Looks like rotation, is actually stop-run inventory adjustment:** a sharp spike outside the perceived range followed by a return to mean. Diagnosis: this IS rotational signature (Look-Above-and-Fail); confirms the regime rather than invalidates it.",
+    "**Looks like rotation, is actually a flag in a trend:** overlapping legs but with a directional slope (against the prior trend). Diagnosis: measure midline slope; rotation has flat midline, flag has clear angled midline.",
+    "**Looks like rotation, is actually pre-news compression:** quiet consolidation with declining volume before a Tier-1 event. Diagnosis: check economic calendar; if Tier-1 event within next 60 minutes, tag as `pre_news` and suspend classification.",
+    "**Looks like rotation, is actually structural overlap (E1.9):** overlapping legs but with progressively new HHs/LLs (broadening). Diagnosis: rotation has flat boundaries; overlap (E1.9) has expanding boundaries (megaphone)."
+  ],
+  "failure_modes": [
+    "**Range break breakout strategy entry:** trader fades a boundary expecting rotation to continue, but the move IS a genuine breakout. Detection: BOS body close outside range, holds >3 bars, no close back inside.",
+    "**Stop-run masquerade entry:** trader enters a breakout long at the boundary spike that is actually a liquidity sweep; immediate reversal triggers stop. Detection: wick rejection >40% of candle range at boundary.",
+    "**Early trend mirage:** trader extrapolates first BOS in rotation as the start of a new trend; gets faded. Detection: in rotation, BOS reverses within 2 bars 80%+ of the time.",
+    "**CHOP whipsaw:** trader oscillates between long/short during CHOP, accumulating commissions and slippage with no edge. Detection: candle overlap >70%, no BOS holding >3 bars — disable all directional strategies.",
+    "**Pre-news false rotation entry:** trader fades a pre-news compression boundary that gets blown out by the data release. Detection: economic calendar check.",
+    "**Boundary creep:** range slowly widens as boundaries get probed; trader uses stale boundaries and gets stopped. Detection: re-measure boundaries every 10 bars."
+  ],
+  "invalid_if": [
+    "BOS body close outside range, holds ≥3 bars with no close back inside.",
+    "≥2 consecutive directional candles with bodies >70% of ATR closing beyond a boundary.",
+    "Inter-leg overlap falls below 50% for ≥2 consecutive legs.",
+    "Volume profile flips: spike in range interior, decline at boundary (acceptance forming).",
+    "HTF regime shifts from `range` to `trend` or `expansion`.",
+    "Tier-1 news event resolves with sustained directional follow-through ≥3 bars."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.2_Rotational_Behavior/E1.2_Rotational_Behavior.md",
+  "schema_version": "1.0"
+}

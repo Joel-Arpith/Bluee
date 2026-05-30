@@ -1,0 +1,50 @@
+{
+  "concept_name": "External Structure Failure",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "expansion",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Break candle body <20% of prior 5-candle average (Low-Displacement Close).",
+    "Long wick (≥2× body) in break direction with body close back inside, plus volume elevation (High-Volume Absorption Wick).",
+    "≥3 consecutive overlapping candles at pivot zone (Overlapping Cluster).",
+    "Body close beyond pivot ≤1 pip with low surrounding volume (Slippage Break).",
+    "Rejection by definition: body close back inside structure within 2 candles of the break."
+  ],
+  "optional_conditions": [
+    "HTF supply/demand within 10 pips of break level.",
+    "News-induced spread widening at the break.",
+    "Multiple failure mechanisms present simultaneously (e.g., cluster + absorption wick).",
+    "Volume profile shows distribution on the failed break.",
+    "FVG forms in the opposite direction of the failed break."
+  ],
+  "false_positives": [
+    "**Clean BOS with normal retest**: pullback to broken level — discriminator is body close direction and acceptance candles.",
+    "**Pre-acceptance pause**: legitimate breaks may pause for 1 candle — discriminator is the 2-candle acceptance test.",
+    "**Sweep before continuation**: wick beyond pivot followed by continuation — discriminator is whether body closes inside or outside.",
+    "**Marginal but real displacement**: small but valid body close — discriminator is ATR-normalized displacement."
+  ],
+  "failure_modes": [
+    "Low-Displacement Close mistakenly applied during structurally low-volatility regime — leading to over-rejection of valid signals.",
+    "Absorption Wick misclassified when the wick is from spread widening, not order absorption.",
+    "Cluster classification missed because cluster lasted only 2 candles (just under threshold).",
+    "Acceptance vs Rejection misapplied at session boundaries where the \"2 candles\" span session changes."
+  ],
+  "invalid_if": [
+    "Subsequent ≥2 candles produce body closes beyond the level, confirming acceptance and invalidating any failure classification.",
+    "HTF prints same-direction BOS or CHoCH confirming the break direction.",
+    "The level is re-broken with proper displacement on a later attempt, invalidating the original failure as recoverable.",
+    "A clean Expansion-and-Gap signature forms on the next break attempt — invalidates prior failure."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B2_Internal_vs_External_Structure/B2.2_External_Structure_Failure/B2.2_External_Structure_Failure.md",
+  "schema_version": "1.0"
+}

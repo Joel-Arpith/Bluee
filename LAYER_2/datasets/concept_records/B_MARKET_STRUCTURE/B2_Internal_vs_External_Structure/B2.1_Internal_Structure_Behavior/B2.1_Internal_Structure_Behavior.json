@@ -1,0 +1,50 @@
+{
+  "concept_name": "Internal Structure Behavior",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Two valid external swing pivots defining the leg.",
+    "At least 1 identifiable internal pivot.",
+    "Operative timeframe selected and consistent throughout the leg.",
+    "Each behavior pattern requires its own specific structural signature (see §2.2)."
+  ],
+  "optional_conditions": [
+    "HTF FVG or POI co-located with internal structure.",
+    "Volume profile data confirming the behavior pattern (e.g., volume spikes on Expansion candles).",
+    "Session boundaries aligning with pattern transitions (e.g., Drift ending at London open).",
+    "Order block formed by internal BOS candle.",
+    "Liquidity sweep co-located with Inducement Spoke."
+  ],
+  "false_positives": [
+    "**External structure misread as internal**: dominant swing labeled as internal pivot — discriminator is impulse-leg boundary mapping.",
+    "**Cluster mistaken for staircase**: clustered pivots with marginal HL/LH — discriminator is pivot pip spacing (≥5 pips for staircase quality).",
+    "**Drift mistaken for compression regime**: leg-level drift vs systemic compression — discriminator is duration and breadth.",
+    "**Inducement Spoke vs valid BOS**: similar candle shapes — discriminator is body close vs wick-only."
+  ],
+  "failure_modes": [
+    "Pro-Trend Staircase classification holds but next external break fails — internal structure was healthy but HTF context overrides.",
+    "Clustering Noise mistakenly read as base/accumulation, leading to incorrect directional bias.",
+    "Inducement Spoke direction misread because the spoke targeted both sides sequentially (double sweep).",
+    "Drift classification missed because operative timeframe was too low (HTF drift looks like LTF noise).",
+    "Expansion-and-Gap signature occurs but FVG is rapidly filled, indicating absorption rather than institutional flow."
+  ],
+  "invalid_if": [
+    "A new external swing prints, redrawing the leg and invalidating the prior internal classification.",
+    "HTF prints opposite-direction structural break, invalidating the directional interpretation of internal structure.",
+    "Cluster zone is body-closed through with displacement, invalidating Clustering Noise read.",
+    "FVG from Expansion-and-Gap is fully filled and breached with body close, invalidating the signal."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B2_Internal_vs_External_Structure/B2.1_Internal_Structure_Behavior/B2.1_Internal_Structure_Behavior.md",
+  "schema_version": "1.0"
+}

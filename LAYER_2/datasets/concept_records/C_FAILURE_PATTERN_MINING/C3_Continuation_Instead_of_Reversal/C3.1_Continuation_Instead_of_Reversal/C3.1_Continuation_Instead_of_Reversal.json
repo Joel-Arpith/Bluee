@@ -1,0 +1,37 @@
+{
+  "concept_name": "Continuation Instead of Reversal",
+  "concept_type": "failure",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A technically valid reversal signal is present.",
+    "Dominant momentum, an unmet HTF objective, or an inducement mechanism opposes the reversal.",
+    "The reversal level is swept and price resumes the original direction.",
+    "At least one category driver is present (overrun, induction, misalignment, or indicator illusion)."
+  ],
+  "optional_conditions": [
+    "Declining volume on the reversal structure (raises C3.001 neckline-trap probability).",
+    "A \"safer\" lower-high / higher-low retest sought before entry (raises C3.009 retest-as-base probability).",
+    "Reliance on oscillator crossover or SMT divergence (raises C3.006/C3.008 indicator-illusion probability).",
+    "Multi-timeframe alignment confirmed exactly as an HTF correction completes (raises C3.011 probability)."
+  ],
+  "false_positives": [
+    "Genuine HTF-extreme reversal: discriminator is that the HTF magnet is already mitigated and counter-volume is rising.",
+    "Valid CHoCH after objective: distinguished from C3.003 by the absence of an unmitigated zone within 20 pips.",
+    "True exhaustion pinbar: distinguished from C3.005 by volume above prior bar and wick < 60%."
+  ],
+  "failure_modes": [],
+  "invalid_if": [
+    "Mitigation of the unmitigated HTF magnet cancels the induced-CHoCH basis (C3.003).",
+    "A reversal candle with volume above the prior bar and wick < 60% cancels the PINBAR_FUEL basis (C3.005/C3.010).",
+    "Velocity falling below 1.5x ATR(14)/bar for >= 3 bars cancels the parabolic-overrun basis (C3.002)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.65,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/C_FAILURE_PATTERN_MINING/C3_Continuation_Instead_of_Reversal/C3.1_Continuation_Instead_of_Reversal/C3.1_Continuation_Instead_of_Reversal.md",
+  "schema_version": "1.0"
+}

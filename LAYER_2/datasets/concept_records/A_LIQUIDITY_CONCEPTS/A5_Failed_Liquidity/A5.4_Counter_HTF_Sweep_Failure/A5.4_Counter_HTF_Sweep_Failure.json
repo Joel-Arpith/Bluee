@@ -1,0 +1,47 @@
+{
+  "concept_name": "Counter-HTF Bias Sweep Failure",
+  "concept_type": "liquidity",
+  "regime": [
+    "trend"
+  ],
+  "volatility": "any",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "ADX(14) on 4H ≥ 25 (HTF trend confirmed).",
+    "LTF sweep direction opposite to HTF trend direction.",
+    "Sweep occurs at a recognized LTF liquidity pool.",
+    "No HTF MSS in progress on 4H."
+  ],
+  "optional_conditions": [
+    "Sweep occurs within 20 pips of a 4H FVG or OB (priority disable).",
+    "LTF rejection candle invisible on 15m chart (acceptance noise).",
+    "HTF (Daily) structure also aligned with 4H trend (compounding disable).",
+    "Pro-trend magnet signature: sweep depth 5–30 pips, immediately followed by continuation.",
+    "Body close beyond swept level within 3 bars (continuation confirmation)."
+  ],
+  "false_positives": [
+    "**Looks like a 5m sweep reversal, is actually HTF continuation fuel:** A 5m wick at a swing high in a 4H bull trend is the institutions buying retail stops to continue higher. Diagnosis: check 4H ADX and direction first; never trade LTF reversal until HTF context is clear.",
+    "**Looks like a \"Deep Pullback\" reversal, is actually a trap:** The 10–20 pip counter-move after the sweep looks like rejection, but as soon as HTF limit orders engage, the primary trend resumes. Diagnosis: any opposite-direction move that fails to penetrate 50% of the prior HTF impulse is suspect.",
+    "**Looks like a major support holding, is actually irrelevant in a one-sided trend:** \"It should hold\" support fails when HTF momentum is accelerating one-way. Diagnosis: support levels are statistical, momentum is positional — momentum wins.",
+    "**Looks like an institutional hunt at Asia low, is actually low-volume spread widening:** Asia-session wicks at HTF levels can be misread as engineered sweeps. Diagnosis: cross-check with A5.1 (low-vol) and A5.2 (wrong-session) disables — multiple disables may apply."
+  ],
+  "failure_modes": [
+    "**The 5-Minute Sniper:** Enters a 5m sweep reversal inside a confirmed 4H trend. Mathematically negative expectancy — the LTF signal is HTF continuation fuel, not a reversal.",
+    "**The FVG Buyer (Wrong Side):** Buys a 5m bullish sweep that lands inside a 4H bearish FVG. Institutions are exiting longs / adding shorts at that zone, not buying — the trader is opposite the dominant flow.",
+    "**The \"It Should Hold\" Trader:** Sees a major support level \"that should hold\" in an accelerating downtrend. Support is statistical; in one-sided momentum it is irrelevant. The level is breached with no rejection.",
+    "**The Spread Hunt Confusion:** Treats an Asia low-volume wick as an institutional sweep at an HTF level. It is spread widening (A5.1), not a structural hunt — wrong context, wrong signal."
+  ],
+  "invalid_if": [
+    "HTF ADX drops below 20 → disable lifts.",
+    "HTF MSS confirmed → disable lifts (and re-arms in the new HTF direction).",
+    "LTF sweep aligns with HTF trend → not under this disable.",
+    "Multi-day consolidation on 4H (range regime) breaks the trend assumption → re-evaluate."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A5_Failed_Liquidity/A5.4_Counter_HTF_Sweep_Failure/A5.4_Counter_HTF_Sweep_Failure.md",
+  "schema_version": "1.0"
+}

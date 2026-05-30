@@ -1,0 +1,48 @@
+{
+  "concept_name": "E2.9 — Volatility Regime Drift",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "any",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14) history of at least `8` weeks on the operating timeframe.",
+    "Strategy parameter history with timestamps so prior calibration epochs are identifiable.",
+    "A candle-texture metric (body/wick ratio) computable over a 50-bar window.",
+    "A 100-bar rolling baseline ATR computation."
+  ],
+  "optional_conditions": [
+    "Macro-context tags available (e.g., \"post-FOMC week\", \"war-onset week\") to attribute drift cause.",
+    "Cross-asset drift signals (multiple instruments drifting in the same direction confirm macro shift).",
+    "Realized-vs-implied volatility divergence (options markets pricing the new baseline confirms structural shift).",
+    "Holding-period adjustment data: strategies' realized hold-times are diverging from designed hold-times (confirms drift impact)."
+  ],
+  "false_positives": [
+    "**Looks like E2.9, is actually E2.6 (Sustained Elevated Volatility):** ATR is 1.5–2× elevated but only for hours/days, not weeks; the baseline hasn't actually moved.",
+    "**Looks like E2.9, is actually E2.7 (Volatility Decay):** ATR is declining but the decline is recent and acute, not gradual over weeks — the baseline still reflects pre-decline levels.",
+    "**Looks like E2.9, is actually a seasonal pattern:** the apparent drift aligns with recurring calendar effects (end-of-quarter, holiday lulls); flag as seasonal.",
+    "**Looks like E2.9, is actually a shock-contaminated baseline:** one E2.5 shock bar is inflating the recent median; recompute excluding outliers."
+  ],
+  "failure_modes": [
+    "**The Boiling Frog:** failing to notice trend-to-chop drift because no singular reversal signal fires; strategies bleed slowly as the baseline migrates underneath them.",
+    "**The Normal Variation Misread:** applying low-volatility position sizing to a medium-volatility environment; each loss is small but compounding, producing a \"death by paper cuts\" P&L curve.",
+    "**The Stale-Parameter Persistence:** continuing to use stops calibrated to an old baseline because backtests on old data still look fine; the production environment is no longer the backtest environment.",
+    "**The False Recalibration:** recalibrating only stop distance without recalibrating target distance or position size; one adjustment without the others creates new mismatches.",
+    "**The Overshoot:** recalibrating to current peak volatility (treating drift like elevation), then having to recalibrate again when the drift normalizes; commit to baseline, not peak."
+  ],
+  "invalid_if": [
+    "The recent-vs-prior ATR ratio normalizes to within `0.85` – `1.15` for `>= 5` trading days (drift reversed).",
+    "All strategies have completed recalibration AND the new baseline has been stable for `>= 5` days — drift is acknowledged and integrated; relabel as the new normal.",
+    "A discrete shock or sustained-elevation event supersedes — E2.5 or E2.6 takes priority and drift labelling pauses.",
+    "The asset is decommissioned for the affected window (operator manually steps aside)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.9_Volatility_Regime_Drift/E2.9_Volatility_Regime_Drift.md",
+  "schema_version": "1.0"
+}

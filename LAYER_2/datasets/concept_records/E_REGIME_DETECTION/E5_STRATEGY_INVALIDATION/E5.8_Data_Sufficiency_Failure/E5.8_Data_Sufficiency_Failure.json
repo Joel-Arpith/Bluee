@@ -1,0 +1,45 @@
+{
+  "concept_name": "E5.8 — Data Sufficiency Failure",
+  "concept_type": "invalidation",
+  "regime": [],
+  "volatility": "unstable",
+  "session": "asia",
+  "event": "data_gap",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A feed-monitoring subsystem is publishing tick-latency, quote-freshness, and gap-detection metrics.",
+    "Each strategy declares its required history depth (`bars_required`) and its longest-lookback indicator.",
+    "Each asset has a session map for volume normalization."
+  ],
+  "optional_conditions": [
+    "Multiple assets are showing concurrent feed issues (raises severity — likely broker-side, route to E5.10).",
+    "E5.3 (News Instability) is also active (high spread + frozen quote during news is a known mode — let E5.3 own it; E5.8 stands down)."
+  ],
+  "false_positives": [
+    "**Looks like E5.8, is actually E5.3:** the spread and quote behavior is event-driven, not feed-driven. Route to E5.3.",
+    "**Looks like E5.8, is actually E5.2:** the 3× ATR gap is real market behavior, not a glitch — there is no feed issue and the gap is the news of the moment. Route to E5.2 if no news flag exists.",
+    "**Looks like E5.8, is actually E5.4:** indicator re-convergence failure is sometimes the symptom of a regime transition rather than a data gap. Verify history first.",
+    "**Looks like E5.8, is actually E5.10:** the broker disconnect for `> 60s` with positions open routes to E5.10 immediately, not E5.8."
+  ],
+  "failure_modes": [
+    "**The Glitch Trade:** strategy fires on a price that the feed printed but no broker filled.",
+    "**The Reconnect Rush:** strategy resumes after reconnect and takes the first signal off the back-filled data before indicators have re-converged.",
+    "**The Thin Chart:** strategy trades pre-market on volume well under normal threshold; first real-volume bar invalidates the entry.",
+    "**The 5-Minute Blinders:** strategy operates on M5 alone, ignoring that H1 is in a contradictory regime.",
+    "**Recency Bias Stability:** strategy treats the most recent N bars as representative when N is too small to span a regime cycle.",
+    "**The Premature Label:** structural label assigned with insufficient history (e.g., calling a \"trend\" off 3 bars).",
+    "**Missing the Coil:** compression energy not visible on the current timeframe — energy is real, the chart is not.",
+    "**The Zoom-In Trap:** decisions made on a chart zoomed past the lookback window the strategy actually needs.",
+    "**The After-Hours False Confidence:** thin session prints \"clean\" structure that vaporizes at session open."
+  ],
+  "invalid_if": [
+    "The feed integrity metrics return to spec for the full re-enable window.",
+    "The history-void condition is resolved by completed back-fill.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.8_Data_Sufficiency_Failure/E5.8_Data_Sufficiency_Failure.md",
+  "schema_version": "1.0"
+}

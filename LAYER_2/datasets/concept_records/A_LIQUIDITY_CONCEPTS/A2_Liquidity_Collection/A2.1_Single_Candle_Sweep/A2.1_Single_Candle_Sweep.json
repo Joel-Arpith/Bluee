@@ -1,0 +1,49 @@
+{
+  "concept_name": "A2.1 — Single Candle Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "The wick must breach a recognized A1 liquidity level (EQH, EQL, PDH, PDL, PWH, PWL, round number, trendline).",
+    "The candle body must close back inside the prior level.",
+    "Wick-to-range ratio ≥ 0.40 on the sweep candle.",
+    "Session context that supports institutional sponsorship (not `dead`, not `pre_news` within 2 min)."
+  ],
+  "optional_conditions": [
+    "Confluence A1 (two reference levels within 5 pips of the swept point) — raises conviction.",
+    "Volume spike on the SCS candle followed by declining volume on follow-through — clean exhaustion footprint.",
+    "London Open Drive timing (07:15–08:00 GMT) — best window.",
+    "HTF bias is counter to the sweep direction (sweeping highs in a downtrend, sweeping lows in an uptrend)."
+  ],
+  "false_positives": [
+    "**Looks like SCS, is actually a body-wick sweep (A2.4):** the body actually closed outside the level; check body location rigorously.",
+    "**Looks like SCS, is actually a news spike:** wick was a spread blow-out, not a positioning event; check the calendar.",
+    "**Looks like SCS, is actually mid-range chop:** no A1 level was swept; the wick is noise, not signal.",
+    "**Looks like SCS, is actually the first bar of a multi-bar grind (A2.2):** the wick is followed by 5+ overlapping small bars, not 3 body-dominant ones.",
+    "**Looks like SCS reversal, is actually absorption (A2.5):** the wick prints but no displacement follows — the sweep does not reverse."
+  ],
+  "failure_modes": [
+    "**The Eager Wick Entry:** Entering on the wick before bar close — the candle has not yet committed to closing inside the level; many \"SCS-looking\" bars convert to A2.4 at close.",
+    "**The Asia-Hours SCS Trade:** Treating Asia drift wicks as SCS — no institutional sponsor in 00:00–06:00 GMT, the wick fades into chop.",
+    "**The Mid-Range Trade:** Calling SCS on a wick that didn't breach any A1 level — there is nothing to sweep, the wick is statistical noise.",
+    "**The News-Candle SCS:** Treating an NFP/CPI wick as institutional sweep — the candle anatomy lies; spread and volatility produced the shape, not positioning.",
+    "**The Single-Bar Follow-Through Failure:** Holding the SCS trade when only 1 bar of follow-through prints before chop resumes — 3 body-dominant bars are required for confirmation; 1 is provisional."
+  ],
+  "invalid_if": [
+    "Body of the candle closes outside the level → reclassify as A2.4 (Body-Wick Sweep) or BOS.",
+    "Next bar closes outside the level → SCS invalidated; re-evaluate as continuation or A2.4.",
+    "Hold beyond level > 15 min → SCS invalidated; level is being accepted.",
+    "News print during or immediately after the candle confirms the sweep direction → withdraw SCS reversal expectation."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A2_Liquidity_Collection/A2.1_Single_Candle_Sweep/A2.1_Single_Candle_Sweep.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,46 @@
+{
+  "concept_name": "E2.10 — Volatility Mismatch Failures",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "unstable",
+  "session": "dead",
+  "event": "compression",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Strategy parameters (stop, target, size, precision tolerance) are queryable per armed strategy.",
+    "E2 classifier is emitting a current regime label.",
+    "Trade history with timestamps is available for rolling-window loss-cluster computation.",
+    "A parameter-calibration audit log is available (last calibration timestamp, baseline assumed)."
+  ],
+  "optional_conditions": [
+    "Per-trade attribution showing the loss component (stop-distance vs entry vs target) confirms mismatch type.",
+    "Correlated-instrument mismatch firing simultaneously (raises severity, suggests systemic regime shift).",
+    "Operator psychological flags (forced trades, oversize, revenge entries) confirm Level 3 escalation conditions.",
+    "Backtest replay shows the same parameters would have failed in the same regime historically."
+  ],
+  "false_positives": [
+    "**Looks like E2.10, is actually E5.1 (Regime Mismatch):** the strategy is mismatched on regime class (trend vs range), not on volatility envelope; route to E5.1.",
+    "**Looks like E2.10, is actually E5.2 (ATR Envelope Breach):** the volatility breach is single-strategy and parameter-only, with no loss-cluster pattern yet; route to E5.2.",
+    "**Looks like E2.10, is actually variance:** the loss cluster has fired but no archetype trigger matches and the regime is within the strategy's declared envelope — accept as variance, do not escalate.",
+    "**Looks like E2.10, is actually E5.10 (Global Disable):** a Level-3 escalation has fired but a Global Disable trigger is already active for a different reason; E5.10 supersedes."
+  ],
+  "failure_modes": [
+    "**Grind Trap:** running high-vol momentum/breakout strategies inside a low-vol compression regime; the strategy keeps signaling but never produces displacement; LOCK all momentum/breakout classes until E2.1 clears.",
+    "**Steamroller Trap:** running low-vol fade/reversal strategies with tight stops inside a high-vol expansion regime; each entry gets steamrolled by the next impulse; LOCK all fade/reversal with tight stops.",
+    "**Spreads Death:** strategy is technically profitable per signal but average win is less than `2×` (spread + commission); the strategy is mathematically insolvent — DISABLE pending parameter overhaul, not just regime change.",
+    "**The All-Weather Myth:** belief that a strategy can run across all E2 regimes without recalibration; this belief is the root cause of most mismatches.",
+    "**The Recency Bias:** the operator/system trusts the last 50 trades as representative of the next 50; mismatch losses then accumulate because the regime has changed but the experience hasn't updated.",
+    "**The Desperation Trade:** Level 3 trigger — after a loss cluster, operator forces trades to \"make it back\"; the forcing IS the escalation signal that converts Level 2 to Level 3."
+  ],
+  "invalid_if": [
+    "The relevant escalation level's clearance path completes (see Re-enable criteria above).",
+    "The E2 regime classifier withdraws the regime label that triggered the mismatch (confidence drop) — route to monitoring rather than disable.",
+    "The strategy that triggered the mismatch is decommissioned for the session — the contract is no longer being tested.",
+    "A higher-priority disable (E5.10 Global Disable) supersedes — the lower-priority E2.10 is absorbed."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.10_Volatility_Mismatch_Failures/E2.10_Volatility_Mismatch_Failures.md",
+  "schema_version": "1.0"
+}

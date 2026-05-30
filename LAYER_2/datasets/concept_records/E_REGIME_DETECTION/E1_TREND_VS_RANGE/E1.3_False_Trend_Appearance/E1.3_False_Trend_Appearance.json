@@ -1,0 +1,52 @@
+{
+  "concept_name": "False Trend Appearance",
+  "concept_type": "regime",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Structural HH/HL or LL/LH sequence present (otherwise it is not a \"trend\" at all).",
+    "At least ONE of: overlap >80%, bilateral wickiness >40%, BOS follow-through <3 bars, time-to-price below threshold for ≥10 bars, perfect channel containment ≥15 bars.",
+    "Operating TF shows the structure; HTF context does not strongly confirm trend."
+  ],
+  "optional_conditions": [
+    "Momentum divergence at successive extremes (raises confidence).",
+    "Every FVG filled within 1–2 bars (no displacement).",
+    "Volume declining on each successive impulse.",
+    "No same-color candle streak ≥4.",
+    "Failure to blow through minor opposition levels.",
+    "Correlated assets not confirming direction."
+  ],
+  "false_positives": [
+    "**Looks like false trend, is actually a healthy slow trend:** low-volatility Asia grind with HTF confirmation and respected HTF pivots. Diagnosis: cross-check HTF; if 4H+ shows clean trend structure, this is sustained direction, not false trend.",
+    "**Looks like false trend, is actually a corrective pullback in a strong trend:** 5–8 bars of wickiness and overlap, then trend resumes. Diagnosis: require ≥10 bars of drift behavior; corrections are shorter.",
+    "**Looks like false trend, is actually pre-news compression:** small bodies, high wicks, declining volume before Tier-1 event. Diagnosis: economic calendar check; tag as `pre_news`.",
+    "**Looks like false trend, is actually a healthy channel inside expansion:** parallel channel that does break out on schedule (every 10–15 bars). Diagnosis: monitor channel; genuine channels eventually expand, false channels persist >20 bars.",
+    "**Looks like false trend, is actually E1.5 micro-trend inside macro range:** valid directional movement contained by HTF range. Diagnosis: zoom out; if macro range present, label E1.5 instead."
+  ],
+  "failure_modes": [
+    "**Trend-following entry on false BOS:** trader enters on a BOS that lacks follow-through; immediate stall and reversal trigger stop. Detection: monitor BOS follow-through; <3 bars = withhold entry.",
+    "**Trailing stop attrition:** trader trails stop in a drift; deep overlap (>80%) repeatedly stops position before any meaningful progress. Detection: measure overlap before sizing.",
+    "**Late fade at apparent extreme:** trader fades a false trend at the perceived top, but the drift continues another 10 bars before reversing. Detection: require divergence + reversal candle before fading.",
+    "**Channel breakout assumption:** trader assumes a channel break = trend continuation; the break fails and price re-enters channel. Detection: channel breaks in false trend are usually probes (E1.7), not transitions.",
+    "**News-distortion mis-label:** trader labels post-news drift as false trend, but it is post-news positioning that resolves into real trend. Detection: require 60+ min post-news before labeling.",
+    "**HTF context blindness:** labeling false trend on LTF while HTF shows clean impulse; trader misses HTF trend entry."
+  ],
+  "invalid_if": [
+    "Clean expansion candle (body >70% of ATR) prints with displacement beyond prior swing.",
+    "Bilateral wickiness drops below 30% over next 5 bars.",
+    "BOS follow-through extends ≥5 bars with overlap <50%.",
+    "Channel breaks decisively (body close outside channel >50% of channel width, holds ≥3 bars).",
+    "Volume expansion confirms direction (≥150% of 20-bar average on impulse).",
+    "Momentum divergence resolves (oscillator confirms new extreme)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.3_False_Trend_Appearance/E1.3_False_Trend_Appearance.md",
+  "schema_version": "1.0"
+}

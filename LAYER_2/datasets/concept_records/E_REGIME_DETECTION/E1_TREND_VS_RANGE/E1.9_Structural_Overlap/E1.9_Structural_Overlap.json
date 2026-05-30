@@ -1,0 +1,54 @@
+{
+  "concept_name": "Structural Overlap (Trend-Range Conflict)",
+  "concept_type": "regime",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "unstable",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Structural directional bias present (HH/HL or LL/LH series exists).",
+    "Pullback overlap >80% into prior impulse leg's body while still making new extreme.",
+    "Broadening pattern: each new swing high higher AND each new swing low lower than prior — confirmed by ≥2 consecutive expansions on each side."
+  ],
+  "optional_conditions": [
+    "MA entanglement (>5 crosses through 20-EMA in 20 bars).",
+    "Balance zones occupying ≥30% of total trend duration.",
+    "Stop-hunt highs (wick sweeps with bearish closes at every new high) while overall direction drifts up.",
+    "Look-Above-and-Fail + Look-Below-and-Fail clusters within same window.",
+    "Pivot ambiguity (≥3 overlapping lows/highs with no clear protected pivot).",
+    "Volume profile shows expansion at both extremes (not localized to one boundary).",
+    "Volatility profile `unstable` rather than `low` or `high`."
+  ],
+  "false_positives": [
+    "**Looks like overlap, is actually a healthy deep pullback:** isolated 80%+ retracement that recovers. Diagnosis: require ≥2 consecutive 80%+ overlaps with new extremes.",
+    "**Looks like overlap, is actually E1.4 exhaustion:** deepening pullbacks but flat creep. Diagnosis: boundary geometry — flat = E1.4, expanding = E1.9.",
+    "**Looks like overlap, is actually news distortion:** Tier-1 catalyst creates single broadening bar. Diagnosis: require ≥3 sustained broadening swings.",
+    "**Looks like overlap, is actually E1.6 (HTF trend + LTF noise):** HTF clean, LTF chop. Diagnosis: HTF context check.",
+    "**Looks like overlap, is actually a defined range with anomalous candle:** standard range disturbed by one spike. Diagnosis: require sustained broadening pattern."
+  ],
+  "failure_modes": [
+    "**Trend-follower deep pullback stop-out:** trader treats overlap as trend and uses tight trailing stop; 80%+ pullback triggers stop just before next marginal extreme. Detection: measure overlap before sizing.",
+    "**Range-trader boundary fade stop-out:** trader treats overlap as range and fades the \"boundary\"; boundary expands further on next swing, stopping fade. Detection: confirm broadening pattern before fading.",
+    "**MA crossover signal whipsaw:** trader uses MA-cross strategies; >5 crosses in 20 bars produces continuous false signals. Detection: disable MA-cross strategies in overlap.",
+    "**CHoCH false alarm:** trader treats stop-hunt high (wick sweep + bearish close) as CHoCH/reversal; drift higher resumes, trapping shorts. Detection: require body close beyond protected pivot (not just wick).",
+    "**Sizing escalation in megaphone:** trader sizes up expecting \"breakout from chop\"; each successive swing widens, stops widen, drawdown amplifies. Detection: overlap = reduce size or stand aside.",
+    "**Pivot ambiguity confusion:** trader can't identify the protected pivot, places stops arbitrarily; arbitrary stops get hit by routine swings. Detection: if pivot is ambiguous, no trade.",
+    "**Time decay in non-resolving overlap:** trader holds expecting resolution; overlap persists for 50+ bars, swap/financing costs accumulate. Detection: time-stop after 20 bars without resolution."
+  ],
+  "invalid_if": [
+    "Clean expansion candle (body >70% of ATR) closes with displacement beyond the most recent broadening extreme.",
+    "Boundaries stabilize: no further expansion for ≥10 bars AND overlap drops <60%.",
+    "Pullback overlap drops below 60% on ≥2 consecutive legs (transition to trend).",
+    "Horizontal boundaries form at the broadening extremes with ≥2 touches each side (transition to range).",
+    "HTF regime resolves into either clear trend or clear range.",
+    "CHoCH prints with body close beyond protected pivot (transition to reversal — though pivot identification is unreliable in overlap)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.9_Structural_Overlap/E1.9_Structural_Overlap.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,54 @@
+{
+  "concept_name": "Trend Persistence Degradation",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "transition"
+  ],
+  "volatility": "medium",
+  "session": "pre_news",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Trend structure (HH/HL or LL/LH) intact on operating TF.",
+    "Velocity ≥0.5 ATR net displacement per 10 bars (else E1.4 active instead).",
+    "At least one of: BOS follow-through decline ≥20% per leg over last 3 legs, OR ≥3 consecutive deepening pullbacks ≥15% growth each, OR impulse-to-correction ratio declining and <1.0.",
+    "Most recent HL/LH not violated."
+  ],
+  "optional_conditions": [
+    "Correlated asset divergence at new extremes.",
+    "Volume declining on each impulse.",
+    "Reduced response to catalysts (news, session opens).",
+    "Body size of impulse candles shrinking.",
+    "Momentum oscillator divergence at new extremes.",
+    "HTF showing comparable decay signals."
+  ],
+  "false_positives": [
+    "**Looks like decay, is actually a healthy deep pullback:** isolated 50–61.8% pullback in strong trend. Diagnosis: require ≥3 consecutive deepening pullbacks.",
+    "**Looks like decay, is actually E1.4 exhaustion:** velocity has flatlined. Diagnosis: measure net displacement; <0.3 ATR / 10 bars = E1.4.",
+    "**Looks like decay, is actually mid-trend consolidation:** 5–8 bars of compression. Diagnosis: require sustained behavior across ≥3 legs.",
+    "**Looks like decay, is actually pre-news compression:** trend pauses before Tier-1 event. Diagnosis: news calendar.",
+    "**Looks like decay, is actually E1.9 structural overlap:** new highs with deep retracements. Diagnosis: E1.9 has broadening boundaries; E1.8 has consistent (not broadening) boundary geometry."
+  ],
+  "failure_modes": [
+    "**Late long on declining BOS:** trader enters on a fresh BOS expecting normal continuation; reduced follow-through stops them flat or out at small loss. Detection: measure last 3 BOS follow-through trend before entry.",
+    "**Trailing stop attrition:** trader trails stop tightly; deepening pullbacks repeatedly stop position before next impulse arrives. Detection: switch from trailing to swing-low/high stop in decay.",
+    "**Premature short:** trader fades decay before CHoCH; gets stopped on the next marginal new high. Detection: require CHoCH for counter-trend entries.",
+    "**Catalyst trap:** trader holds expecting news to re-energize trend; news prints and trend produces only a marginal new extreme before fading. Detection: pre-event size reduction.",
+    "**Size escalation error:** trader increases size on later (degrading) legs expecting continuation; later legs underperform with greater drawdown. Detection: declining BOS follow-through = reduce size, not increase.",
+    "**HTF blindness:** trader does not check whether HTF also shows decay; HTF decay accelerates LTF reversal probability. Detection: cross-check HTF for confirming decay."
+  ],
+  "invalid_if": [
+    "BOS follow-through expands ≥30% from prior leg (recovery).",
+    "Pullback depth contracts to <50% AND impulse-to-correction ratio recovers above 1.5 (recovery).",
+    "Velocity flatlines <0.3 ATR / 10 bars (transition to E1.4).",
+    "CHoCH prints with body close beyond protected pivot (transition to reversal).",
+    "Horizontal boundaries form with ≥2 touches each side (transition to range).",
+    "HTF regime changes from `trend` to `transition` or `range`."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.8_Trend_Persistence_Degradation/E1.8_Trend_Persistence_Degradation.md",
+  "schema_version": "1.0"
+}

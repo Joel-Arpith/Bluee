@@ -1,0 +1,50 @@
+{
+  "concept_name": "Sellside Liquidity (SSL)",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clearly identifiable SSL pool (swing low, EQL, session/day low, range floor).",
+    "HTF regime classified (stable/discount vs. panic) before the sweep.",
+    "Pool fresh (formed within last 5 trading days).",
+    "Outside ±15 min red-folder window when classifying outcome."
+  ],
+  "optional_conditions": [
+    "EQL cluster (2+ touches) — higher conviction.",
+    "SSL within 20 pips of HTF demand — biases to accumulation.",
+    "SSL >50 pips from HTF demand — biases to breakdown.",
+    "London 07:00–10:00 GMT or NY 13:30–15:00 GMT.",
+    "Untouched BSL exists as natural target.",
+    "Volume on sweep candle ≥1.5× 20-bar mean."
+  ],
+  "false_positives": [
+    "**Looks like SSL accumulation, is actually panic-regime continuation:** Wick-only below SSL with reclaim, but daily range ≥2×ATR(14). Diagnosis — panic regime invalidates accumulation pattern.",
+    "**Looks like SSL breakdown, is actually news-driven mean-revert:** Body closes below SSL on news, reverses within 15 min. Diagnosis — calendar check.",
+    "**Looks like SSL pool, is actually round-number floor:** No real structural low at the level. Diagnosis — require swing/EQL alignment.",
+    "**Looks like fresh SSL, is actually stale prior-week low:** >5 days old. Diagnosis — refresh map daily."
+  ],
+  "failure_modes": [
+    "**The Stop-Buy:** Placing buy-stop just below SSL expecting breakdown — gets stopped on the wick, then opportunity-cost on the reversal.",
+    "**The Panic-Regime Accumulator:** Trading SSL wick-only as accumulation in daily range ≥2×ATR(14) — repeatedly stopped as the panic moves through SSL as speed bumps.",
+    "**The Premature Long:** Buying the instant SSL is touched without wick-and-reclaim confirmation — frequent stops on continued breakdown.",
+    "**The HTF-Blind Long:** Buying SSL sweep in a confirmed downtrend with no HTF demand alignment — fighting institutional supply.",
+    "**The Round-Number SSL:** Treating a round number with no structural low as SSL — false sweeps, false reclaims."
+  ],
+  "invalid_if": [
+    "Body close below SSL holding >30 min invalidates accumulation thesis.",
+    "Body re-enters above SSL within 15 min after apparent breakdown invalidates continuation thesis.",
+    "Volume below 20-bar mean on sweep candle — weakens both theses.",
+    "Re-test after consumed event — structural retest, not liquidity hunt."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A4_Buy_vs_Sell_Side/A4.2_Sellside_Liquidity/A4.2_Sellside_Liquidity.md",
+  "schema_version": "1.0"
+}

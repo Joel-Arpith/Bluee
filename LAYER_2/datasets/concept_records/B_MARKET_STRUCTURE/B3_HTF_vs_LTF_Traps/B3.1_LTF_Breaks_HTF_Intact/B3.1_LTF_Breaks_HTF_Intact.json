@@ -1,0 +1,50 @@
+{
+  "concept_name": "LTF Breaks HTF Intact",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "transition",
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "HTF (4H or higher) structure is intact and directional.",
+    "LTF (≤15m) prints a technically valid BOS or CHoCH.",
+    "LTF break occurs inside an unmitigated HTF zone, HTF correction leg, or at an internal HTF pivot.",
+    "HTF candle remains unbroken in its dominant direction throughout the LTF break.",
+    "No HTF displacement accompanies the LTF break."
+  ],
+  "optional_conditions": [
+    "Wick-heavy rejection on HTF within 1–2 candles of the LTF break.",
+    "LTF break printed in low-volume session (Asia, lunch).",
+    "Absence of FVG beyond the LTF break point.",
+    "HTF price has consumed ≥70% of ADR before the LTF break.",
+    "Multiple prior LTF breaks have failed inside the same HTF zone (zone-stacking failure)."
+  ],
+  "false_positives": [
+    "Multi-timeframe reversal at HTF discount/premium AFTER external sweep — discriminator: HTF external liquidity must have been taken first.",
+    "HTF CHoCH coincident with LTF CHoCH — discriminator: check HTF candle close, not body progress.",
+    "Session-open expansion break — discriminator: displacement >2× HTF ATR and held beyond next HTF candle.",
+    "Retest of valid HTF BOS — discriminator: LTF break is in HTF direction, not counter."
+  ],
+  "failure_modes": [
+    "Trader interprets LTF CHoCH as HTF reversal and enters counter-HTF position.",
+    "LTF break is repeatedly retraded inside the same HTF supply zone, compounding losses.",
+    "Confluence stacking on LTF (FVG + OB + CHoCH) masks the absence of HTF agreement.",
+    "Premature reversal entry inside HTF correction before HTF POI is reached."
+  ],
+  "invalid_if": [
+    "HTF candle body closes beyond the prior opposing HTF swing — HTF structure is no longer intact.",
+    "HTF displacement candle prints in the LTF break direction within 2 HTF candles.",
+    "HTF FVG forms in the LTF break direction and remains unmitigated.",
+    "Major HTF POI is fully consumed and price holds above/below it for ≥3 HTF candles."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B3_HTF_vs_LTF_Traps/B3.1_LTF_Breaks_HTF_Intact/B3.1_LTF_Breaks_HTF_Intact.md",
+  "schema_version": "1.0"
+}

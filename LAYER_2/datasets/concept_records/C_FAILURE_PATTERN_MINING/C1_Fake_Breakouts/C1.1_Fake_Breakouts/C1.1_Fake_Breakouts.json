@@ -1,0 +1,37 @@
+{
+  "concept_name": "Fake Breakouts",
+  "concept_type": "failure",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A defined structural reference (swing high/low or key level) exists prior to the break.",
+    "A candle body closes beyond that reference (wick-only breach does not qualify).",
+    "Price fails to sustain follow-through and reclaims or rejects within 1–2 candles.",
+    "At least one of the four category drivers is present (liquidity grab, exhaustion, regime constraint, or HTF mismatch)."
+  ],
+  "optional_conditions": [
+    "Visible retail stop cluster at the retest zone (raises C1.009 probability).",
+    "Fixed-pip-buffer entries placed by the trader (raises C1.011 buffer trap probability).",
+    "Multiple indicator confirmations sought before entry (raises C1.010 confirmation-lag probability).",
+    "Off-session timing (Late NY / Asia) increasing drift risk (C1.006)."
+  ],
+  "false_positives": [
+    "Valid break-retest-continuation: discriminator is volume rising on the retest and wick < 25%.",
+    "Liquidity sweep that resolves in break direction: a sweep wick beyond the level followed by a body close and expansion is a valid move, not a fake.",
+    "HTF-aligned impulse: distinguished from C1.003 by alignment with, not against, 4H/1D flow."
+  ],
+  "failure_modes": [],
+  "invalid_if": [
+    "A second, higher-volume body close beyond the level that holds for 3 candles cancels the fake classification.",
+    "Mitigation of the colliding HTF zone removes the HTF_COLLISION basis (C1.008).",
+    "A regime shift to ADX > 25 with expanding ATR cancels the regime-constraint basis (C1.004)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.65,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/C_FAILURE_PATTERN_MINING/C1_Fake_Breakouts/C1.1_Fake_Breakouts/C1.1_Fake_Breakouts.md",
+  "schema_version": "1.0"
+}

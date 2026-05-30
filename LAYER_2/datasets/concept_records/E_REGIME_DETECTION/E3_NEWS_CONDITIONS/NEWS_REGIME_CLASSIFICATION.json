@@ -1,0 +1,22 @@
+{
+  "concept_name": "News Regime Classification",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [
+    "**News Drift:** Mistaking the pre-news \"quiet period\" for a technical compression trade setup.",
+    "**Aftershock:** Assuming volatility is over too early."
+  ],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.25,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_CONDITIONS/NEWS_REGIME_CLASSIFICATION.md",
+  "schema_version": "1.0"
+}

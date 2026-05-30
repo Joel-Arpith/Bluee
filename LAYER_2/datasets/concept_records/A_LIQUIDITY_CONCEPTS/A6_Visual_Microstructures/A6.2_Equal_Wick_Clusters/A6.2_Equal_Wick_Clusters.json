@@ -1,0 +1,46 @@
+{
+  "concept_name": "Equal Wick Clusters",
+  "concept_type": "liquidity",
+  "regime": [
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥3 consecutive wick tips within 2-pip band (FX) or 0.02% (indices).",
+    "No body close beyond the cluster level during cluster formation.",
+    "Bars span an institutionally meaningful window (Asia balance, pre-London, or NY post-peak)."
+  ],
+  "optional_conditions": [
+    "Symmetrical cluster (equal wick lengths, doji bodies) → balance state, imminent sweep direction unclear.",
+    "Asymmetric cluster (varying wick lengths, body bias) → directional pressure building.",
+    "Cluster aligns with HTF (1H or 4H) swing high/low (compounding significance).",
+    "Volume decelerating across cluster (balance signature).",
+    "Cluster forms in Asia (00:00–07:00 GMT) → London target."
+  ],
+  "false_positives": [
+    "**Looks like an equal-wick cluster, is actually random wick coincidence in high vol:** Wicks at a level during volatility shocks (E2.5) coincide by chance. Diagnosis: cluster requires order-flow battle context; high-ATR environments do not produce structural clusters.",
+    "**Looks like a cluster being rejected, is actually a pending sweep target:** Retail reads each new wick as confirming rejection. In reality, the cluster has NOT been swept yet — each wick is increasing the magnetism of the level. Diagnosis: distinguish \"rejection\" (post-sweep V-shape) from \"cluster integrity\" (pre-sweep equal wicks).",
+    "**Looks like an Asia cluster reversal signal, is actually a London sweep target:** Trading the cluster as a reversal during Asia is incorrect. Diagnosis: Asia clusters are setups, London is the execution session.",
+    "**Looks like a cluster, is actually a stale level retest:** Wicks separated by 15+ bars are not a cluster — they are individual retests. Diagnosis: cluster requires consecutive bars within a tight window."
+  ],
+  "failure_modes": [
+    "**The Cluster Short:** Shorts as soon as an equal-wick cluster appears at a high. The cluster means the level has NOT BEEN SWEPT YET — it is a future target, not a confirmed rejection. The actual reversal trade is AFTER the sweep, not at the cluster.",
+    "**The Body Close Ignorer:** Assumes equal wicks mean the level will hold indefinitely. A single body close beyond the cluster ends its validity; ignoring that close leads to large drawdowns.",
+    "**The Asia Cluster Day Trader:** Treats a 3-candle Asia equal-wick cluster as a day-trade reversal signal. These clusters are London's sweep target; trading them intra-Asia is a wrong-session error compounded with a misread signal.",
+    "**The Post-Peak Equal Wick Entry:** Enters short after NY post-peak equal wicks as a \"reversal\" setup. The post-peak cluster is institutional exit of positions, not a new directional commitment — there is no follow-through to short."
+  ],
+  "invalid_if": [
+    "Body close beyond cluster → cluster resolved.",
+    "Body close back inside within 2 bars after a break → fakeout; cluster persists.",
+    "20+ bars without retest → cluster stale.",
+    "HTF MSS shifts the dominant trend → cluster context may invert."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A6_Visual_Microstructures/A6.2_Equal_Wick_Clusters/A6.2_Equal_Wick_Clusters.md",
+  "schema_version": "1.0"
+}

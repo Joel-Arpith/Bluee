@@ -1,0 +1,53 @@
+{
+  "concept_name": "Immediate Reversal After Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Tagged liquidity pool at the swept level.",
+    "Sweep candle wick ≥50% of candle range on sweep side.",
+    "Body close back inside prior structure (strict, not \"near\").",
+    "Time outside level <5 min on 1m / <1 closed bar on 5m.",
+    "HTF context not in panic / vertical impulse regime.",
+    "Outside ±15 min red-folder news exclusion window."
+  ],
+  "optional_conditions": [
+    "London Open 07:15–08:30 GMT or NY Open first 15 min.",
+    "HTF (1H/4H) bias aligns with reversal direction (premium for shorts, discount for longs).",
+    "EQH/EQL cluster (2+ touches) at swept level — higher conviction than single swing.",
+    "Volume spike on sweep candle ≥1.5× 20-bar average.",
+    "Displacement candle closes beyond a recent intermediate swing (MSS confirmed).",
+    "Untouched opposite-side liquidity exists as natural target."
+  ],
+  "false_positives": [
+    "**Looks like Immediate Reversal, is actually A3.2 Continuation:** Wick prints but body closes BEYOND the level. Diagnosis — body close vs. level is the binary discriminator; body beyond = acceptance.",
+    "**Looks like Immediate Reversal, is actually A3.4 Delayed Reversal:** V-shape forms but price holds at extreme for 30–90 min before reversing. Diagnosis — time-at-extreme >15 min disqualifies A3.1.",
+    "**Looks like Immediate Reversal, is actually A3.5 Fake Reversal:** Reversal candle prints, counter-trend traders enter, then price runs back through the level and continues. Diagnosis — retracement <38.2% of sweep + no 5m MSS = fake.",
+    "**Looks like Immediate Reversal, is actually news-driven V:** Sharp V-shape on a news print. Diagnosis — check economic calendar; if release within ±15 min, attribute to news regime."
+  ],
+  "failure_modes": [
+    "**The Impatient Entry:** Entering on the sweep wick candle itself before body close and displacement confirmation — exposed to candle re-opening adverse on next print.",
+    "**The First-Bar Short:** Treating any long upper wick as a reversal signal regardless of HTF context — systematic losses in trending regimes where every wick is a milestone.",
+    "**The V-Chaser:** Entering the V-reversal after 80% of the move is already complete — captures only the last 20% while exposed to full retracement risk.",
+    "**The MSS-Less Reversal:** Trading the V without 5m intermediate MSS confirmation — frequent stop-outs as the \"reversal\" turns out to be A3.4 or A3.5.",
+    "**The News-Window Reversal:** Trading A3.1 within ±15 min of red-folder news — the V is a news artifact and reverts unpredictably."
+  ],
+  "invalid_if": [
+    "Body close beyond the swept level (escalates to A3.2 Continuation).",
+    "Time outside level >15 min on 1m without re-entry (escalates to A3.3 or A3.4).",
+    "No opposite displacement candle within 3 bars.",
+    "No 5m MSS within 5 bars of sweep.",
+    "Re-sweep of the same level in original direction with body close."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A3_Post_Liquidity_Behavior/A3.1_Immediate_Reversal/A3.1_Immediate_Reversal.md",
+  "schema_version": "1.0"
+}

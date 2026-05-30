@@ -1,0 +1,47 @@
+{
+  "concept_name": "Low Volatility Sweep Failure",
+  "concept_type": "liquidity",
+  "regime": [
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Current ATR < 0.5× 20-bar baseline ATR.",
+    "Sweep candle present at a recognized liquidity pool.",
+    "No opposite-direction displacement candle ≥1.5× ATR within 3 bars.",
+    "Session is one of: Asia compression (00:00–06:00 GMT), pre-event quiet (T-minus 2–4 h), late NY settlement (17:00–21:00 GMT), or any other identified low-vol context."
+  ],
+  "optional_conditions": [
+    "Spread widening observed at the swept level (thin book confirmation).",
+    "Volume profile flat or decelerating across the sweep bar.",
+    "Three or more overlapping small-body bars in the 15 minutes following the sweep.",
+    "Sweep penetration < 5 pips beyond the level (noise band).",
+    "HTF (4H) ATR also contracted, confirming broader low-vol regime."
+  ],
+  "false_positives": [
+    "**Looks like a low-vol sweep, is actually a compression breakout setup:** A6.1 compression precedes expansion — the low ATR is the setup, not the failure. Diagnosis: ATR is contracting INTO a known compression context (Asia pre-London, NY lunch). Wait for expansion candle ≥2× compression ATR.",
+    "**Looks like a low-vol sweep, is actually a valid news-vacuum sweep:** Pre-news quiet sweeps look like low-vol noise but are governed by A5.3 (higher-priority disable). Diagnosis: time-to-event < 30 min → defer to A5.3.",
+    "**Looks like a low-vol sweep, is actually a normal-volatility sweep on a low-ATR instrument:** Instruments with naturally low ATR (cross-pairs, certain bonds) produce small-pip sweeps that ARE structural. Diagnosis: compare against the instrument's own 20-bar ATR, never an absolute pip threshold.",
+    "**Looks like absorption (A5.5), is actually low-volatility chop:** Both produce no displacement, but A5.5 has elevated volume at the sweep extreme while low-vol sweeps have flat or declining volume. Diagnosis: volume profile across the sweep bar."
+  ],
+  "failure_modes": [
+    "**The Asia Reversal Trader:** Treats every Asia-session wick as a London-session reversal setup. Asia wicks during ATR contraction are range exploration without institutional sponsorship — they have zero predictive value for daily trend direction.",
+    "**The Dead Zone Fader:** Fades sweeps during pre-news quiet \"because price is at a level.\" The scheduled release invalidates the technical setup; the trader is positioned into a volatility shock with no exit.",
+    "**The Settlement Fade:** Shorts the daily high (or longs the daily low) taken at 19:00 GMT during late NY settlement drift. No one is there to drive the reversal — settlement algos are rounding out the daily range, not reversing it.",
+    "**The Compression Breakout Inverter:** Treats the explosive expansion out of low-vol as continuation in the original low-vol drift direction. The expansion breaks the low-vol regime entirely; the prior drift was a setup, not a trend."
+  ],
+  "invalid_if": [
+    "ATR returns to ≥0.75× baseline for ≥3 closes → disable lifts.",
+    "A ≥1.5× ATR opposite-direction body candle prints within 3 bars of the sweep → disable lifts for that specific signal.",
+    "Session changes to an active window → disable lifts pending normal-vol confirmation.",
+    "A scheduled high-impact event fires → disable lifts (A5.3 may apply instead)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A5_Failed_Liquidity/A5.1_Low_Volatility_Sweep_Failure/A5.1_Low_Volatility_Sweep_Failure.md",
+  "schema_version": "1.0"
+}

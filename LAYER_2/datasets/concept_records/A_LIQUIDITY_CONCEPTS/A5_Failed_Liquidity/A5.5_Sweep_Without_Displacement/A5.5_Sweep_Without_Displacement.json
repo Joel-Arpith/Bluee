@@ -1,0 +1,48 @@
+{
+  "concept_name": "Sweep Without Displacement (Absorption Disable)",
+  "concept_type": "liquidity",
+  "regime": [
+    "trend",
+    "transition",
+    "range"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A sweep candle exists at a recognized liquidity pool.",
+    "15 minutes have elapsed from the sweep candle close.",
+    "No opposite-direction body candle ≥1.5× ATR within those 15 minutes."
+  ],
+  "optional_conditions": [
+    "Volume elevated but no directional displacement (absorption volume signature).",
+    "Price hugging the wick extreme within 20% of sweep distance.",
+    "HTF (4H) trend aligned with the sweep direction (compounding continuation evidence).",
+    "Multiple smaller wicks at the same extreme during the dwell window.",
+    "Spread tightening at the extreme (book filling on the sweep side)."
+  ],
+  "false_positives": [
+    "**Looks like absorption, is actually slow V-shape:** Some reversals build slowly with smaller initial candles before expanding. Diagnosis: if cumulative 15-min displacement reaches ≥1.5× ATR via multiple smaller candles, treat as delayed V-shape, not L-shape.",
+    "**Looks like absorption, is actually low-volatility chop (A5.1):** Both produce no displacement, but A5.1 has flat/declining volume while A5.5 absorption has elevated volume at the extreme. Diagnosis: volume profile is the differentiator.",
+    "**Looks like an L-shape continuation, is actually a range top/bottom hold:** In range regime, dwelling at the extreme is normal rotation behavior. Diagnosis: check ADX(14) and recent structure before declaring continuation.",
+    "**Looks like high-volume \"absorption buying,\" is actually selling into the level:** Retail commentary often reads high volume at a swept high as \"absorption\" supporting reversal. In an L-shape with no displacement, the high volume IS the distribution; selling continues. Diagnosis: volume without displacement signals distribution, not accumulation."
+  ],
+  "failure_modes": [
+    "**The Wick Buyer:** Buys the sweep wick candle itself as a reversal before checking for displacement. Frequently enters into an L-shape absorption and gets stopped out on the continuation candle.",
+    "**The L-Shape Reversal Trader:** Enters counter-trend at the 20-minute mark when price is hugging the extreme. The L-shape CONFIRMS continuation; the trade is mathematically opposite the developing flow.",
+    "**The Volume Misread:** Sees high volume at the swept level as \"absorption buying\" supporting reversal. High volume + no displacement = selling/buying INTO the level (distribution), not out of it.",
+    "**The Second Attempt Trader:** Stopped out on the first reversal attempt, re-enters on the second attempt at the same level. By that time absorption is confirmed; the second attempt is entering against confirmed continuation."
+  ],
+  "invalid_if": [
+    "Opposite-direction body candle ≥1.5× ATR within 3 bars → absorption disable lifts (reversal candidate live).",
+    "Body close beyond the swept extreme within 30 min → continuation regime confirmed (continuation enabled, reversal blocked).",
+    "Price returns to mid-range without either L or V resolution → both disables lift; signal voided.",
+    "HTF MSS in the opposite direction → overrides continuation classification; re-evaluate."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A5_Failed_Liquidity/A5.5_Sweep_Without_Displacement/A5.5_Sweep_Without_Displacement.md",
+  "schema_version": "1.0"
+}

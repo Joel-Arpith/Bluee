@@ -1,0 +1,50 @@
+{
+  "concept_name": "External Structure Traps",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "high",
+  "session": "london",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Break candle body ≥150% of prior 10 trend candle average bodies, occurring at the HTF level (HTF Exhaustion).",
+    "Break distance ≤ distance to HTF FVG/POI + 5 pips, with no open-space target beyond (Expansion Fallacy).",
+    "Volume spike ≥200% on break candle, declining ≤80% on next 3 candles (Late Joiner's Liquidity Pool).",
+    "HTF wick beyond level ≥30% of HTF candle range with body close back inside, followed by violent LTF reversal (Macro Reversal Inducement)."
+  ],
+  "optional_conditions": [
+    "Confluence with multi-month seasonality or COT data showing positioning extremes.",
+    "Multiple trap types co-present (e.g., Exhaustion + Late Joiner volume).",
+    "HTF FVG below (bullish trap) or above (bearish trap) the trap level.",
+    "HTF time-of-day alignment (e.g., London open break of Asia high).",
+    "Retail sentiment indicators showing crowded positioning into the break.",
+    "Liquidity gap above/below the level on HTF chart."
+  ],
+  "false_positives": [
+    "**True HTF breakout**: similar surface appearance — discriminator is HTF acceptance (body closes ≥2 HTF candles beyond level).",
+    "**Expansion to true target**: legitimate expansion to genuine HTF objective with continuation — discriminator is HTF regime confirmation.",
+    "**News-driven break that holds**: high-volume break from scheduled release — discriminator is post-release structural confirmation.",
+    "**Retest after clean break**: legitimate pullback to broken level — discriminator is V-shape reversal vs orderly retest."
+  ],
+  "failure_modes": [
+    "HTF Exhaustion mistakenly applied when the \"largest candle\" was due to a one-off event (CB announcement) rather than exhaustion of flow.",
+    "Expansion Fallacy missed because HTF FVG/POI was not correctly identified.",
+    "Late Joiner volume signature absent on instruments with poor volume data (FX); requires substitute signals (range expansion, ATR ratios).",
+    "Macro Reversal Inducement misclassified when the HTF wick is part of normal volatility, not specifically a level-targeting move."
+  ],
+  "invalid_if": [
+    "HTF body close ≥2 candles beyond the level with sustained acceptance — invalidates any trap classification.",
+    "HTF BOS or CHoCH in the same direction as the break — invalidates trap and confirms continuation.",
+    "Volume normalizes and continuation develops over ≥5 candles with consistent body sizes — invalidates Late Joiner classification.",
+    "Price reaches HTF objective beyond the trap zone — invalidates Expansion Fallacy."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B2_Internal_vs_External_Structure/B2.4_External_Structure_Traps/B2.4_External_Structure_Traps.md",
+  "schema_version": "1.0"
+}

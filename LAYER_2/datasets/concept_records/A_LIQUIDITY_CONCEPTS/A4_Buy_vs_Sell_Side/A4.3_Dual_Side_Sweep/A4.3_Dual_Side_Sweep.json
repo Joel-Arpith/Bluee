@@ -1,0 +1,49 @@
+{
+  "concept_name": "Dual-Side Sweep (Whipsaw)",
+  "concept_type": "liquidity",
+  "regime": [
+    "transition",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clearly defined prior range with identified BSL and SSL.",
+    "Both extremes wick-penetrated by ≥1 pip within ≤2 hours.",
+    "No body close beyond either extreme.",
+    "Context is London 07:00–10:00 GMT OR within 10 min of red-folder news in NY session."
+  ],
+  "optional_conditions": [
+    "Asia range width 12–25 pips (coiled enough to whipsaw cleanly).",
+    "HTF (1H/4H) regime is `transition` or `compression`.",
+    "Untouched HTF liquidity above OR below the dual-swept range — sets directional magnet for next session.",
+    "Volume on each sweep candle ≥1.2× 20-bar mean.",
+    "ATR(14) on 5m compressed (<0.8× 20-bar mean) before sweep."
+  ],
+  "false_positives": [
+    "**Looks like Dual-Sweep, is actually A4.4 Asymmetric Hunt:** Only one extreme actually penetrated; the other was a near-touch. Diagnosis — strict ≥1 pip penetration on both sides.",
+    "**Looks like Dual-Sweep stabilization, is actually trend day:** Bilateral wicks in NY but one side later body-closes beyond. Diagnosis — wait for the 30–60 min digestion window; if body close beyond inside that window, reclassify as A3.2.",
+    "**Looks like London Whipsaw, is actually asymmetric Asia trade:** London takes only Asia high; Asia low remains intact. Diagnosis — A4.4 single-side hunt is the dominant London pattern; A4.3 requires both.",
+    "**Looks like A4.3, is actually random sequential sweeps spread across a day:** Sweeps 6+ hours apart. Diagnosis — strict ≤2 hour window."
+  ],
+  "failure_modes": [
+    "**The Mid-Whipsaw Direction Bet:** Taking a directional trade after the first sweep, before the second sweep completes — gets stopped by the second sweep itself.",
+    "**The Bilateral Fader:** Fading both sweeps independently as if each were A3.1 — produces two losing reversal trades inside the same regime.",
+    "**The Post-News Range Breakout:** Trading a breakout of the post-news digestion range before 30 min elapsed — most breakouts during the digestion window are false.",
+    "**The Wide-Range Whipsaw:** Applying A4.3 logic to an already-expanded Asia range — the regime requires compression context.",
+    "**The Single-Side Trader:** Treating A4.3 as A4.4 (directional) when both sides actually swept — biases trader toward wrong magnet."
+  ],
+  "invalid_if": [
+    "Body close beyond either extreme during the dual-sweep window — reclassify as A3.2 / A4.4.",
+    "Time between sweeps >2 hours — sweeps treated as independent.",
+    "Post-news digestion fails to form (immediate directional follow-through) — news-directional break, not A4.3.",
+    "HTF expansion regime active before sweep — A4.3 mechanics weaker in trending environments."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A4_Buy_vs_Sell_Side/A4.3_Dual_Side_Sweep/A4.3_Dual_Side_Sweep.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,49 @@
+{
+  "concept_name": "Compression Before Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "trend",
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥4 consecutive bars with declining body size.",
+    "ATR contraction (< 0.6× 10-bar baseline) across the compression window.",
+    "Identifiable compression range with stop clusters at both extremes.",
+    "Active or imminent session window (not late NY drift)."
+  ],
+  "optional_conditions": [
+    "Symmetrical compression (decreasing highs AND increasing lows) → non-directional explosive break.",
+    "Directional compression (flag/wedge) → likely continuation in the slope direction.",
+    "Asia pre-London context (00:00–07:00 GMT) → highest-probability expansion at London open.",
+    "NY lunch context (11:30–13:00 GMT) → PM-direction setter.",
+    "Pre-news context (governed by A5.3 — disable applies).",
+    "Spread tightening across the compression (book-building signature)."
+  ],
+  "false_positives": [
+    "**Looks like compression, is actually low-volatility drift:** Both have low ATR, but compression has structured narrowing while low-vol drift is undifferentiated. Diagnosis: compression has a measurable body-size decline; A5.1 low-vol drift does not.",
+    "**Looks like compression, is actually a continuation flag:** Brief consolidation inside a strong trend. Diagnosis: HTF ADX(14) ≥ 25 → flag, not compression; the resolution will likely be trend continuation, not a sweep-and-reverse.",
+    "**Looks like a compression breakout, is actually a fakeout sub-breakout:** The first body-close outside compression is frequently the trap. Diagnosis: require body-close beyond compression to hold for at least 2 additional bars before declaring genuine break.",
+    "**Looks like NY lunch compression, is actually a holiday-thin session:** US holidays can produce all-day compression that doesn't resolve. Diagnosis: check calendar for half-days and holidays before trading the expansion."
+  ],
+  "failure_modes": [
+    "**The Compression Fade:** Places a limit order at the compression extreme expecting reversal. The compression explosion is non-directional; the sweep hits the limit and continues through it, stopping out.",
+    "**The Early Breakout Trader:** Enters on the first body close outside compression before the sweep completes. Compression breakouts frequently fakeout one direction first; the early entry gets reversed.",
+    "**The News Compression Holder:** Holds positions through pre-news compression \"because the level holds.\" The news candle overrides all technical context — the position is wiped out by the release.",
+    "**The Size Mismatch Trader:** Treats a 3-pip compression on GBPJPY as significant. Threshold must be relative to instrument ATR; absolute pip thresholds are systematically wrong across instruments."
+  ],
+  "invalid_if": [
+    "Expansion candle ≥2× compression ATR + body close holding 2+ bars → compression resolved (no longer a setup, it is a regime).",
+    "ATR returns to baseline without expansion → pattern void.",
+    "Scheduled news event fires during the compression → defer to A5.3.",
+    "Time exceeds 12 bars without expansion → stale pattern, reset."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A6_Visual_Microstructures/A6.1_Compression_Before_Sweep/A6.1_Compression_Before_Sweep.md",
+  "schema_version": "1.0"
+}

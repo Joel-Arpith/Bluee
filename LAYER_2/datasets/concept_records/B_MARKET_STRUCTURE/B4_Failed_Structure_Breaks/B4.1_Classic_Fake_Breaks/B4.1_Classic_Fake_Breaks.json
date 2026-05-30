@@ -1,0 +1,48 @@
+{
+  "concept_name": "Classic Fake Breaks",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A technically valid break (body closure) beyond a structural pivot.",
+    "Low momentum, overlapping base, or stall signature post-break.",
+    "Return of price across the broken pivot back into range.",
+    "No FVG formation beyond the pivot."
+  ],
+  "optional_conditions": [
+    "Multiple long wicks pointing back into the range after break.",
+    "Volume dries up after the breakout candle.",
+    "Break occurs near HTF range boundary inside HTF range.",
+    "Failed sucker retest is observed.",
+    "Range squeeze formation against the inside of the break point."
+  ],
+  "false_positives": [
+    "True BOS with retest — discriminator: retest holds with displacement on continuation.",
+    "Range expansion break — discriminator: HTF closure with displacement beyond.",
+    "Stop-hunt-then-continuation — discriminator: post-sweep HTF FVG forms."
+  ],
+  "failure_modes": [
+    "Trader enters on the break, gets engulfed during the reversal.",
+    "Trader enters on retest expecting confirmation; \"sucker retest\" fails.",
+    "Trader chases the squeeze, gets caught when range pivots reverse.",
+    "Repeated breaks at same level produce compounded losses."
+  ],
+  "invalid_if": [
+    "Engulfing reversal candle closes back inside prior range.",
+    "Failed retest closes back inside range with rejection.",
+    "Range squeeze resolves opposite to break direction with displacement.",
+    "HTF CHoCH against the break direction."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B4_Failed_Structure_Breaks/B4.1_Classic_Fake_Breaks/B4.1_Classic_Fake_Breaks.md",
+  "schema_version": "1.0"
+}

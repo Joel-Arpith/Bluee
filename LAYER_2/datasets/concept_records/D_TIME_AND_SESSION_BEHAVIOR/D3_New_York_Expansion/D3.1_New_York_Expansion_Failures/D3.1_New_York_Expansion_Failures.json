@@ -1,0 +1,42 @@
+{
+  "concept_name": "New York Expansion Failures",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "expansion",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Clock window inside 08:00–17:00 EST.",
+    "An identified danger zone (news open / lunch / EOD squaring).",
+    "For exhaustion: prior London consumption of a large ADR share.",
+    "Reduced or vanishing executable liquidity in the relevant phase."
+  ],
+  "optional_conditions": [
+    "A high-impact 08:30 or 10:00 EST release.",
+    "Pre-news technical perfection (flags/levels) about to be invalidated.",
+    "An impulsive run into HTF resistance (climax candidate).",
+    "An FOMC day inducing wait-mode liquidity collapse."
+  ],
+  "false_positives": [
+    "**Genuine Expansion:** looks like exhaustion chop but London left ADR headroom (<80%); discriminator is ADR consumption.",
+    "**News Continuation:** looks like a V-shape reversal but is news-facilitated existing flow; discriminator is whether price resumes the prior path after clearing pivots.",
+    "**Trend Drift Through Lunch:** looks like a Lunch Trap but is algorithmic continuation at lower volatility; discriminator is direction change vs. volatility reduction."
+  ],
+  "failure_modes": [
+    "Entry on news-release expansion: stops triggered by slippage/spread before price fills.",
+    "Trusting the first 15-minute direction: opening drive sets the session high/low then reverses.",
+    "Buying the dip during fierce expansion: aligned-frame moves have no dips until they end (knife-catching).",
+    "Holding past 15:30 EST: position squaring reverses the daily trend; unrealized gains evaporate."
+  ],
+  "invalid_if": [
+    "London consuming <80% ADR with NY posting fresh sustained expansion.",
+    "A news release that converts to a genuine liquidity-injection continuation.",
+    "A strong trend day overriding the 15:30 EST squaring heuristic."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D3_New_York_Expansion/D3.1_New_York_Expansion_Failures/D3.1_New_York_Expansion_Failures.md",
+  "schema_version": "1.0"
+}

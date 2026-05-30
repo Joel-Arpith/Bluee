@@ -1,0 +1,48 @@
+{
+  "concept_name": "Long Upper Wick Dominance",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥3 consecutive candles with upper wick ≥40% of range at approximately the same level (within instrument-appropriate band).",
+    "Regime classification complete (range/distribution vs. bull-trend).",
+    "No active A5.3 news disable."
+  ],
+  "optional_conditions": [
+    "Asia ceiling grind (00:00–07:00 GMT) → exhaustion microstructure leading to London drift lower.",
+    "London Judas Swing (07:15–08:30 GMT) single exceptionally long upper wick at Asia high → highest-prob reversal.",
+    "NY post-news absorption (12:00–15:00 GMT) failing to reclaim news-spike high → distribution complete.",
+    "HTF level coincidence (4H resistance, daily prior high) → compounding bearish weight.",
+    "Volume increasing across cluster (distribution-volume signature)."
+  ],
+  "false_positives": [
+    "**Looks like a top forming, is actually trend continuation texture:** In a strong uptrend, every push higher produces an upper wick on the pullback. Diagnosis: ADX(14) and recent HH structure; trend context inverts the signal.",
+    "**Looks like cluster dominance, is actually noise from a single wick:** Two wicks within 5 bars are not a cluster. Diagnosis: require 3+ consecutive at the same level.",
+    "**Looks like a first-probe reversal, is actually pre-break wick:** First probes frequently print one upper wick before breaking. Diagnosis: do not short first probes; require second-attempt cluster.",
+    "**Looks like NY exhaustion cluster, is actually NY lunchtime drift:** Mid-day low-volume drift can produce wick-heavy bars without distribution. Diagnosis: cross-check with A5.1 (low-vol) — disable may apply."
+  ],
+  "failure_modes": [
+    "**The Auto-Short:** Shorts every long upper wick regardless of trend context. In a bull trend, those wicks are filled within 2–3 bars and the trend resumes — the short bleeds out repeatedly.",
+    "**The First-Probe Short:** Shorts the first upper wick probe at a new high. First probes frequently print one wick before the level breaks on the second attempt — the short stops out at the breakout.",
+    "**The Asia Wick Short:** Shorts Asia ceiling upper wicks expecting London continuation lower. London frequently sweeps the opposite direction at open — the Asia wicks were range-edge tests, not directional signals.",
+    "**The Isolated Wick Fade:** Fades a single isolated upper wick without a cluster. One wick is noise; trade requires ≥3 wicks at the same level to qualify as signal."
+  ],
+  "invalid_if": [
+    "Body close above the cluster level → cluster broken.",
+    "Trend re-establishment (new HH + wicks filled within 2–3 bars) → reversal hypothesis void.",
+    "News event during cluster formation → defer to A5.3.",
+    "HTF MSS upward → cluster context invalidated."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A6_Visual_Microstructures/A6.4_Long_Upper_Wick_Dominance/A6.4_Long_Upper_Wick_Dominance.md",
+  "schema_version": "1.0"
+}

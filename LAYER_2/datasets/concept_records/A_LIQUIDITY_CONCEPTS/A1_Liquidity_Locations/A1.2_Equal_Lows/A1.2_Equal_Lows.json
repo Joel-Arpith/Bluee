@@ -1,0 +1,49 @@
+{
+  "concept_name": "A1.2 — Equal Lows (EQL)",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Two or more swing lows within a ≤ 2-pip band.",
+    "Clean swing structure (identifiable pullback between lows).",
+    "HTF bias tag to qualify sweep as accumulation vs. continuation.",
+    "Session tag to estimate sweep window."
+  ],
+  "optional_conditions": [
+    "Confluence with PDL, PWL, or round number within 5 pips — raises conviction.",
+    "Declining volume across successive touches — supports accumulation.",
+    "Asia EQL held into London — primes the highest-probability London long.",
+    "HTF in discount zone (below 50% of swing range) — supports accumulation thesis."
+  ],
+  "false_positives": [
+    "**Looks like EQL, is actually sequential lower-lows:** marginal LL stair-step; treat as trend continuation, not SSL pool.",
+    "**Looks like EQL, is actually a compression floor (E2.1):** the equal lows are one boundary of a compression range; breakout direction is random.",
+    "**Looks like an EQL sweep, is actually a structural breakdown:** body closes below and holds > 30 min; the level was a continuation reload, not a reversal floor.",
+    "**Looks like EQL absorption, is actually a dead-cat bounce in a downtrend:** wick reclaim happens but volume is thin and price rolls over within 1 hour.",
+    "**Looks like EQL, is actually a news-spike low:** synthetic price, no organic SSL underneath."
+  ],
+  "failure_modes": [
+    "**The Falling-Knife Long:** Buying the first wick below an EQL during a strong bearish HTF — sweep is acceleration, body closes below and the long is stopped immediately.",
+    "**The Wick-Without-Reclaim Entry:** Entering long on the sweep wick before any body reclaim — wick may extend further, or the candle closes below; entry is premature.",
+    "**The Acceptance Refusal:** Holding the long thesis while price sits below the EQL for > 30 min — level is accepted as new resistance, the thesis is invalidated.",
+    "**The Chop-EQL Trade:** Treating two random lows in a sideways grind as a structural EQL — no pool exists, the trade has no edge.",
+    "**The Dead-Session Setup:** Trading an EQL sweep in `dead` zone or `pre_news` ≤ 2 min — no institutional sponsorship to drive the reversal, the wick fades into chop."
+  ],
+  "invalid_if": [
+    "Body close below the EQL band that holds ≥ 30 min → withdraw EQL-as-floor, treat as structural breakdown.",
+    "HTF `continuation` print in the sweep direction → demote EQL severity; sweep is fuel.",
+    "Two or more successive body closes below the EQL → accumulation thesis dead.",
+    "News print confirms the bearish direction → withdraw long expectation immediately."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A1_Liquidity_Locations/A1.2_Equal_Lows/A1.2_Equal_Lows.md",
+  "schema_version": "1.0"
+}

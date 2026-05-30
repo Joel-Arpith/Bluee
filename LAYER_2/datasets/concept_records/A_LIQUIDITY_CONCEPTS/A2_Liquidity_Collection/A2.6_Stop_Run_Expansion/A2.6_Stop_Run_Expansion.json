@@ -1,0 +1,51 @@
+{
+  "concept_name": "A2.6 — Stop Run with Expansion (Institutional Sponsorship)",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A completed sweep of a recognized A1 level.",
+    "Body-dominant expansion candle(s) in opposing direction within 1–3 bars.",
+    "Expansion body ≥ 50% of candle range.",
+    "Session context that supports institutional flow (active session, not `dead`, not coinciding with news)."
+  ],
+  "optional_conditions": [
+    "Confluence A1 at the swept level (two anchors ≤ 5 pips apart) — upgrades to Tier-1.",
+    "Volume spike on the sweep candle, sustained elevated volume across expansion — flow confirmation.",
+    "HTF bias counter to the sweep direction — supports reversal thesis.",
+    "Cross-asset confirmation (correlated pair or DXY moves in supporting direction).",
+    "Railroad pattern: 3+ consecutive bars closing in upper/lower quartile."
+  ],
+  "false_positives": [
+    "**Looks like A2.6 expansion, is actually a news spike:** the move coincides with NFP/CPI/FOMC; spread and volatility produced the candle, not positioning.",
+    "**Looks like A2.6, is actually A2.5 with one big bar:** the single expansion bar is followed by chop, not Railroad; reclassify as absorption with a transient impulse.",
+    "**Looks like A2.6, is actually a step-change in volatility (E4.3):** the expansion is the start of a new vol regime, not directional sponsorship.",
+    "**Looks like Railroad, is actually mid-range bars:** closes are not in quartile extremes; visual impression doesn't match the criterion.",
+    "**Looks like A2.6, is actually two unrelated events:** sweep then 6 bars of nothing then an impulsive move — gap exceeds the 5-bar maximum, not sponsorship."
+  ],
+  "failure_modes": [
+    "**The News-Sponsorship Confusion:** Treating an NFP candle as institutional sponsorship — the candle is mechanical (spread + volatility), not positioning; entering on news anatomy as if it were A2.6 fills at horrible slippage.",
+    "**The Dead-Session Expansion Trade:** Trading an apparent expansion in `dead` zone — no follow-through capacity, the candle fades.",
+    "**The Single-Bar Conviction:** Sizing maximum on one expansion candle without Railroad confirmation — single bars frequently revert; conviction sizing requires the Railroad pattern.",
+    "**The Late Entry:** Entering after Railroad has already printed 5 bars — most of the move is already in; risk/reward has degraded.",
+    "**The Cross-Level Re-Trade:** Re-trading A2.6 on a second sweep of the same level — second sweeps are more often continuation than reversal; the institutional positioning has already worked."
+  ],
+  "invalid_if": [
+    "Gap > 5 bars between sweep and first expansion bar → withdraw sponsorship classification.",
+    "Expansion stalls within 3 bars and returns to swept level → reclassify as A2.5 Absorption.",
+    "News print coincides with the expansion → withdraw institutional interpretation.",
+    "HTF `continuation` in sweep direction (against the expansion) → demote severity; HTF may absorb LTF expansion."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A2_Liquidity_Collection/A2.6_Stop_Run_Expansion/A2.6_Stop_Run_Expansion.md",
+  "schema_version": "1.0"
+}

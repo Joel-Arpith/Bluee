@@ -1,0 +1,46 @@
+{
+  "concept_name": "E5.1 — Regime Mismatch",
+  "concept_type": "invalidation",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "conflict",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A strategy is currently armed and would generate an actionable signal in the next N bars (N defined per strategy).",
+    "The regime classifier has emitted a regime label with `confidence_score >= 0.6` for the current bar.",
+    "The strategy carries an explicit `compatible_regime` declaration in its config."
+  ],
+  "optional_conditions": [
+    "Correlated assets are also showing regime mismatch on the same strategy class (raises severity to Level 3 — system-wide hard reset).",
+    "The mismatch is the second or later mismatch detected on the same asset within a rolling 4-hour window (raises severity to Level 2).",
+    "News proximity (E5.3) is also active — the two disables stack but neither downgrades the other."
+  ],
+  "false_positives": [
+    "**Looks like E5.1, is actually E5.2:** the strategy's regime is correct but its ATR envelope is wrong. Route to E5.2, not E5.1.",
+    "**Looks like E5.1, is actually E5.4:** the regime label is changing right now — the strategy isn't mismatched, it's mid-transition. Route to E5.4.",
+    "**Looks like E5.1, is actually E5.9:** the classifier itself is contradicting itself across modules. Route to E5.9.",
+    "**Looks like E5.1, is actually E5.5:** the strategy's regime assumption is correct but the structural model underneath the regime has just been invalidated. Route to E5.5."
+  ],
+  "failure_modes": [
+    "**The Fight:** passive limit-sell into a confirmed impulsive uptrend. Highest single-trade loss expectancy in the E5 set.",
+    "**The Static:** the regime is correct but stops calibrated to last week's ATR are violated by current ATR noise alone.",
+    "**The Steamroller:** range-strategy fading an oscillator extreme during a freshly-confirmed trend.",
+    "**The Bull Trap:** breakout-strategy buying the high of a defined range when the range is unbroken on the higher timeframe.",
+    "**The Hidden Mismatch:** strategy is technically in-contract on its declared timeframe but the asset's dominant regime lives on a higher timeframe that the strategy never consulted."
+  ],
+  "invalid_if": [
+    "The regime classifier withdraws its label (`confidence_score` drops below 0.6) — there is no longer a confirmed mismatch, only uncertainty. Route to E5.8.",
+    "The strategy is manually decommissioned for the current session by the operator (treat as a no-op rather than a disable).",
+    "E5.10 supersedes — a Global Disable trigger fires, making E5.1 redundant."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.1_Regime_Mismatch/E5.1_Regime_Mismatch.md",
+  "schema_version": "1.0"
+}

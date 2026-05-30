@@ -1,0 +1,47 @@
+{
+  "concept_name": "Buyside Liquidity (BSL)",
+  "concept_type": "liquidity",
+  "regime": [],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clearly identifiable BSL pool (swing high, EQH, session/day high, range ceiling).",
+    "HTF context classified (premium vs. trend) before the sweep.",
+    "Pool is \"fresh\" (formed within last 5 trading days).",
+    "Outside ±15 min red-folder news exclusion when classifying outcome."
+  ],
+  "optional_conditions": [
+    "EQH cluster (2+ touches) — higher conviction pool than single swing.",
+    "BSL within 20 pips of HTF supply — biases toward distribution.",
+    "BSL >50 pips from any HTF supply — biases toward continuation.",
+    "London 07:00–10:00 GMT or NY 13:30–15:00 GMT.",
+    "Untouched SSL exists on opposite side as natural target.",
+    "Volume on sweep candle ≥1.5× 20-bar mean."
+  ],
+  "false_positives": [
+    "**Looks like BSL sweep, is actually wick noise:** Wick crosses by <1 pip and reverses on same candle. Diagnosis — require ≥1 pip penetration to count as a sweep.",
+    "**Looks like BSL distribution, is actually BSL continuation:** Wick crosses, looks rejected, but body closes above. Diagnosis — body close is binary; wick alone is not \"rejection.\"",
+    "**Looks like BSL pool, is actually round-number psychological level:** Trader marks 1.1000 as BSL with no real swing high near it. Diagnosis — require structural swing/EQH alignment.",
+    "**Looks like fresh BSL, is actually stale prior-week high:** Pool >5 days old. Diagnosis — refresh BSL map daily; stale pools have different mechanics."
+  ],
+  "failure_modes": [
+    "**The Stop-Sell:** Placing a sell-stop just above BSL expecting breakdown — gets hit by the sweep itself, then runs against trader on the continuation.",
+    "**The Premature Short:** Shorting the instant BSL is touched without waiting for body-close confirmation — exposed to A3.2 continuation.",
+    "**The HTF-Blind Short:** Shorting any BSL sweep in a strong HTF uptrend — selling into institutional demand, repeated losses on trend days.",
+    "**The Round-Number BSL:** Treating a round number with no structural swing alignment as a real BSL pool — false sweeps and false rejections.",
+    "**The Stale-Pool Trade:** Trading a BSL raid against a prior-week high that has been \"in play\" for days — institutional flow has already worked through that pool."
+  ],
+  "invalid_if": [
+    "Body close above BSL holding >30 min invalidates distribution thesis (escalate to A3.2).",
+    "Body close back inside below BSL within 15 min invalidates continuation thesis (escalate to A3.1).",
+    "No volume spike on sweep candle (<1.0× 20-bar mean) — weakens both theses; reduce conviction.",
+    "BSL re-tested after a clear consumed event — treat as structural retest, not liquidity hunt."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A4_Buy_vs_Sell_Side/A4.1_Buyside_Liquidity/A4.1_Buyside_Liquidity.md",
+  "schema_version": "1.0"
+}

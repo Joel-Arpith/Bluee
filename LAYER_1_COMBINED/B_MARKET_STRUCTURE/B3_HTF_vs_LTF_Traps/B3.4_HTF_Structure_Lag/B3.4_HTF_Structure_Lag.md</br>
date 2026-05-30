@@ -1,0 +1,99 @@
+# HTF Structure Lag
+
+## 1. Definition
+A failure mode caused by premature conclusions drawn from LTF behavior while the HTF candle is still forming. Because HTF structural validity depends on candle close, any LTF interpretation made before HTF resolution is structurally provisional — and frequently invalidated by HTF wick-back, single-candle wick filling, or transient momentum spikes.
+
+## 2. Mechanics
+
+### 2.1 Detection logic
+1. Identify HTF reference candle (4H/Daily) and time remaining to close.
+2. Detect LTF behavior suggesting HTF break (sustained closure beyond HTF pivot).
+3. Verify whether HTF candle has closed beyond the level or is still in progress.
+4. Classify pattern: pre-close break assumption, LTF noise vs HTF reality, or structural flicker.
+5. Wait for HTF candle close to confirm or invalidate.
+6. Monitor for wick-back sequences and HTF re-delivery.
+
+### 2.2 Measurable thresholds
+- Time-to-close threshold: any HTF break with >25% of HTF candle time remaining is provisional.
+- Wick-back distance: HTF rejection wick ≥50% of the candle range = invalidation.
+- LTF BOS chain: 3–5 sequential LTF BOS in one direction with no HTF closure = LTF noise.
+- HTF displacement requirement: HTF candle close must be ≥1× HTF ATR beyond the pivot to validate the break.
+- Acceptance test: ≥2 HTF candles must close beyond level for valid acceptance.
+- Wick-to-body ratio of HTF candle: ≥1.5:1 wick on closing side = structural rejection.
+
+### 2.3 False-positive carve-outs
+1. HTF candle has closed beyond the pivot with displacement and acceptance — not a lag, it's confirmation.
+2. LTF acceleration after a confirmed HTF FVG formation — order flow is real.
+3. Break occurs within last 15 min of HTF candle and HTF closes beyond with strong body — late closure is valid.
+4. LTF aligns with HTF after an external sweep is confirmed on HTF candle close.
+5. Multiple HTF candles already trending in break direction prior to current candle.
+
+### 2.4 Re-enable criteria
+1. HTF candle closes with body beyond the pivot and ≥1× ATR displacement — re-enable as confirmed break.
+2. Subsequent HTF candle also closes beyond — acceptance achieved, re-evaluate continuation setups.
+3. Wick-back resolves with new HTF impulse leg in original LTF direction — re-enable LTF signals as valid.
+4. Volatility expansion ≥1.8× and HTF FVG forms — re-enable directional bias.
+
+## 3. Necessary conditions
+- HTF candle is still forming OR HTF closure is ambiguous.
+- LTF behavior is being interpreted as HTF structural shift.
+- No HTF displacement has been confirmed via close.
+- Acceptance criteria not met (single-candle close or wick-only).
+
+## 4. Optional conditions
+- HTF candle has been open for ≥75% of its duration with no close-confirmed break yet.
+- LTF chain of BOS is rapid and small-bodied.
+- Session is approaching HTF candle close.
+- Prior HTF wick-back events in the same session.
+- LTF "base" forms above/below HTF pivot but inside the HTF candle range.
+
+## 5. False positives / look-alikes
+- Genuine HTF BOS with displacement — discriminator: HTF body closes ≥1× ATR beyond.
+- Acceptance retest scenario — discriminator: ≥2 HTF candles closed beyond.
+- LTF inducement before HTF expansion — discriminator: HTF FVG forms after sweep.
+
+## 6. Failure modes
+- Trader validates HTF break mid-candle and enters; HTF closes as SFP wick.
+- Wick-Back Trap: LTF base built above HTF high is liquidated when HTF closes inside range.
+- Structural Inconsistency: 1m up, 15m down, 4H consolidating — directional paralysis (HTF Stasis).
+- Hollow Breakout: high-velocity LTF without HTF displacement reverses immediately, no acceptance.
+
+## 7. Invalidations
+- HTF candle closes back inside prior range — break never occurred.
+- HTF candle closes with rejection wick ≥50% of candle range.
+- Subsequent HTF candle closes back inside structure.
+- HTF re-delivery prints opposing FVG with displacement.
+
+## 8. Regime scope
+- `transition` — primary regime where lag traps are common.
+- `trend` — applies when LTF chains misread HTF momentum.
+- `expansion` — applies when LTF interprets spikes as HTF expansion.
+- Less common in stable `range`.
+
+## 9. Session scope
+- `london` — common during early-session HTF candle build.
+- `new_york` — common during HTF candle close transitions.
+- `overlap` — applies when overlap drives LTF momentum without HTF closure.
+- `pre_news` — applies during anticipatory LTF moves.
+- `post_news` — applies when LTF reads spike as HTF break.
+
+## 10. Volatility scope
+- `medium` — common environment for lag.
+- `unstable` — common during HTF candle build.
+- `high` — applies when LTF acceleration outpaces HTF resolution.
+- Less common in `low` volatility (HTF moves resolve slowly).
+
+## 11. Event tags
+- `conflict`
+- `fakeout`
+- `structural_breakdown`
+- `liquidity_sweep`
+
+## 12. Outcome
+`failure`
+
+## 13. Notes
+- Core rule: a candle is not closed until it is closed; provisional reads are not structural facts.
+- Cross-reference: B3.1 (LTF Breaks HTF Intact), B4.2 (Weak Structure Breaks), B5.1 (Structure Without Displacement).
+- Acceptance is a multi-candle phenomenon, not a single-close event in lag-prone conditions.
+- HTF Stasis: when multiple LTFs disagree and HTF is consolidating, the safest operational response is no trade until HTF resolves.

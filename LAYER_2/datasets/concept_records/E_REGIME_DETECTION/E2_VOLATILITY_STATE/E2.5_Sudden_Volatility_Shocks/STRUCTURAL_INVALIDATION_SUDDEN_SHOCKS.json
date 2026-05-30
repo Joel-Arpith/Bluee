@@ -1,0 +1,19 @@
+{
+  "concept_name": "Structural Invalidation by Sudden Volatility Shocks",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "success",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.2,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.5_Sudden_Volatility_Shocks/STRUCTURAL_INVALIDATION_SUDDEN_SHOCKS.md",
+  "schema_version": "1.0"
+}

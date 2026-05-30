@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.5 — Structural Transition Without Confirmation",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "choch",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Swing-point and pattern detector at the working timeframe.",
+    "Volume series with rolling baseline.",
+    "ADX(14) or equivalent trend-strength index.",
+    "A momentum oscillator (RSI / MACD) for divergence detection."
+  ],
+  "optional_conditions": [
+    "Higher-timeframe context to confirm whether the level being broken is HTF-significant.",
+    "Order-flow / delta data to directly observe absence of aggressive break orders.",
+    "Open-interest series to confirm participation withdrawal.",
+    "Session and time-of-day tag (raises FP rate during `dead` and `pre_news`)."
+  ],
+  "false_positives": [
+    "**Looks like E4.5, is actually E4.2:** breakout body ≥ 50% with above-average volume and clean role flip — this is a real Range → Trend, not a Paper Tiger.",
+    "**Looks like E4.5, is actually E4.6:** the break is a single-bar `liquidity_sweep` with immediate reclaim — fake transition signal, not a soft drift.",
+    "**Looks like E4.5, is actually E4.10:** structural triggers fire in both directions and cancel — uncertainty window, not unconfirmed shift.",
+    "**Looks like E4.5, is actually E4.1:** the trend is dying via genuine impulse decay and CHoCH with overlap — Trend → Range, classify there.",
+    "**Looks like E4.5, is actually a normal pullback:** the \"break\" is a deep retracement into a HTF level, not a regime-change trigger — no E4.5 needed."
+  ],
+  "failure_modes": [
+    "**The Textbook Trader:** entering one pip above the prior high because \"HH confirmed\" — the candle prints a double-top wick and sells instantly.",
+    "**The Trend Line Believer:** treating a sideways drift through a diagonal line as regime change — the line was irrelevant; the trend did not change.",
+    "**The Pattern over Power:** trading a perfect H&S neckline break on zero volume — bear trap, rallies to new highs.",
+    "**Divergence Anchoring:** entering on momentum divergence at a Whisper Break — divergence is necessary but not sufficient; without `expansion` it is just noise.",
+    "**ADX Ignorance:** taking a structural trigger while ADX is < 20 and flat — momentum cannot sustain a regime change."
+  ],
+  "invalid_if": [
+    "Displacement + Follow-Through + Volume re-enable triad fires within 5 bars → withdraw E4.5, accept the structural transition as real.",
+    "Higher-timeframe `continuation` print in the same direction as the break → demote E4.5 severity; the HTF may absorb the LTF drift.",
+    "Price reclaims the broken level decisively within 3 bars → escalate to E4.6 (`fakeout`)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.5_Structural_Transition_Without_Confirmation/E4.5_Structural_Transition_Without_Confirmation.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,48 @@
+{
+  "concept_name": "E2.5 — Sudden Volatility Shocks",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "trend",
+    "range"
+  ],
+  "volatility": "unstable",
+  "session": "pre_news",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Multi-venue tick feed available (single-source price spikes cannot be trusted).",
+    "Spread and order-book depth telemetry available.",
+    "Economic calendar feed available for scheduled-event correlation.",
+    "A baseline ATR(14) and 1-hour spread/depth medians are computable."
+  ],
+  "optional_conditions": [
+    "News-headline feed (Bloomberg/Reuters) available for unscheduled-event correlation (raises tier classification confidence).",
+    "Correlated-asset confirmation: a true shock typically prints across correlated instruments simultaneously.",
+    "VIX (or equivalent) spikes synchronously (confirms macro-systemic shock, raises to Tier 2/3)."
+  ],
+  "false_positives": [
+    "**Looks like E2.5, is actually E2.2 (sustained `expansion`):** range is large but spread and depth are normal and the move is one-way for many bars — E2.2 Level 3, not a shock.",
+    "**Looks like E2.5, is actually E2.4 (ignition out of compression):** the wide bar follows a confirmed compression and matches the ignition profile (volume + close direction) rather than a book-breakdown profile.",
+    "**Looks like E2.5, is actually a feed artifact:** only one venue shows the spike, cross-venue check fails — discard the bar, do not trigger shock.",
+    "**Looks like E2.5, is actually a futures rollover:** the gap aligns with a known rollover schedule — mechanical, not event-driven."
+  ],
+  "failure_modes": [
+    "**The Knife Catcher:** entering inside the shock candle on a reversion thesis; spread alone often exceeds the planned RR.",
+    "**The Arbitrage Illusion:** treating cross-venue price divergence during a shock as arbitrage; the divergence reflects feed lag and liquidity asymmetry, not a tradeable spread.",
+    "**The System Trust:** running an automated bot through a Tier 3 black swan; the bot's parameters were not calibrated for this regime and will overtrade into the vacuum.",
+    "**The Old-Level Reflex:** placing a fade at pre-shock S/R during the post-shock vacuum; the level no longer represents agreed-on participation.",
+    "**The Cooldown Cheat:** re-arming strategies before the 60-minute cooldown completes because \"price looks calm\"; the second leg of a shock frequently fires within the first hour."
+  ],
+  "invalid_if": [
+    "All re-enable criteria fire (label retires; regime may resolve into `trend`, `range`, or new E2.6 sustained-elevated state).",
+    "The shock proves to be Tier 1 and reverts fully — relabel as event spike, regime returns to pre-shock state with no structural carry.",
+    "The shock proves to be Tier 3 and persists — relabel as a new baseline (E2.9 Regime Drift takes over) and the system enters a recalibration cycle.",
+    "A new shock fires inside the cooldown — the cooldown timer resets."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.5_Sudden_Volatility_Shocks/E2.5_Sudden_Volatility_Shocks.md",
+  "schema_version": "1.0"
+}

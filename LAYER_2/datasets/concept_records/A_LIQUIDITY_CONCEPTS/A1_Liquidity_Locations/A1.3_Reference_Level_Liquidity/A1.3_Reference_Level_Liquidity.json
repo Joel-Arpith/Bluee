@@ -1,0 +1,50 @@
+{
+  "concept_name": "A1.3 — Reference Level Liquidity",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A maintained inventory of the five reference types updated at session boundaries.",
+    "Freshness tagging (days since formation) for daily and weekly anchors.",
+    "Proximity tracking (distance from spot to nearest active reference).",
+    "Confluence detection (pairwise distance ≤ 5 pips)."
+  ],
+  "optional_conditions": [
+    "Options-strike map showing dealer gamma walls at round numbers — upgrades 00/50 from psychological to mechanical.",
+    "Cross-asset confirmation (DXY, correlated pair) approaching its own reference level — synchronized sweeps.",
+    "Volume profile showing high-volume node coincident with reference level — compound conviction.",
+    "Order-flow / footprint confirming resting size at the anchor."
+  ],
+  "false_positives": [
+    "**Looks like a PDH sweep, is actually a BOS:** body closes above PDH and holds > 30 min — the prior day's range is broken structurally, not just swept.",
+    "**Looks like a round-number magnet, is actually transit:** price clears 00 by ≤ 5 pips and re-extends within 1 bar — the figure was a waypoint, not a target.",
+    "**Looks like a PWH target, is actually a stale anchor:** the high formed 8+ days ago in a different volatility regime; participants are no longer positioned there.",
+    "**Looks like trendline liquidity, is actually a coincidence:** only 2 touches; the line was drawn after the fact and has no participant base.",
+    "**Looks like confluence, is actually distance:** the two anchors are 8 pips apart — outside the ≤ 5-pip confluence band, no multiplier effect."
+  ],
+  "failure_modes": [
+    "**The Stale Anchor Trade:** Trading a PWH that's > 7 days old and has been bypassed twice — the level is historic, the stop cluster has dispersed.",
+    "**The Mid-Range Reference Trade:** Forcing a trade off the \"nearest\" reference when price is sitting in the middle of two anchors — no proximity, no edge.",
+    "**The Exact-Price Round-Number Snipe:** Placing a limit at exactly 1.2000 instead of inside the ±5-pip band — the magnet is the zone, not the tick; orders rarely fill at the precise figure.",
+    "**The Two-Touch Trendline Trade:** Treating a 2-touch line as an active trendline — the line isn't validated, the trade is on aesthetics not order flow.",
+    "**The Hierarchy Inversion:** Prioritizing a round number over a PWH within 5 pips — the weekly anchor dominates; the round number is the tiebreaker, not the lead."
+  ],
+  "invalid_if": [
+    "Body close beyond the reference level with > 30 min hold → withdraw the reference as a target; reclassify as structural break.",
+    "Level age exceeds decay threshold (PDH/PDL > 3 days, PWH/PWL > 7 days, untested > 10 days) → mark as historic.",
+    "Trendline cleanly broken with body close and follow-through → trendline invalidated; redraw or abandon.",
+    "News print confirms the breakout direction at the reference → withdraw reversal expectation."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A1_Liquidity_Locations/A1.3_Reference_Level_Liquidity/A1.3_Reference_Level_Liquidity.md",
+  "schema_version": "1.0"
+}

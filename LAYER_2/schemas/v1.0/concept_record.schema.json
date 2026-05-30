@@ -1,0 +1,161 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://bluee.local/schemas/v1.0/concept_record.json",
+  "title": "Bluee Concept Record",
+  "description": "Canonical machine-readable representation of a single atomic Layer-1 concept. One record per .md file. Matches master document v2.0 §6 and §7.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "concept_name",
+    "concept_type",
+    "regime",
+    "volatility",
+    "session",
+    "event",
+    "outcome",
+    "necessary_conditions",
+    "optional_conditions",
+    "false_positives",
+    "failure_modes",
+    "invalid_if",
+    "visual_tags",
+    "confidence_score",
+    "source_research_file",
+    "schema_version"
+  ],
+  "properties": {
+    "concept_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable concept name. Derived from the top-level # header of the source .md."
+    },
+    "concept_type": {
+      "type": "string",
+      "enum": [
+        "liquidity",
+        "structure",
+        "failure",
+        "session",
+        "regime",
+        "visual",
+        "invalidation"
+      ],
+      "description": "Which knowledge family the concept belongs to. See §7."
+    },
+    "regime": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["trend", "range", "transition"]
+      },
+      "uniqueItems": true,
+      "description": "Regimes in which the concept applies. Array because transitions overlap. Empty array means scope-unspecified (lower confidence)."
+    },
+    "volatility": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "unstable", "any"],
+      "description": "Volatility scope. 'any' is permitted as an explicit scope statement; not a wildcard for unknown."
+    },
+    "session": {
+      "type": "string",
+      "enum": [
+        "asia",
+        "london",
+        "new_york",
+        "overlap",
+        "dead",
+        "pre_news",
+        "post_news",
+        "any"
+      ],
+      "description": "Session scope. 'any' is permitted as an explicit scope statement; not a wildcard for unknown."
+    },
+    "event": {
+      "type": "string",
+      "enum": [
+        "liquidity_sweep",
+        "wick_only_sweep",
+        "body_wick_sweep",
+        "bos",
+        "choch",
+        "internal_break",
+        "fake_breakout",
+        "compression",
+        "expansion",
+        "absorption",
+        "failed_reversal",
+        "continuation_after_sweep",
+        "dual_side_sweep",
+        "structural_breakdown",
+        "regime_transition",
+        "news_event",
+        "data_gap",
+        "session_handoff",
+        "repeated_failure",
+        "confidence_decay",
+        "conflict",
+        "global_disable",
+        "unspecified"
+      ],
+      "description": "Primary event family. Extend §7 deliberately; do not invent inline. 'unspecified' is permitted only when the source file genuinely covers no single event (e.g., methodology docs)."
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["success", "failure", "ambiguous", "unresolved"],
+      "description": "Concept outcome class. 'failure' records are the highest-value training data. 'unresolved' is the default for under-specified v1 files."
+    },
+    "necessary_conditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Conditions that MUST be true for the concept to apply. Extracted from '## Necessary conditions' or equivalent."
+    },
+    "optional_conditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Conditions that strengthen or weaken the concept."
+    },
+    "false_positives": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Things that resemble this concept but aren't. Extracted from '## False positives / look-alikes' or equivalent."
+    },
+    "failure_modes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "How and when this concept breaks. Extracted from '## Failure modes' or equivalent."
+    },
+    "invalid_if": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "References to named E5.x conditions or controlled-vocabulary terms that invalidate the concept. Free-form strings permitted in v1.0 but should reference E5.1–E5.10 where applicable."
+    },
+    "visual_tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Visual descriptors for downstream image labeling (Layer 4 / QLoRA)."
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "0.0–1.0 confidence in the record's correctness. Below 0.6 the record is treated as uncertain and excluded from positive training. Computed by the converter based on §4.2 conformance of the source."
+    },
+    "source_image": {
+      "type": ["string", "null"],
+      "description": "Optional path to a chart screenshot illustrating the concept. Null until visual labeling pass."
+    },
+    "source_research_file": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Path (relative to project root) to the source .md file."
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Schema version. Must be the exact string '1.0' for v1.0 records."
+    }
+  }
+}

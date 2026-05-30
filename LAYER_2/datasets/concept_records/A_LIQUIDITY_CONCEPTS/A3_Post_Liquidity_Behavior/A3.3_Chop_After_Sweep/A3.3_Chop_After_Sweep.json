@@ -1,0 +1,52 @@
+{
+  "concept_name": "Chop After Sweep",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A prior identifiable sweep (sweep candle + tagged liquidity pool).",
+    "≥3 consecutive bars with overlapping bodies post-sweep.",
+    "No body close beyond the sweep extreme.",
+    "No body close beyond 75% retracement of sweep distance.",
+    "Time-since-sweep within 30–90 min window."
+  ],
+  "optional_conditions": [
+    "Asia session (00:00–07:00 GMT) — default A3.3 context.",
+    "Post-news digestion (30–60 min after release).",
+    "NY lunch (12:00–13:00 GMT).",
+    "Volume signature aligns with Absorption or Exhaustion sub-type.",
+    "Sweep occurred at an EQH/EQL cluster (deeper liquidity → longer chop).",
+    "ATR(14) on 5m running <0.8× of 20-bar mean (compression confirms regime)."
+  ],
+  "false_positives": [
+    "**Looks like Chop, is actually A3.2 Continuation in slow motion:** Bars overlap but each closes marginally higher (in BSL sweep) — diagnosis: measure body progression; if highs/lows trend monotonically, it's continuation rest.",
+    "**Looks like Chop, is actually A3.4 Delayed Reversal building:** Chop sequence is A3.4's \"Build\" phase. Diagnosis — only A3.4 includes the eventual breakout in OPPOSITE direction; A3.3 alone is direction-agnostic until resolution.",
+    "**Looks like Chop, is actually pre-news compression:** Overlapping low-range bars before red-folder release. Diagnosis — calendar check.",
+    "**Looks like Chop, is actually a Fib retracement pause in a trend day:** Overlapping bars at 38–61% Fib in confirmed trend = pullback, not regime change. Diagnosis — HTF trend confirm + Fib alignment."
+  ],
+  "failure_modes": [
+    "**The Boundary Picker:** Buying the bottom and selling the top of a chop range with tight stops — chop boundaries are not respected on resolution and stops get raided.",
+    "**The Resolution-Caller:** Betting the chop direction (long absorption, short exhaustion) before resolution candle prints — exits arrive before confirmation in roughly half of resolutions.",
+    "**The Volume-Blind Sub-Type:** Categorizing chop as Absorption or Exhaustion from price location alone without volume confirmation — produces inverted directional bets.",
+    "**The Asia-Chop Day-Trade:** Day-trading Asia chop as if it were directional — produces small repetitive losses (each bar overlaps the prior).",
+    "**The Hold-Through-Lunch:** Holding a position through NY lunch chop expecting trend resumption — frequently stopped on lunch-window noise before PM expansion."
+  ],
+  "invalid_if": [
+    "Body close beyond sweep extreme → regime escalates to A3.2.",
+    "Body close beyond 75% retracement → regime escalates to A3.4.",
+    "Chop duration exceeds 90 min without resolution → regime ambiguous; treat as range until next sweep.",
+    "ATR(14) expands >1.5× during the supposed chop window → regime is no longer compression."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A3_Post_Liquidity_Behavior/A3.3_Chop_After_Sweep/A3.3_Chop_After_Sweep.md",
+  "schema_version": "1.0"
+}

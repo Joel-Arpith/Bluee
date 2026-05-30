@@ -1,0 +1,40 @@
+{
+  "concept_name": "Asia Range Traps",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Trader applies a rigid \"Asia ranges\" filter and ignores Asia price action.",
+    "Price breaks Asia High or Low with a body close.",
+    "Trader either fades the break (expecting sweep reversal) or ignores it entirely.",
+    "London/NY confirms the Asia breakout direction (trap realized on continuation)."
+  ],
+  "optional_conditions": [
+    "Policy-driven JPY/AUD flow underway.",
+    "A crypto-linked instrument with independent Asia flow.",
+    "Retroactive adjustment of Asia session boundaries to fit the narrative."
+  ],
+  "false_positives": [
+    "**True Sweep Day:** looks like a trap-to-avoid but the reversal is real (reclaim within 2–5 candles); discriminator is reclaim timing.",
+    "**Genuine Range Day:** looks like ignored momentum but ADR <15% with no break; discriminator is ADR and break presence.",
+    "**Setup-Phase Pair:** looks like the Dead Zone Fallacy but the instrument truly lacks Asia flow; discriminator is instrument class (non-JPY/non-crypto)."
+  ],
+  "failure_modes": [
+    "Fading a body-close Asia break expecting a sweep that never reclaims.",
+    "Ignoring Asia momentum entirely and waking far from value on a policy day.",
+    "Curve-fitting session boundaries so every outcome confirms the range thesis."
+  ],
+  "invalid_if": [
+    "Asia ADR >30% with sustained body-close continuation.",
+    "A break holding beyond the 2–5 candle sweep-reclaim window.",
+    "London/NY confirming the Asia breakout direction."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D6_Time_Of_Day_Failures/D6.1_Asia_Range_Traps/D6.1_Asia_Range_Traps.md",
+  "schema_version": "1.0"
+}

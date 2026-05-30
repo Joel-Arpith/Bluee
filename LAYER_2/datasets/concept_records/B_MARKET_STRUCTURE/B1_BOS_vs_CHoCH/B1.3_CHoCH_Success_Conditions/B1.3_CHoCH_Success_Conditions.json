@@ -1,0 +1,53 @@
+{
+  "concept_name": "CHoCH Success Conditions",
+  "concept_type": "structure",
+  "regime": [
+    "transition",
+    "trend",
+    "range"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "success",
+  "necessary_conditions": [
+    "HTF objective has been reached and tapped before CHoCH formation.",
+    "Liquidity sweep of nearest EQH/EQL (≥2 pips wick clearance) precedes the CHoCH.",
+    "Prior trend shows ≥3 declining impulse body sizes (momentum decay).",
+    "CHoCH candle body ≥1.5× ATR(14) with visible FVG.",
+    "No re-entry into prior leg's internal range within 3 candles.",
+    "CHoCH leg delivers faster than prior corrective legs."
+  ],
+  "optional_conditions": [
+    "HTF CHoCH or alignment forming simultaneously on a higher timeframe.",
+    "Order block left behind by the CHoCH candle for later retest.",
+    "Session change coincides with CHoCH (e.g., London open reversal).",
+    "Volume expansion on the CHoCH candle.",
+    "Confluence with major round number or session high/low.",
+    "Equal-highs/equal-lows pattern as the sweep substrate."
+  ],
+  "false_positives": [
+    "**Deep pullback BOS**: counter-direction break that is actually corrective — discriminator is HTF objective fulfillment.",
+    "**Inducement sweep**: CHoCH that exists only to harvest opposite-side stops, then reverses — discriminator is reclaim within 2–5 candles (covered in B1.4).",
+    "**Range boundary CHoCH**: counter-break at range edge — discriminator is HTF range mapping.",
+    "**News spike CHoCH**: displacement from release rather than flow — discriminator is calendar timing."
+  ],
+  "failure_modes": [
+    "All conditions present but HTF objective was a minor level, not a major liquidity pool; reversal stalls within 1–2 legs.",
+    "Momentum decay was real but reflected a pause for continuation, not exhaustion.",
+    "FVG formed but on a low-quality timeframe (e.g., 1m FVG with no HTF echo).",
+    "Liquidity sweep was retail stops only, not institutional resting orders.",
+    "Delivery speed change is real but the CHoCH is into a competing HTF objective on the opposite side."
+  ],
+  "invalid_if": [
+    "Body close back into the prior leg's internal range within 3 candles.",
+    "HTF prints continuation BOS in original trend direction.",
+    "Price reaches and exceeds the CHoCH origin (the swept high/low) before any retest occurs.",
+    "News release within 15 minutes reverses the CHoCH leg fully back to pre-CHoCH range."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B1_BOS_vs_CHoCH/B1.3_CHoCH_Success_Conditions/B1.3_CHoCH_Success_Conditions.md",
+  "schema_version": "1.0"
+}

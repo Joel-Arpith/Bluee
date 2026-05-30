@@ -1,0 +1,49 @@
+{
+  "concept_name": "CHoCH Failures",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "unstable",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Retracement depth 38.2–61.8% with HTF trend BOS still intact (Complex Pullback Disguise).",
+    "Body close back through CHoCH origin within 2–5 candles after CHoCH formation (Inducement Sweep).",
+    "≥3 failed LTF CHoCH attempts within a single HTF trend leg, spaced ≤20 candles apart (Counter-Trend Death Spiral).",
+    "CHoCH within 10% of HTF range width from boundary with stall at range EQ or opposite boundary within 1 session (Expansion Fakeout)."
+  ],
+  "optional_conditions": [
+    "Opposite-direction displacement candle within 3 candles confirming the failure.",
+    "HTF prints continuation BOS in original direction post-CHoCH.",
+    "Volume profile shows distribution (CHoCH high-volume, follow-through low-volume).",
+    "FVG left by CHoCH is rapidly filled and breached.",
+    "News release coincided with CHoCH creating artificial displacement."
+  ],
+  "false_positives": [
+    "**Successful CHoCH with normal retest**: pullback to CHoCH origin without body close through — discriminator is body close, not wick test.",
+    "**Range rotation that looks like CHoCH**: counter-break inside range without HTF objective — discriminator is HTF range mapping.",
+    "**Deep CHoCH retracement that holds**: legitimate reversal with deep correction — discriminator is HTF BOS preservation.",
+    "**BOS mislabeled as CHoCH**: trend-direction break confused with reversal — discriminator is whether break is counter to prior trend."
+  ],
+  "failure_modes": [
+    "Death Spiral undercounted because failed attempts were on different LTF timeframes; aggregation across timeframes is required.",
+    "Complex Pullback Disguise misclassified when the trend was already in transition (HTF BOS already failed elsewhere).",
+    "Inducement Sweep miscalled when the reclaim is from a separate event (news, session change).",
+    "Expansion Fakeout missed when range mapping was inaccurate (range boundaries drawn from wrong pivots)."
+  ],
+  "invalid_if": [
+    "HTF CHoCH prints in the same direction as the candidate LTF CHoCH, confirming reversal — invalidates the failure classification.",
+    "Sustained acceptance (≥2 candles with bodies beyond CHoCH leg's highest/lowest level) — confirms CHoCH, invalidates failure.",
+    "Price reaches a HTF reversal target consistent with the CHoCH thesis before any reclaim — invalidates failure.",
+    "Original trend HTF structure breaks in the CHoCH direction — invalidates the failure."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B1_BOS_vs_CHoCH/B1.4_CHoCH_Failures/B1.4_CHoCH_Failures.md",
+  "schema_version": "1.0"
+}

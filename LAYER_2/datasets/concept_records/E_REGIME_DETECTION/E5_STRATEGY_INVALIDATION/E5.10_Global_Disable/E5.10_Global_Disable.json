@@ -1,0 +1,39 @@
+{
+  "concept_name": "E5.10 — Global Disable",
+  "concept_type": "invalidation",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "global_disable",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "All of E5.1 through E5.9 are running and emitting active/inactive states.",
+    "Equity and drawdown tracking is real-time, per session.",
+    "Broker heartbeat is monitored with `<= 1s` resolution.",
+    "An operator-acknowledged \"Cause of Death\" log subsystem exists."
+  ],
+  "optional_conditions": [
+    "Correlated assets are also degrading concurrently (raises severity within Priority 2).",
+    "Time of day is in a documented historical-shock window (raises severity within Priority 2)."
+  ],
+  "false_positives": [
+    "**Looks like E5.10, is actually E5.3:** the trigger was a news shock that E5.3 should own. Allow E5.3 to fire first; E5.10 only escalates if E5.3 alone is insufficient.",
+    "**Looks like E5.10, is actually E5.6:** the loss cluster crossed the loss-limit threshold but not the 5% equity cap. Route to E5.6 with strict daily-loss enforcement; promote to E5.10 only at the equity cap.",
+    "**Looks like E5.10, is actually E5.8:** the data event was a feed glitch, not a market event. Route to E5.8 and demote."
+  ],
+  "failure_modes": [
+    "**The Grinder:** E5.1 + E5.2 overlap — trend strategy in a range with contracting volatility, losing on every bar without any single failure being large.",
+    "**The Casino:** E5.4 + E5.3 — market transitioning while CPI is two minutes away; every directional bet is gambling.",
+    "**The Blowout:** E5.6 + E5.7 + low-participation window — trader chasing losses into lunch hour.",
+    "**The Blind Flight:** E5.8 + a new asset + opening gap — trading with insufficient context across a discontinuity.",
+    "**The Strobe Light:** rapid regime flipping consumes capital through repeated stop-outs at false confirmations.",
+    "**The Accordion:** cyclic compression / expansion within a single hour — strategies built for either state lose during the transitions.",
+    "**Structural Decoupling:** price and structure separate (E5.5) at the same time momentum and trend separate (E5.9) — the system has no coherent model of the market and acting on any single one is luck."
+  ],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.6,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.10_Global_Disable/E5.10_Global_Disable.md",
+  "schema_version": "1.0"
+}

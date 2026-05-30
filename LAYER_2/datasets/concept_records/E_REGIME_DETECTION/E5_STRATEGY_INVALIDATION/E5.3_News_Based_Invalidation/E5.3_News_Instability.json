@@ -1,0 +1,43 @@
+{
+  "concept_name": "E5.3 — News Instability",
+  "concept_type": "invalidation",
+  "regime": [],
+  "volatility": "low",
+  "session": "pre_news",
+  "event": "news_event",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A calendar feed is connected and has emitted an event within the relevant pre- or post-buffer window, OR a spot trigger (spread, vacuum, whipsaw, unscheduled ATR shock) has fired.",
+    "The asset is on a tradable pair that has historical sensitivity to the event class."
+  ],
+  "optional_conditions": [
+    "Position is already open into the news (raises severity — the disable applies to entries AND to stop-modification actions, but not to risk-reduction closes).",
+    "E5.2 (Volatility Mismatch) is also active (the two stack but do not collapse — both reasons are logged).",
+    "The session is `pre_news` or `post_news` by classification (redundant confirmation)."
+  ],
+  "false_positives": [
+    "**Looks like E5.3, is actually E5.2:** ATR is high but there is no event on the calendar and no headline; the volatility regime is simply elevated. Route to E5.2.",
+    "**Looks like E5.3, is actually E5.8:** the spread spike is a feed issue, not a market event. Route to E5.8.",
+    "**Looks like E5.3, is actually E5.4:** the unstable price action is a regime transition, not a news reaction. Route to E5.4.",
+    "**Looks like E5.3, is actually E5.10:** the news shock is large enough to be a black-swan trigger, in which case E5.10 supersedes immediately."
+  ],
+  "failure_modes": [
+    "**The Priced-In Fallacy:** trader believes the market has already absorbed the expected number; absorption is rarely complete and the residual delta is volatile.",
+    "**The Low-Impact Assumption:** Tier-2 or Tier-3 event is misclassified and the strategy treats it as no-event.",
+    "**The Straddle Suicide:** strategy places opposing limit orders just outside the pre-release range; both fill on the Bart Simpson whipsaw and both stop out.",
+    "**The First-Tick Fade:** strategy fades the first post-release move; the second move is the real one.",
+    "**The Drift Trap:** strategy waits for the drift after the release and enters during the lull that precedes the second, larger leg.",
+    "**The Anticipation Failure:** strategy enters in the pre-buffer expecting to \"front-run\" the release.",
+    "**Fading the Wick:** strategy fades the long wick on the release candle, missing that the wick is the entire move's true range."
+  ],
+  "invalid_if": [
+    "The calendar event is confirmed cancelled or postponed.",
+    "The post-buffer has expired AND all re-enable criteria are met.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.3_News_Based_Invalidation/E5.3_News_Instability.md",
+  "schema_version": "1.0"
+}

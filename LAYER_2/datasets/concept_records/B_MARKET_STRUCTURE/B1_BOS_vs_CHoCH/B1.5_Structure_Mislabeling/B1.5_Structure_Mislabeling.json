@@ -1,0 +1,49 @@
+{
+  "concept_name": "Structure Mislabeling",
+  "concept_type": "structure",
+  "regime": [
+    "transition",
+    "range",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "wick_only_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Labeled CHoCH pivot is interior to the last impulse leg, not at a dominant external swing (Wishful CHoCH).",
+    "Labeled BOS candle has wick clearance only, body closes inside pivot (Lazy BOS).",
+    "A contradicting BOS/CHoCH exists in the last 5–10 candles that was not incorporated (Recency Bias).",
+    "≥2 label changes within a rolling 10-candle window without anchoring structural events (Hindsight Labeling)."
+  ],
+  "optional_conditions": [
+    "Trader/system has open position aligned with the wishful label (motivational evidence).",
+    "Multiple consecutive Wishful CHoCH labels on the same trend (chronic mislabeling).",
+    "Lazy BOS occurs at a level previously tested multiple times (level fatigue).",
+    "Recency Bias accompanies trader-stated narrative ignoring older HTF structure.",
+    "Hindsight cycle accompanies high-frequency timeframe switching."
+  ],
+  "false_positives": [
+    "**Valid CHoCH at internal level that has become dominant**: structure that elevated due to prior breaks — discriminator is current dominance status.",
+    "**Lazy-looking but real BOS**: marginal body close in a low-volatility regime — discriminator is body close beyond pivot, even if small.",
+    "**Adaptive relabeling on confirmed invalidation**: legitimate update — discriminator is presence of an invalidation event between label changes.",
+    "**HTF override of LTF label**: legitimate higher-priority structure — discriminator is timeframe authority."
+  ],
+  "failure_modes": [
+    "Wishful CHoCH misclassified because the \"interior\" pivot is in fact at the impulse boundary.",
+    "Lazy BOS misclassified when body close is technically beyond pivot by a sub-pip amount (precision rounding issues).",
+    "Recency Bias check missed because the relevant prior BOS was on an HTF that was not consulted.",
+    "Hindsight Labeling Cycle missed because labels nominally stable but underlying interpretation shifted (silent relabeling)."
+  ],
+  "invalid_if": [
+    "A subsequent valid structural break with proper conditions invalidates the prior mislabel claim by superseding it.",
+    "HTF confirms the originally mislabeled structure was actually correct — invalidates the mislabel.",
+    "A clear regime change anchors the label changes, invalidating Hindsight Labeling classification.",
+    "Body close evidence on subsequent candle invalidates Lazy BOS classification."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B1_BOS_vs_CHoCH/B1.5_Structure_Mislabeling/B1.5_Structure_Mislabeling.md",
+  "schema_version": "1.0"
+}

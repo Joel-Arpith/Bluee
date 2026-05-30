@@ -1,0 +1,52 @@
+{
+  "concept_name": "Asymmetric Liquidity Hunt",
+  "concept_type": "liquidity",
+  "regime": [
+    "transition",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A defined prior range (Asia) with identifiable BSL and SSL.",
+    "Exactly one extreme penetrated by ≥1 pip during the hunt session.",
+    "Opposing extreme remains untouched (≥5 pip buffer) through hunt session.",
+    "Hunt occurs within London 07:00–11:00 GMT window.",
+    "Outside ±15 min red-folder news."
+  ],
+  "optional_conditions": [
+    "HTF (1H/4H) bias aligns with magnet direction (bullish HTF + bullish asymmetry).",
+    "Asia range width 15–30 pips (clean compression).",
+    "Magnet (intact extreme) coincides with HTF pool (prior day high/low, EQH/EQL cluster).",
+    "Volume on hunt sweep ≥1.5× 20-bar mean (institutional backing).",
+    "ATR(14) on 5m compressed pre-hunt (<0.8× 20-bar mean).",
+    "No news scheduled in NY session (clean magnet delivery)."
+  ],
+  "false_positives": [
+    "**Looks like Asymmetric Hunt, is actually A4.3 Dual-Sweep:** Both extremes actually penetrated. Diagnosis — strict ≥1 pip penetration test on both sides.",
+    "**Looks like Asymmetric Hunt, is actually news-driven directional:** Single-side break on news. Diagnosis — calendar check; if release within ±15 min, attribute to news regime.",
+    "**Looks like single-side hunt with magnet, is actually trend-day continuation:** HTF downtrend, BSL swept and SSL is the \"magnet\" but is just the next trend milestone. Diagnosis — HTF trend overrides asymmetric magnet logic; in trend, the magnet is mechanical continuation.",
+    "**Looks like double-hunt re-hunt signal, is actually trend sequencing:** Each successive hunt is at a NEW extreme (HH or LL). Diagnosis — re-hunt requires same price zone ±5 pips; new-extreme hunts are trend, not re-hunt."
+  ],
+  "failure_modes": [
+    "**The Magnet Ignorer:** Reading the visible hunt but not flagging the untouched side as magnet — biases trader to fade the hunt rather than ride toward the magnet.",
+    "**The Hunt Fader:** Counter-trading the visible hunt direction at the swept extreme — fades into the prevailing asymmetric flow.",
+    "**The Magnet Front-Runner:** Entering toward the magnet BEFORE the hunt completes — gets caught if the hunt extends or session does not deliver.",
+    "**The Double-Hunt Misread:** Treating two new-extreme hunts as a \"re-hunt\" reversal signal — trades counter to a clean trend.",
+    "**The Late-Session Magnet Trade:** Entering toward the magnet after 15:00 GMT in NY with insufficient time — magnet may not be delivered within session."
+  ],
+  "invalid_if": [
+    "The intact extreme becomes touched during the hunt session — magnet collapses; reclassify as A4.3.",
+    "Magnet not reached by end of NY session — magnet stale at next 00:00 GMT.",
+    "Body close beyond hunt-side extreme in the hunt session — escalates to A3.2 continuation; magnet logic less reliable.",
+    "HTF regime shift mid-session (trend break) — magnet alignment with HTF lost.",
+    "Red-folder news between hunt and magnet realization — news may invalidate magnet directionality."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A4_Buy_vs_Sell_Side/A4.4_Asymmetric_Hunt/A4.4_Asymmetric_Hunt.md",
+  "schema_version": "1.0"
+}

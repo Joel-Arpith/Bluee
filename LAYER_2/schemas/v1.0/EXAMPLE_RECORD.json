@@ -1,0 +1,48 @@
+{
+  "concept_name": "E5.3 — News Instability",
+  "concept_type": "invalidation",
+  "regime": ["trend", "range", "transition"],
+  "volatility": "any",
+  "session": "pre_news",
+  "event": "news_event",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A calendar feed is connected and has emitted an event within the relevant pre- or post-buffer window, OR a spot trigger has fired.",
+    "The asset is on a tradable pair that has historical sensitivity to the event class."
+  ],
+  "optional_conditions": [
+    "Position is already open into the news.",
+    "E5.2 (Volatility Mismatch) is also active.",
+    "The session is `pre_news` or `post_news` by classification."
+  ],
+  "false_positives": [
+    "Looks like E5.3, is actually E5.2: ATR is high but there is no event on the calendar.",
+    "Looks like E5.3, is actually E5.8: the spread spike is a feed issue, not a market event.",
+    "Looks like E5.3, is actually E5.4: the unstable price action is a regime transition.",
+    "Looks like E5.3, is actually E5.10: the news shock is large enough to be a black-swan trigger."
+  ],
+  "failure_modes": [
+    "The Priced-In Fallacy: trader believes the market has already absorbed the expected number.",
+    "The Low-Impact Assumption: Tier-2 or Tier-3 event misclassified.",
+    "The Straddle Suicide: opposing limit orders both filled on the Bart Simpson whipsaw.",
+    "The First-Tick Fade.",
+    "The Drift Trap.",
+    "The Anticipation Failure.",
+    "Fading the Wick."
+  ],
+  "invalid_if": [
+    "E5.10 supersedes",
+    "The calendar event is confirmed cancelled or postponed",
+    "The post-buffer has expired AND all re-enable criteria are met"
+  ],
+  "visual_tags": [
+    "wide_spread",
+    "vacuum_range_pre_release",
+    "bart_simpson_whipsaw",
+    "post_release_drift"
+  ],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.3_News_Based_Invalidation/E5.3_News_Instability.md",
+  "schema_version": "1.0"
+}

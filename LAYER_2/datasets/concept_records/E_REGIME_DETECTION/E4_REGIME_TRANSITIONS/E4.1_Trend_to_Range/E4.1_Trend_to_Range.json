@@ -1,0 +1,48 @@
+{
+  "concept_name": "E4.1 — Trend to Range",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "transition",
+    "range"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "wick_only_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "A clearly defined prior `trend` regime (E2 trend label active for ≥ 20 bars).",
+    "Tick volume or true volume series available for participation measurement.",
+    "ATR(14) or equivalent volatility series.",
+    "Tracked swing-point series (last 3 HH/HL or LL/LH)."
+  ],
+  "optional_conditions": [
+    "Bollinger Band(20, 2) width series for horizontal flattening confirmation.",
+    "Order-flow / delta data to confirm dominance loss directly.",
+    "Higher-timeframe context showing approach to a major S/R level (raises severity).",
+    "Session tag (`london`, `new_york`) — trend death during `overlap` is higher conviction than during `dead`/`asia`."
+  ],
+  "false_positives": [
+    "**Looks like E4.1, is actually E4.10:** ATR contraction with no CHoCH and no impulse decay, only signal cancellation — uncertainty window, not a true trend death.",
+    "**Looks like E4.1, is actually E4.6:** single climactic stall bar at an extreme followed by a `liquidity_sweep` and immediate trend resumption — fake transition signal.",
+    "**Looks like E4.1, is actually a normal pullback:** pullback overlap < 50%, impulse-decay ratio still ≥ 0.6, no CHoCH — the trend is still alive.",
+    "**Looks like E4.1, is actually E4.4:** ATR collapse driven by a global volatility regime shift (post-event calm), not by structural exhaustion — see E4.4.",
+    "**Looks like E4.1, is actually E4.8:** mixed regime where Daily still trends but 15-min ranges — fractal conflict, not a true Daily transition."
+  ],
+  "failure_modes": [
+    "**The Deep Dip Buyer:** holding \"discounted\" trend-continuation entries into what is actually fair value inside a freshly born range, producing time-decay losses.",
+    "**The Premature Reversal:** shorting the top of a transition range that subsequently retests the high 5+ times over weeks — the transition is wider and longer than the trader's stop.",
+    "**The Hope Hodl:** refusing to exit a faded trend position because \"the trend isn't broken\" until time and swap costs destroy the edge regardless of price.",
+    "**Indicator Lag Trap:** waiting for MA cross or ADX collapse to confirm — by then the range has already formed and edges are defined; entries arrive at mid-range."
+  ],
+  "invalid_if": [
+    "A fresh ignition candle (see Re-enable #2) within 5 bars of the E4.1 label → withdraw label, re-classify as deep pullback in ongoing `trend`.",
+    "Higher-timeframe `continuation` print (e.g. 4H closes beyond prior HH) overrides intraday E4.1 → demote to noise.",
+    "If the supposed range fails to define within 4 hours and instead resolves into a clean displacement break, re-classify as E4.2 (Range → Trend) on the very next bar."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.1_Trend_to_Range/E4.1_Trend_to_Range.md",
+  "schema_version": "1.0"
+}

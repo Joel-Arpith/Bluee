@@ -1,0 +1,49 @@
+{
+  "concept_name": "Long Lower Wick Dominance",
+  "concept_type": "liquidity",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "≥3 consecutive candles with lower wick ≥40% of range at approximately the same level.",
+    "Regime classification complete (range/accumulation vs. bear-trend).",
+    "No active A5.3 news disable.",
+    "No active E2.5 volatility-shock condition."
+  ],
+  "optional_conditions": [
+    "Asia support grind (00:00–07:00 GMT) → springboard for London breakout higher.",
+    "London SSL Clearance (07:00–08:30 GMT) lower wick ≥75% at Asia Low → tier-1 long.",
+    "NY mid-trend re-accumulation (13:00–15:00 GMT) lower wicks on pullbacks → dip-buying signature within established uptrend.",
+    "HTF level coincidence (4H support, daily prior low) → compounding bullish weight.",
+    "Volume increasing across cluster (accumulation-volume signature)."
+  ],
+  "false_positives": [
+    "**Looks like a floor forming, is actually a dead-cat bounce in a downtrend:** In a strong downtrend, every push lower produces a lower wick on the bounce. Diagnosis: ADX(14) and recent LL structure; trend context inverts the signal.",
+    "**Looks like SSL Clearance, is actually a volatility-shock flush:** A 75%+ lower wick during a news-driven panic is NOT the London SSL setup. Diagnosis: check ATR(14) and event calendar; A5.3 / E2.5 may apply.",
+    "**Looks like cluster dominance, is actually noise from a single wick:** Two wicks within 5 bars are not a cluster. Diagnosis: require 3+ consecutive at the same level.",
+    "**Looks like a first-probe long, is actually pre-break wick:** First probes frequently print one wick before the level breaks. Diagnosis: do not buy first probes; require second-attempt cluster."
+  ],
+  "failure_modes": [
+    "**The Auto-Long:** Buys every long lower wick regardless of trend. In a bear trend, the wicks are filled within 2–3 bars and the sell-off resumes — the long bleeds out repeatedly.",
+    "**The Knife Catcher:** Enters a long lower wick during a panic sell-off or volatility shock. Lower wicks during E2.5 shocks are dead-cat bounces, not structural floors — the entry catches a falling knife.",
+    "**The Asia Wick Long:** Buys Asia lower-wick clusters at support expecting they hold through London. London frequently sweeps the Asia low with a long lower wick BEFORE reversing higher — the premature entry gets clipped by the sweep.",
+    "**The Single-Probe Long:** Buys the first lower wick probe at a new low. First probes frequently print one lower wick before the level breaks on the second attempt — the long stops out at the breakdown."
+  ],
+  "invalid_if": [
+    "Body close below the cluster level → cluster broken.",
+    "Trend re-establishment (new LL + wicks filled within 2–3 bars) → reversal hypothesis void.",
+    "News event during cluster formation → defer to A5.3.",
+    "HTF MSS downward → cluster context invalidated."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A6_Visual_Microstructures/A6.5_Long_Lower_Wick_Dominance/A6.5_Long_Lower_Wick_Dominance.md",
+  "schema_version": "1.0"
+}

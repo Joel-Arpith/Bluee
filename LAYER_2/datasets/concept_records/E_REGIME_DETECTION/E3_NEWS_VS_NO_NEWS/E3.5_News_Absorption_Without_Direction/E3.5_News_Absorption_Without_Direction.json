@@ -1,0 +1,54 @@
+{
+  "concept_name": "E3.5 — News Absorption Without Direction",
+  "concept_type": "regime",
+  "regime": [
+    "range"
+  ],
+  "volatility": "low",
+  "session": "any",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "E3.0 classifier emits `post`.",
+    "T+5 minutes have elapsed since the confirmed release.",
+    "News Candle high and low are tracked from the release minute.",
+    "Pre-news ATR baseline is captured (the 14-period average from the bar before the pre-buffer began)."
+  ],
+  "optional_conditions": [
+    "Conflicting Data context — headline bullish but details bearish, or vice versa (raises absorption probability).",
+    "Awaiting Heavier Catalyst — current release is a Tier-2 with a Tier-1 scheduled within 24 hours; markets often pin into the larger event.",
+    "Option Pinning — large open-interest strikes act as magnets keeping price inside the range."
+  ],
+  "false_positives": [
+    "**Looks like E3.5, is actually E3.4:** the absorption appearance is premature; the delayed real move is still possible. Wait for T+90 before promoting to E3.5.",
+    "**Looks like E3.5, is actually E3.6:** an apparent absorption that's about to false-break into a trap. The diagnostic: E3.5 stays symmetric (both highs and lows tested equally); E3.6 begins asymmetric.",
+    "**Looks like E3.5, is actually E2 compression:** the absence of move is endogenous, not catalyst-driven (no recent release). Route to E2.",
+    "**Looks like E3.5, is actually E3.1:** the dissipation has tipped into a full vacuum. Route to E3.1."
+  ],
+  "failure_modes": [
+    "**Delayed Reaction Myth:** trader holds expecting the \"real move\" 2 hours after a flat NFP that never arrives.",
+    "**Compression Hope:** trader labels the flatline as a Bull Flag and waits for a breakout that doesn't come.",
+    "**Straddle Decay:** option straddle bought into the release pays swap/theta as IV crushes inside the absorbed range.",
+    "**Full Retrace (Round Trip):** price spikes 20 pips up, 20 pips down, settles at pre-news open — both directions trapped.",
+    "**Symmetric Expand-and-Contract (Doji):** strategies that fade extremes get stopped on the first move; strategies that follow get stopped on the second.",
+    "**Bid-Ask Equalization:** scalp strategies pay the spread on both sides of the bounce.",
+    "**Flag Trader:** interprets consolidation as a Bull Flag; the consolidation is the end-state, not a continuation pattern.",
+    "**Volatility Breakout System:** strategy waits for a range break; range never breaks.",
+    "**Sponge Reaction:** market absorbs the news without any directional fingerprint; algorithmic systems trained on event-driven moves fire and miss.",
+    "**Symmetric Decay (Christmas Tree):** volatility ramps and falls symmetrically; no edge in either direction.",
+    "**False Coil:** strategies see \"coiling\" before a breakout; the coil is dying, not loading.",
+    "**Absence of Secondary Expansion:** the expected echo spike at T+5 to T+10 never arrives.",
+    "**News Play Forced Entry:** trader who pre-positioned for the release won't accept zero P&L and adds size; the dud delivers a small loss instead.",
+    "**Straddle Decay (IV Crush):** options-side equivalent of the spot-side Sponge Reaction."
+  ],
+  "invalid_if": [
+    "An expansion-breakout re-enable triggers.",
+    "A new catalyst arrives.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.85,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E3_NEWS_VS_NO_NEWS/E3.5_News_Absorption_Without_Direction/E3.5_News_Absorption_Without_Direction.md",
+  "schema_version": "1.0"
+}

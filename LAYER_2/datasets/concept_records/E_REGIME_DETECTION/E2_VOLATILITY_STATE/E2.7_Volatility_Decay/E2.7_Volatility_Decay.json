@@ -1,0 +1,48 @@
+{
+  "concept_name": "E2.7 — Volatility Decay",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "trend"
+  ],
+  "volatility": "medium",
+  "session": "london",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14), bar-range, and volume series available on the operating timeframe.",
+    "Swing-detection available so impulse legs can be measured.",
+    "Order-book depth feed available.",
+    "Session classifier active to exclude session-handoff artifacts."
+  ],
+  "optional_conditions": [
+    "Higher-timeframe regime is `range` or post-trend (raises confidence decay is regime-level).",
+    "Calendar shows no high-impact news for the decay window (decay is participation-driven, not anticipation-driven).",
+    "Mean-reversion strategies are actively profiting in the window (confirms two-sided thin behavior).",
+    "Spread is widening modestly even as ranges shrink (confirms book thinning)."
+  ],
+  "false_positives": [
+    "**Looks like E2.7, is actually E2.1 (Low Volatility Compression):** ATR is at the floor and has stopped declining — the regime has resolved into stable compression, not active decay.",
+    "**Looks like E2.7, is actually E2.3 (Contraction After Expansion):** ATR is collapsing rapidly post-impulse and price sits on a freshly broken level — this is unresolved aftershock, not decay.",
+    "**Looks like E2.7, is actually a `pre_news` lull:** decline coincides with a known event window — route to E4, not E2.7.",
+    "**Looks like E2.7, is actually E2.9 (Regime Drift, falling):** the decline is over days and is shifting the baseline itself rather than dipping below it — recompute baseline."
+  ],
+  "failure_modes": [
+    "**The Stabilization Trap:** assuming withdrawal of volatility equals resolution; markets sometimes just die without resolving direction.",
+    "**The Coiling Bias:** treating every decay as a coil that will pop; many decays simply flatline into E2.1 with no ignition.",
+    "**The Trend-Continuation Reflex:** running pre-decay momentum strategies through decay; legs get progressively smaller and stops are routinely hit on the marginal noise.",
+    "**The Tight-Liquidity Surprise:** assuming the sticky price means tight stops are safe; with thin depth, a single order can blow through 20 pips and take out clusters of stops.",
+    "**The False Floor:** entering on the first flat-ATR bar; decay floors should be confirmed by `>= 5` bars plus a structural hold, not a single observation."
+  ],
+  "invalid_if": [
+    "ATR slope flattens or turns positive — route to E2.1 (if floor stable) or E2.4 (if new ignition).",
+    "A sudden range event fires (E2.5 shock or E2.4 ignition) — relabel as the event regime; the prior decay is historical.",
+    "Volume returns to baseline without ATR moving — relabel as `range`, retire E2.7.",
+    "Time-decay: after `>= 30` bars in decay with no further range reduction, the regime is effectively E2.1 — retire E2.7."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.7_Volatility_Decay/E2.7_Volatility_Decay.md",
+  "schema_version": "1.0"
+}

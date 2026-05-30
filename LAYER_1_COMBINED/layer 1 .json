@@ -1,0 +1,3142 @@
+[
+    {
+        "instruction": "Assess trending impulse sweep followed by stalling behavior.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 86,
+            "compression_score": 71,
+            "volatility_score": 36,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 18
+        },
+        "response": {
+            "analysis_text": "Trend and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility below 40 with expansion_flag false after external sweep indicates stall following liquidity clearance.",
+            "regime_classification": "Chop After Bearish Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Exhaustion Chop",
+            "liquidity_interpretation": "Sell-side liquidity taken within bearish impulse but absence of bullish displacement indicates continuation pressure remains dominant.",
+            "invalid_if": "Bullish expansion develops with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess sweep during low volatility contraction regime aligned bullish.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 83,
+            "compression_score": 76,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 40
+        },
+        "response": {
+            "analysis_text": "Trend and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility below 40 with no expansion after sweep indicates absorption behavior.",
+            "regime_classification": "Chop After Bullish Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "Absorption Chop",
+            "liquidity_interpretation": "Sell-side liquidity cleared with price holding near highs; continuation bias maintained due to alignment.",
+            "invalid_if": "Bearish expansion occurs with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate London major level sweep followed by mid-session consolidation.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 81,
+            "compression_score": 74,
+            "volatility_score": 37,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 35
+        },
+        "response": {
+            "analysis_text": "Trend bullish with two timeframes aligned. Structure_score above 80 and compression_score above 70. Volatility below 40 and no expansion indicates consolidation after liquidity event.",
+            "regime_classification": "Bullish Chop After Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "Mid-Day Lull",
+            "liquidity_interpretation": "Liquidity taken with no bearish displacement; directional bias remains upward due to alignment.",
+            "invalid_if": "Sustained bearish expansion forms with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess post-news sweep with overlapping candles and no displacement under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 77,
+            "compression_score": 82,
+            "volatility_score": 39,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend bearish with two timeframes aligned. Compression_score above 70. Volatility below 40 and no expansion after external sweep indicates digestion rather than reversal.",
+            "regime_classification": "Bearish Chop After Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 85,
+            "risk_state": "Post-News Digestion",
+            "liquidity_interpretation": "Buy-side liquidity cleared but absence of bullish displacement keeps bearish bias intact.",
+            "invalid_if": "Bullish expansion develops with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate London session one-sided sweep of Asia low with immediate bullish displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after external sweep.",
+            "regime_classification": "Asymmetric Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Expansion",
+            "liquidity_interpretation": "Sell-side liquidity cleared while opposite side remains intact; displacement confirms institutional directional intent.",
+            "invalid_if": "Price returns below swept level and expansion_flag turns false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess New York session targeting side left intact by London under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 79,
+            "compression_score": 75,
+            "volatility_score": 52,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 18
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70. Volatility_score above 40 with expansion_flag true after sweep confirms continuation behavior.",
+            "regime_classification": "Asymmetric Bearish Finish",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "High Conviction Expansion",
+            "liquidity_interpretation": "Buy-side liquidity cleared while opposite side left earlier; expansion validates directional finish.",
+            "invalid_if": "Bullish displacement reclaims swept level.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate mixed HTF context with one-sided sweep and moderate compression.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 68,
+            "compression_score": 73,
+            "volatility_score": 46,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "HTFs mixed while trend_direction bullish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms sweep displacement, but alignment conflict reduces directional clarity.",
+            "regime_classification": "Asymmetric Sweep Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "HTF Conflict",
+            "liquidity_interpretation": "Liquidity cleared asymmetrically but mixed higher timeframe signals weaken conviction.",
+            "invalid_if": "HTF alignment resolves with sustained expansion.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess inverse case where both sides are swept with no displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 74,
+            "compression_score": 77,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 55
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 with volatility_score below 40 and expansion_flag false indicates contraction after sweep.",
+            "regime_classification": "Symmetrical Neutralization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Stabilization",
+            "liquidity_interpretation": "Liquidity cleared without directional displacement; market neutralized awaiting catalyst.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep consolidation followed by renewed expansion aligned bullish.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 88,
+            "compression_score": 78,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 32
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms renewed displacement after sweep.",
+            "regime_classification": "Asymmetric Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "One-sided liquidity hunt transitioned into continuation; opposite side remains magnet for later session.",
+            "invalid_if": "Price fails to hold above consolidation range.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate London session targeting Asia buy-side liquidity with immediate bearish displacement.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 85,
+            "compression_score": 72,
+            "volatility_score": 57,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 26
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement following external sweep.",
+            "regime_classification": "BSL Raid with Bearish Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "High Displacement",
+            "liquidity_interpretation": "Buy-side liquidity taken and used to fuel institutional short positioning with continuation pressure.",
+            "invalid_if": "Price reclaims swept high and expansion_flag turns false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess New York session buy-side liquidity sweep that fails to reverse under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 82,
+            "compression_score": 74,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 41
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true indicates continuation after BSL sweep.",
+            "regime_classification": "BSL Expansion Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Institutional Buy Program",
+            "liquidity_interpretation": "Buy-side liquidity cleared and held above level, confirming support shift and expansion regime.",
+            "invalid_if": "Bearish displacement closes below swept level.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate buy-side liquidity sweep in contraction regime with no displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 73,
+            "compression_score": 78,
+            "volatility_score": 36,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 54
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false following external sweep indicates absorption behavior.",
+            "regime_classification": "BSL Absorption Range",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Equilibrium",
+            "liquidity_interpretation": "Buy stops absorbed without directional displacement; market likely to rotate within range.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess mixed HTF context after buy-side liquidity sweep with moderate structure.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 65,
+            "compression_score": 71,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 47
+        },
+        "response": {
+            "analysis_text": "HTFs mixed while trend_direction bullish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement but alignment conflict remains.",
+            "regime_classification": "BSL Sweep with HTF Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "Directional Conflict",
+            "liquidity_interpretation": "Liquidity taken with expansion, but mixed higher timeframe signals reduce conviction.",
+            "invalid_if": "HTFs align and expansion sustains beyond next structural level.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep continuation after minor rejection of buy-side liquidity.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 87,
+            "compression_score": 76,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 38
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after liquidity clearance.",
+            "regime_classification": "BSL Sweep Post-Rejection Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reinforcement",
+            "liquidity_interpretation": "Minor rejection after BSL sweep induces early sellers, then expansion resumes with trend alignment.",
+            "invalid_if": "Price closes below swept level with sustained volatility.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate London session sweep of Asia sell-side liquidity with immediate bullish displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 86,
+            "compression_score": 73,
+            "volatility_score": 59,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after external sweep.",
+            "regime_classification": "SSL Washout with Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Orderly Accumulation",
+            "liquidity_interpretation": "Sell-side liquidity cleared and used to fill institutional long positions followed by expansion.",
+            "invalid_if": "Price closes below swept low with expansion_flag true in bearish direction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess panic regime where SSL is taken and price accelerates lower without rejection.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 83,
+            "compression_score": 71,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 18
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after liquidity clearance.",
+            "regime_classification": "SSL Panic Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Cascading Liquidation",
+            "liquidity_interpretation": "Sell-side liquidity acts as accelerant; breakdown fueled by stop cascade without absorption.",
+            "invalid_if": "Immediate bullish displacement reclaims swept level.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate NY news-driven SSL sweep followed by immediate reclaim of level.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 78,
+            "compression_score": 69,
+            "volatility_score": 55,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 30
+        },
+        "response": {
+            "analysis_text": "Trend_direction bullish with partial HTF alignment. Structure_score moderate. Volatility_score above 40 with expansion_flag true confirms displacement after sweep.",
+            "regime_classification": "NYC Reversal After SSL Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Volatility Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity cleared during news spike followed by immediate reclaim, signaling reversal under bullish context.",
+            "invalid_if": "Price consolidates below swept low with no reclaim.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess contraction regime SSL sweep with no displacement and overlapping candles.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 72,
+            "compression_score": 80,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 48
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false following sweep confirms contraction.",
+            "regime_classification": "SSL Absorption Chop",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Stabilization",
+            "liquidity_interpretation": "Sell-side liquidity cleared but balanced order flow prevents displacement; rotation likely.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep consolidation at lows followed by renewed bearish expansion.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 77,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 20
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms sustained breakdown.",
+            "regime_classification": "SSL Breakdown Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Acceleration",
+            "liquidity_interpretation": "Liquidity cleared and consolidation forms bear flag; continuation aligned with higher timeframe bias.",
+            "invalid_if": "Price reclaims consolidation range with bullish expansion.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London session dual-side sweep of Asia range followed by tight consolidation.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 74,
+            "compression_score": 81,
+            "volatility_score": 38,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates contraction after liquidity events.",
+            "regime_classification": "Dual-Side Neutralization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Post-DSS Stabilization",
+            "liquidity_interpretation": "Both buy-side and sell-side liquidity cleared with no displacement; market enters balance phase.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess news-driven dual-side sweep with immediate range stabilization.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 77,
+            "compression_score": 73,
+            "volatility_score": 61,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 42
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70. Volatility_score above 40 but expansion_flag false confirms volatility spike without directional acceptance.",
+            "regime_classification": "News Whipsaw Stabilization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Volatility Settlement",
+            "liquidity_interpretation": "Dual-side sweep clears order book; absence of follow-through confirms range-bound regime.",
+            "invalid_if": "Directional expansion breaks beyond DSS extremes.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate dual-side sweep during compression preceding breakout under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 83,
+            "compression_score": 79,
+            "volatility_score": 54,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 36
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement following liquidity purge.",
+            "regime_classification": "DSS Purge into Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Transition to Expansion",
+            "liquidity_interpretation": "Both sides cleared in compression phase; breakout aligns with higher timeframe bullish bias.",
+            "invalid_if": "Price falls back into DSS range with expansion_flag false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess dual-side sweep during bearish alignment with continued displacement lower.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 85,
+            "compression_score": 72,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakdown after dual sweep.",
+            "regime_classification": "DSS Breakdown Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Commitment",
+            "liquidity_interpretation": "Dual-side liquidity clearance preceded decisive bearish expansion aligned with trend.",
+            "invalid_if": "Bullish displacement reclaims DSS midpoint with expansion_flag false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate inverse case where dual-side sweep occurs but structure is weak and HTFs mixed.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 48,
+            "compression_score": 75,
+            "volatility_score": 45,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 53
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 50 weakens structural validity. Compression_score above 70 and volatility_score above 40 with expansion_flag true indicates volatility but poor structural support.",
+            "regime_classification": "DSS Structural Failure",
+            "bias": "Neutral",
+            "confidence_percent": 50,
+            "risk_state": "Structural Instability",
+            "liquidity_interpretation": "Dual-side sweep lacks structural confirmation; expansion vulnerable to failure.",
+            "invalid_if": "Structure_score improves above 60 with sustained displacement.",
+            "layer2_signal": "disable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London session sweep of only Asia low with immediate stair-step bullish expansion.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 82,
+            "compression_score": 74,
+            "volatility_score": 56,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 21
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after one-sided sweep.",
+            "regime_classification": "Asymmetric SSL Hunt with Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Commitment",
+            "liquidity_interpretation": "Only sell-side liquidity cleared while highs remain intact; expansion confirms institutional accumulation.",
+            "invalid_if": "Price reverses and closes below swept low with expansion_flag false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of only Asia high followed by immediate bearish displacement.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 71,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 27
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after BSL sweep.",
+            "regime_classification": "Asymmetric BSL Hunt with Bearish Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Initiation",
+            "liquidity_interpretation": "Buy-side liquidity cleared while lows remain untouched; bearish expansion validates directional bias.",
+            "invalid_if": "Bullish reclaim above swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate New York targeting side left intact by London under bullish HTF alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 79,
+            "compression_score": 73,
+            "volatility_score": 52,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 34
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after asymmetric target taken.",
+            "regime_classification": "Asymmetric Directional Finish",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "High Conviction Continuation",
+            "liquidity_interpretation": "New York clears untouched buy-side liquidity and continues without deep pullback; confirms expansion regime.",
+            "invalid_if": "Price retraces more than 50% of expansion with volatility contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess double-hunt scenario where same side is swept again under bearish context.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 76,
+            "compression_score": 70,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 29
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score at threshold 70. Volatility_score above 40 with expansion_flag true confirms renewed displacement after repeated sweep.",
+            "regime_classification": "Asymmetric Double-Hunt Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 80,
+            "risk_state": "Bias Reinforcement",
+            "liquidity_interpretation": "Repeated buy-side liquidity clearance reinforces bearish expansion rather than signaling reversal.",
+            "invalid_if": "Bullish displacement reclaims prior structural high.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate asymmetric sweep with HTFs mixed and structure below optimal threshold.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 55,
+            "compression_score": 72,
+            "volatility_score": 47,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 46
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60 reduces structural strength. Compression_score above 70 and volatility_score above 40 with expansion_flag true indicates displacement but alignment conflict persists.",
+            "regime_classification": "Asymmetric Hunt with Structural Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "Directional Uncertainty",
+            "liquidity_interpretation": "One-sided liquidity clearance lacks full structural confirmation; continuation probability reduced.",
+            "invalid_if": "HTFs align and structure_score rises above 60 with sustained expansion.",
+            "layer2_signal": "restrict"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London morning raid taking Asia BSL with immediate bearish displacement.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 75,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after BSL sweep.",
+            "regime_classification": "London BSL Raid with Bearish Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "High Displacement",
+            "liquidity_interpretation": "Buy-side liquidity above Asia high used to fill institutional shorts; expansion confirms trend day potential.",
+            "invalid_if": "Price reclaims swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess BSL taken at range high with long upper wicks and no expansion.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 71,
+            "compression_score": 76,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 52
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 with volatility_score below 40 and expansion_flag false confirms contraction after liquidity sweep.",
+            "regime_classification": "BSL Absorption at Range High",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Rotation",
+            "liquidity_interpretation": "Buy stops absorbed by passive sellers; absence of displacement indicates rotation back into range.",
+            "invalid_if": "Bullish expansion develops with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate BSL taken in strong bullish trend followed by vertical continuation.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 39
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after BSL milestone.",
+            "regime_classification": "BSL Milestone Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Institutional Sponsorship",
+            "liquidity_interpretation": "Buy-side liquidity acts as fuel in uptrend; breakout sustained with no absorption signature.",
+            "invalid_if": "Bearish displacement closes below breakout base.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess mixed HTF scenario where BSL is taken and minor rejection occurs without follow-through.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 63,
+            "compression_score": 71,
+            "volatility_score": 44,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 47
+        },
+        "response": {
+            "analysis_text": "HTFs mixed while trend_direction bullish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement but directional agreement is incomplete.",
+            "regime_classification": "BSL Sweep with HTF Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "Directional Conflict",
+            "liquidity_interpretation": "Liquidity cleared but mixed higher timeframe context weakens continuation conviction.",
+            "invalid_if": "HTFs align and displacement sustains beyond next structural level.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep consolidation above taken BSL followed by renewed bullish expansion.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 89,
+            "compression_score": 78,
+            "volatility_score": 61,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 33
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after consolidation.",
+            "regime_classification": "BSL Support Shift Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reinforcement",
+            "liquidity_interpretation": "BSL taken and held above; consolidation forms base before further expansion aligned with higher timeframe trend.",
+            "invalid_if": "Price closes back below swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London morning washout sweeping Asia SSL with immediate wick rejection and bullish displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 57,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after SSL sweep.",
+            "regime_classification": "SSL Morning Washout Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Orderly Accumulation",
+            "liquidity_interpretation": "Sell-side liquidity used to fill institutional long orders followed by bullish expansion aligned with trend.",
+            "invalid_if": "Price closes below swept low with sustained bearish expansion.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess panic breakdown where SSL is taken and candle bodies close below level with sustained volatility.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 87,
+            "compression_score": 73,
+            "volatility_score": 66,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 19
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakdown continuation after SSL clearance.",
+            "regime_classification": "SSL Panic Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Cascading Liquidation",
+            "liquidity_interpretation": "Sell-side liquidity acts as accelerant in bearish impulse; breakdown sustained with structural confirmation.",
+            "invalid_if": "Bullish displacement reclaims swept level with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate NY session SSL sweep during news with fast reclaim of pre-news range.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 76,
+            "compression_score": 69,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 31
+        },
+        "response": {
+            "analysis_text": "Trend_direction bullish with partial HTF alignment. Volatility_score above 40 and expansion_flag true confirms displacement following liquidity sweep.",
+            "regime_classification": "NYC Reversal After SSL Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Volatility Reclaim",
+            "liquidity_interpretation": "News-driven sell-side liquidity clearance followed by reclaim signals reversal under bullish context.",
+            "invalid_if": "Price consolidates below swept low without reclaim.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess SSL taken in contraction regime with prolonged overlapping candles and no displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 70,
+            "compression_score": 82,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 49
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms absorption behavior.",
+            "regime_classification": "SSL Absorption Chop",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Equilibrium",
+            "liquidity_interpretation": "Sell-side liquidity cleared without follow-through; market likely rotating within range.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep consolidation at lows forming bearish flag under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 90,
+            "compression_score": 79,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 20
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after consolidation.",
+            "regime_classification": "SSL Breakdown Flag Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Acceleration",
+            "liquidity_interpretation": "Sell-side liquidity cleared and consolidation forms continuation structure aligned with higher timeframe trend.",
+            "invalid_if": "Bullish displacement reclaims flag structure with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London morning whipsaw sweeping both Asia SSL and BSL followed by tight consolidation before New York.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 78,
+            "compression_score": 83,
+            "volatility_score": 41,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70. Volatility_score above 40 but expansion_flag false confirms lack of directional acceptance after dual sweep.",
+            "regime_classification": "DSS Pre-Expansion Neutralization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Pre-Breakout Compression",
+            "liquidity_interpretation": "Both sides cleared; consolidation suggests preparation phase before next session catalyst.",
+            "invalid_if": "Expansion_flag becomes true with sustained displacement beyond DSS extremes.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess news-driven dual-side sweep followed by failed extreme breaks and range stabilization.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 73,
+            "compression_score": 76,
+            "volatility_score": 64,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 44
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score above 40 with expansion_flag false confirms stabilization after volatility spike.",
+            "regime_classification": "DSS News Stabilization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Post-News Settlement",
+            "liquidity_interpretation": "Dual-side sweep clears order flow but absence of displacement confirms range-bound continuation.",
+            "invalid_if": "Directional expansion breaks and holds outside DSS range.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate dual-side sweep in low-vol compression preceding bullish breakout aligned with HTFs.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 80,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 34
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakout after purge.",
+            "regime_classification": "DSS Purge into Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Transition Regime",
+            "liquidity_interpretation": "Both sides cleared in compression; bullish expansion confirms breakout intent aligned with higher timeframe bias.",
+            "invalid_if": "Price re-enters DSS zone with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess dual-side sweep in bearish trend followed by immediate breakdown and no retrace into range.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 61,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakdown after dual sweep.",
+            "regime_classification": "DSS Breakdown Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Commitment",
+            "liquidity_interpretation": "Dual-side clearance removes opposing participants; bearish displacement confirms expansion phase.",
+            "invalid_if": "Bullish reclaim above DSS midpoint with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate inverse case where dual-side sweep occurs but structure is weak and HTFs mixed.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 45,
+            "compression_score": 72,
+            "volatility_score": 47,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 52
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 50 indicates weak structural backing. Compression_score above 70 and volatility_score above 40 with expansion_flag true shows volatility but poor structural integrity.",
+            "regime_classification": "DSS Structural Breakdown Risk",
+            "bias": "Neutral",
+            "confidence_percent": 50,
+            "risk_state": "Structural Instability",
+            "liquidity_interpretation": "Dual-side sweep lacks strong structure and alignment; expansion vulnerable to failure.",
+            "invalid_if": "Structure_score rises above 60 with sustained displacement aligned to HTFs.",
+            "layer2_signal": "disable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia high followed by immediate continuation higher under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 86,
+            "compression_score": 74,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 37
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after liquidity sweep.",
+            "regime_classification": "Continuation After BSL Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Initiation",
+            "liquidity_interpretation": "Buy-side liquidity used as fuel; price holds above swept level confirming expansion regime.",
+            "invalid_if": "Price closes back below swept high with expansion_flag false.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess New York news-driven sweep of London high with sustained continuation in direction of sweep.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 83,
+            "compression_score": 72,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 42
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms strong continuation post-sweep.",
+            "regime_classification": "News-Catalyzed Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "High Momentum Expansion",
+            "liquidity_interpretation": "Liquidity clearance removes counter-trend traders; displacement confirms institutional buy program.",
+            "invalid_if": "Expansion retraces more than 50% with volatility contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep of old high in bullish trend with moderate structure and displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 78,
+            "compression_score": 71,
+            "volatility_score": 53,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 39
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation behavior after sweep.",
+            "regime_classification": "With-Trend Sweep Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 85,
+            "risk_state": "Momentum Sustained",
+            "liquidity_interpretation": "Old high liquidity cleared and price accelerates; continuation is default under trend alignment.",
+            "invalid_if": "Bearish displacement closes below prior breakout base.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess contraction regime sweep inside range with no sustained displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 72,
+            "compression_score": 77,
+            "volatility_score": 36,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates contraction after sweep.",
+            "regime_classification": "Failed Continuation in Range",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Retention",
+            "liquidity_interpretation": "Liquidity event inside range lacks displacement; continuation expectation invalid.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep followed by immediate consolidation and renewed bullish expansion aligned with HTFs.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 89,
+            "compression_score": 78,
+            "volatility_score": 61,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 35
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after brief consolidation.",
+            "regime_classification": "Post-Sweep Consolidation Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Reacceleration Phase",
+            "liquidity_interpretation": "Liquidity clearance followed by shallow time-based pullback; expansion resumes aligned with higher timeframe bias.",
+            "invalid_if": "Price breaks below consolidation with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate Asia sweep of session high followed by multi-hour sideways drift before London under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 81,
+            "compression_score": 76,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 44
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score below 40 with expansion_flag false indicates drift after sweep without displacement.",
+            "regime_classification": "Delayed Bearish Reversal Build",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Accumulation Phase",
+            "liquidity_interpretation": "Buy-side liquidity cleared in low-volume window; consolidation suggests build before directional reversal aligned with trend.",
+            "invalid_if": "Bullish expansion forms with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of low followed by 45-minute base formation and bullish reversal under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 49,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms reversal after consolidation.",
+            "regime_classification": "Delayed Bullish Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Intraday Accumulation",
+            "liquidity_interpretation": "Sell-side liquidity cleared; short consolidation builds base before expansion aligned with higher timeframe bias.",
+            "invalid_if": "Price closes below swept low with sustained contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate news spike sweep followed by 20-minute consolidation and bearish reversal under bearish HTF alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 83,
+            "compression_score": 75,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 31
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms reversal after distribution phase.",
+            "regime_classification": "Post-News Delayed Reversal",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Distribution Phase",
+            "liquidity_interpretation": "Liquidity cleared on spike; consolidation absorbs orders before reversal aligned with dominant trend.",
+            "invalid_if": "Bullish continuation breaks structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess sweep inside range with extended consolidation exceeding two hours and no displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 74,
+            "compression_score": 82,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 51
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms acceptance rather than reversal.",
+            "regime_classification": "Acceptance After Sweep",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Acceptance",
+            "liquidity_interpretation": "Time spent above level signals absorption; delayed reversal invalid in contraction regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep followed by tight flag against extreme under strong bullish trend alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 87,
+            "compression_score": 77,
+            "volatility_score": 55,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 34
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true indicates continuation structure rather than reversal.",
+            "regime_classification": "Flag Continuation After Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Continuation",
+            "liquidity_interpretation": "Consolidation against extreme signals continuation in expansion regime; delayed reversal invalid under strong alignment.",
+            "invalid_if": "Bearish displacement breaks flag base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia high with sharp 5m reversal signal that fails to retrace 50% and builds flag under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 73,
+            "volatility_score": 57,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 38
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after failed reversal attempt.",
+            "regime_classification": "Fake Bearish Reversal into Bullish Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Expansion",
+            "liquidity_interpretation": "Buy-side liquidity cleared; shallow retrace and flag formation confirm inducement of counter-trend sellers before expansion.",
+            "invalid_if": "Bearish displacement retraces beyond 50% with volatility contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess New York lunch reversal signal after morning sweep that is invalidated by PM continuation under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 59,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 27
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after reversal failure.",
+            "regime_classification": "Fake Bullish Reversal into Bearish Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "PM Expansion",
+            "liquidity_interpretation": "Sell-side liquidity inducement fails; continuation resumes aligned with higher timeframe bearish bias.",
+            "invalid_if": "Bullish expansion breaks prior structural high.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate news-driven V-shape reversal attempt that stalls and reclaims extreme under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 83,
+            "compression_score": 71,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 35
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Compression_score above 70. Volatility_score above 40 with expansion_flag true confirms expansion after reversal failure.",
+            "regime_classification": "News Fake Reversal Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "High Volatility Continuation",
+            "liquidity_interpretation": "Initial rejection induces early sellers; reclaim of extreme confirms continuation aligned with expansion regime.",
+            "invalid_if": "Price closes below sweep origin with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess fake reversal inside contraction regime with no sustained displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 69,
+            "compression_score": 78,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 52
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates contraction after sweep.",
+            "regime_classification": "Fake Reversal Range Noise",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Chop",
+            "liquidity_interpretation": "Reversal signal lacks displacement and structural follow-through; likely internal range oscillation.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep with mixed HTFs and shallow reversal retrace before continuation.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 62,
+            "compression_score": 72,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 46
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score slightly above 60. Compression_score above 70 and volatility_score above 40 with expansion_flag true indicates displacement but alignment conflict reduces conviction.",
+            "regime_classification": "Fake Reversal with HTF Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "Directional Uncertainty",
+            "liquidity_interpretation": "Shallow retrace after sweep suggests inducement but mixed higher timeframe bias weakens directional confidence.",
+            "invalid_if": "HTFs align and expansion sustains beyond next structural level.",
+            "layer2_signal": "restrict"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London open sweep of Asia low with immediate V-shape bullish reversal under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 87,
+            "compression_score": 72,
+            "volatility_score": 61,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate displacement after sweep.",
+            "regime_classification": "Immediate Bullish Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "V-Shape Displacement",
+            "liquidity_interpretation": "Sell-side liquidity cleared and instantly rejected; institutional participation confirms directional intent.",
+            "invalid_if": "Price revisits swept low with contraction and no displacement.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London open sweep of Asia high with instant bearish rejection under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 86,
+            "compression_score": 73,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 29
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms instant displacement following sweep.",
+            "regime_classification": "Immediate Bearish Reversal",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Touch-and-Go Rejection",
+            "liquidity_interpretation": "Buy-side liquidity cleared and immediately rejected; strong directional confirmation aligned with HTF bias.",
+            "invalid_if": "Bullish reclaim above swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate Asia session immediate reversal attempt from daily level without sufficient volume.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 68,
+            "compression_score": 75,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 47
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false indicates lack of displacement after sweep.",
+            "regime_classification": "Failed Immediate Reversal in Contraction",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Low-Volume Stall",
+            "liquidity_interpretation": "Liquidity probe lacks follow-through; Asia session conditions insufficient for sustained reversal.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess NY news-driven wick sweep with immediate reclaim of pre-news range under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 82,
+            "compression_score": 71,
+            "volatility_score": 65,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 33
+        },
+        "response": {
+            "analysis_text": "Trend_direction bullish with partial HTF alignment. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after sweep.",
+            "regime_classification": "NY Immediate Reversal Reclaim",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "News Whipsaw Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity cleared on spike; rapid reclaim of range validates immediate reversal under bullish bias.",
+            "invalid_if": "Price consolidates below sweep with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate strong impulse regime where immediate reversal wick fails and price continues lower under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 70,
+            "volatility_score": 67,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 26
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score at threshold and volatility_score above 40 with expansion_flag true confirms continuation after failed reversal attempt.",
+            "regime_classification": "Failed Immediate Reversal Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 80,
+            "risk_state": "Impulse Continuation",
+            "liquidity_interpretation": "Wick rejection insufficient in high-momentum regime; sell-side expansion continues aligned with HTF bias.",
+            "invalid_if": "Bullish displacement breaks prior structural high.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia low followed by immediate continuation lower under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 21
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms sustained displacement after liquidity sweep.",
+            "regime_classification": "Bearish Continuation After SSL Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Acceleration",
+            "liquidity_interpretation": "Sell-side liquidity clearance fuels continuation; no reversal signature present.",
+            "invalid_if": "Bullish displacement reclaims swept level with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia high followed by vertical continuation higher under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 87,
+            "compression_score": 73,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 36
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms expansion after BSL sweep.",
+            "regime_classification": "Bullish Continuation After BSL Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Institutional Expansion",
+            "liquidity_interpretation": "Buy-side liquidity acts as breakout fuel; continuation is default under aligned expansion regime.",
+            "invalid_if": "Bearish displacement closes below breakout base.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep of minor level inside range with no displacement under neutral context.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 71,
+            "compression_score": 78,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 49
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false indicates lack of continuation after sweep.",
+            "regime_classification": "Failed Continuation in Contraction",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Retention",
+            "liquidity_interpretation": "Liquidity clearance inside range lacks displacement; continuation invalid in contraction regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess sweep aligned bullish with HTFs but structure below optimal threshold.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 55,
+            "compression_score": 72,
+            "volatility_score": 50,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 44
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish but structure_score below 60 weakens structural strength. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement with structural risk.",
+            "regime_classification": "Weak Structure Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Structural Fragility",
+            "liquidity_interpretation": "Continuation present but weak structure increases probability of pullback or deeper correction.",
+            "invalid_if": "Price breaks below prior structural low with contraction.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep shallow consolidation forming flag and renewed bearish expansion under full alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 90,
+            "compression_score": 79,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after shallow consolidation.",
+            "regime_classification": "Bearish Flag Continuation After Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "Liquidity clearance followed by time-based pullback; expansion resumes aligned with higher timeframe bearish bias.",
+            "invalid_if": "Bullish displacement reclaims flag structure with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate Asia sweep of prior high followed by multi-hour consolidation above level under bearish HTF alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 82,
+            "compression_score": 77,
+            "volatility_score": 36,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 46
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score below 40 with expansion_flag false confirms acceptance rather than displacement.",
+            "regime_classification": "Delayed Bearish Reversal Setup",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Time-Based Distribution",
+            "liquidity_interpretation": "Buy-side liquidity cleared and time spent above level induces breakout participants before expected reversal aligned with higher timeframe bias.",
+            "invalid_if": "Bullish expansion sustains above consolidation with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of session low followed by 30-minute base and bullish reversal under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 73,
+            "volatility_score": 52,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 27
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after consolidation.",
+            "regime_classification": "London Delayed Bullish Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Accumulation Confirmation",
+            "liquidity_interpretation": "Sell-side liquidity cleared; short consolidation builds accumulation before expansion aligned with dominant trend.",
+            "invalid_if": "Price closes below swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate news spike sweep followed by tight flag against extreme under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 75,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 29
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true indicates continuation structure after sweep.",
+            "regime_classification": "Flag Continuation Misread as Delayed Reversal",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Continuation Dominance",
+            "liquidity_interpretation": "Consolidation against extreme in expansion regime signals continuation, not reversal, under strong alignment.",
+            "invalid_if": "Bullish displacement breaks prior structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess sweep inside range with structure below 60 and extended sideways action.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 54,
+            "compression_score": 81,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 53
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs and structure_score below 60. Compression_score above 70 and volatility_score below 40 confirms contraction without displacement.",
+            "regime_classification": "Delayed Reversal Invalid in Weak Structure",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Structural Weakness",
+            "liquidity_interpretation": "Liquidity clearance lacks structural backing; extended chop suggests no directional reversal edge.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "disable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep with mixed HTFs and shallow consolidation before bearish expansion.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 78,
+            "compression_score": 72,
+            "volatility_score": 51,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 32
+        },
+        "response": {
+            "analysis_text": "HTFs mixed while trend_direction bearish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement but alignment conflict reduces conviction.",
+            "regime_classification": "Delayed Reversal with HTF Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 65,
+            "risk_state": "Directional Conflict",
+            "liquidity_interpretation": "Shallow consolidation after sweep suggests build phase, but mixed higher timeframe bias weakens reversal probability.",
+            "invalid_if": "HTFs align and expansion sustains beyond structural low.",
+            "layer2_signal": "restrict"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia low with sharp bullish reversal signal that fails to retrace 50% and builds flag under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 86,
+            "compression_score": 74,
+            "volatility_score": 58,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 26
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after failed bullish reversal attempt.",
+            "regime_classification": "Fake Bullish Reversal into Bearish Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Reinforcement",
+            "liquidity_interpretation": "Sell-side liquidity inducement creates temporary bounce; shallow retrace confirms continuation aligned with higher timeframe bias.",
+            "invalid_if": "Bullish displacement retraces beyond 50% with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess New York sweep of London high with V-shape rejection that is immediately engulfed under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 73,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 39
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakout after reversal failure.",
+            "regime_classification": "Fake Bearish Reversal into Bullish Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "High Momentum Expansion",
+            "liquidity_interpretation": "Initial rejection induces sellers; engulfing displacement reclaims extreme confirming expansion regime.",
+            "invalid_if": "Bearish continuation breaks structural low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate news-driven sweep with shallow counter-move and continuation aligned with bearish HTF.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 83,
+            "compression_score": 72,
+            "volatility_score": 65,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms continuation after volatility spike.",
+            "regime_classification": "News Fake Reversal Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Volatility Expansion",
+            "liquidity_interpretation": "Short-lived reversal signal during news fails; sell-side expansion resumes aligned with higher timeframe direction.",
+            "invalid_if": "Bullish displacement reclaims pre-news range with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess fake reversal inside contraction regime with HTFs mixed and structure below 60.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 57,
+            "compression_score": 79,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 51
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms contraction without displacement.",
+            "regime_classification": "Fake Reversal Noise in Contraction",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Low-Conviction Chop",
+            "liquidity_interpretation": "Reversal signal lacks structural backing and higher timeframe agreement; continuation probability weak.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40 and HTFs align.",
+            "layer2_signal": "disable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep followed by deep test of extreme before continuation under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 88,
+            "compression_score": 76,
+            "volatility_score": 59,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 36
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after deep retest.",
+            "regime_classification": "Deep Test Fake Reversal Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Structural Reinforcement",
+            "liquidity_interpretation": "Deep retest of sweep extreme induces conservative sellers; expansion resumes aligned with higher timeframe bias.",
+            "invalid_if": "Bearish displacement breaks structural base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia low with instant bullish displacement and no consolidation under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate displacement after liquidity sweep.",
+            "regime_classification": "Immediate Bullish Reversal Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "High-Velocity Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity cleared and immediately rejected; no acceptance below level confirms institutional accumulation.",
+            "invalid_if": "Price returns below swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia high with instant bearish engulfing candle under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 87,
+            "compression_score": 73,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 27
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate rejection after sweep.",
+            "regime_classification": "Immediate Bearish Reversal Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Impulse Rejection",
+            "liquidity_interpretation": "Buy-side liquidity cleared and engulfed immediately; displacement confirms strong directional intent.",
+            "invalid_if": "Bullish reclaim above swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate Asia session sweep with quick rejection but volatility below 40 and no sustained displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 72,
+            "compression_score": 78,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 48
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates lack of sustained displacement.",
+            "regime_classification": "Failed Immediate Reversal in Contraction",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Low-Volume Rejection",
+            "liquidity_interpretation": "Initial rejection lacks volatility and follow-through; reversal edge invalid in contraction regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess NY news-driven sweep of prior day low with immediate reclaim under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 84,
+            "compression_score": 72,
+            "volatility_score": 67,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 25
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate reversal after sweep.",
+            "regime_classification": "NY Immediate Reversal from SSL",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "News Spike Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity flushed during news; rapid reclaim confirms institutional absorption and directional bias.",
+            "invalid_if": "Price consolidates below swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate high-momentum bearish regime where initial bullish rejection wick fails instantly and continuation resumes.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 85,
+            "compression_score": 71,
+            "volatility_score": 66,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms continuation after failed rejection.",
+            "regime_classification": "Immediate Reversal Failure Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Impulse Dominance",
+            "liquidity_interpretation": "Rejection wick insufficient in high-displacement regime; sell-side expansion resumes aligned with higher timeframe trend.",
+            "invalid_if": "Bullish displacement breaks prior structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia high followed by 90 minutes of tight overlapping candles under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 82,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 29
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score below 40 with expansion_flag false confirms contraction after liquidity sweep.",
+            "regime_classification": "Chop After Bearish BSL Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Distribution Pause",
+            "liquidity_interpretation": "Buy-side liquidity cleared but no bullish displacement forms; consolidation likely before continuation aligned with HTF bias.",
+            "invalid_if": "Bullish expansion develops with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia low followed by mid-session compression under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 79,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 26
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score below 40 and expansion_flag false indicates stall after sweep.",
+            "regime_classification": "Chop After Bullish SSL Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "Accumulation Pause",
+            "liquidity_interpretation": "Sell-side liquidity cleared; absence of bearish displacement suggests consolidation before continuation aligned with trend.",
+            "invalid_if": "Bearish expansion forms with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate dual-side sweep followed by tight balance during low-volatility window.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 73,
+            "compression_score": 83,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false confirms balanced order flow after sweep.",
+            "regime_classification": "Post-Sweep Balance Chop",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Dead Zone",
+            "liquidity_interpretation": "Both sides probed without directional acceptance; range likely persists until volatility returns.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess sweep with mixed HTFs and structure below 60 followed by sideways drift.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 55,
+            "compression_score": 76,
+            "volatility_score": 36,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 47
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates low-conviction consolidation after sweep.",
+            "regime_classification": "Chop After Sweep with Structural Weakness",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Low-Conviction Drift",
+            "liquidity_interpretation": "Liquidity event lacks structural and timeframe agreement; sideways conditions dominate.",
+            "invalid_if": "HTFs align and expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "disable"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep compression forming bear flag under full bearish alignment before renewed expansion.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 89,
+            "compression_score": 80,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after compression.",
+            "regime_classification": "Chop to Bearish Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "Liquidity clearance followed by time-based consolidation forms continuation structure aligned with higher timeframe trend.",
+            "invalid_if": "Bullish displacement reclaims flag base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London session sweeping only Asia low while Asia high remains untouched, followed by immediate bullish expansion.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 83,
+            "compression_score": 72,
+            "volatility_score": 57,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 20
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after one-sided sweep.",
+            "regime_classification": "One-Sided SSL Hunt with Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Confirmation",
+            "liquidity_interpretation": "Only sell-side liquidity cleared; highs remain as future target while bullish expansion confirms intent.",
+            "invalid_if": "Price closes below swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London session sweeping only Asia high while Asia low remains intact under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 85,
+            "compression_score": 71,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms bearish displacement after BSL sweep.",
+            "regime_classification": "One-Sided BSL Hunt with Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Reinforcement",
+            "liquidity_interpretation": "Buy-side liquidity cleared; lows remain untouched and bearish continuation is confirmed.",
+            "invalid_if": "Bullish displacement reclaims swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate New York targeting untouched side after London hunt under bullish HTF alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 79,
+            "compression_score": 73,
+            "volatility_score": 54,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 34
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after asymmetric targeting.",
+            "regime_classification": "Directional Finish After Asymmetric Hunt",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "High Conviction Continuation",
+            "liquidity_interpretation": "Untouched buy-side liquidity becomes target; expansion validates one-directional regime.",
+            "invalid_if": "Price retraces beyond 50% of expansion with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess double-hunt where same side is swept twice under bearish alignment with strong displacement.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 82,
+            "compression_score": 70,
+            "volatility_score": 52,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 30
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score at threshold and volatility_score above 40 with expansion_flag true confirms renewed displacement after repeated sweep.",
+            "regime_classification": "Double BSL Hunt Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 85,
+            "risk_state": "Bias Reinforcement",
+            "liquidity_interpretation": "Repeated buy-side liquidity clearance strengthens bearish continuation rather than signaling reversal.",
+            "invalid_if": "Bullish displacement breaks prior structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate asymmetric sweep with mixed HTFs and structure below 60 without sustained displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 58,
+            "compression_score": 75,
+            "volatility_score": 38,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 48
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms lack of directional acceptance.",
+            "regime_classification": "Asymmetric Hunt Without Confirmation",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Low Conviction",
+            "liquidity_interpretation": "One-sided liquidity event lacks structural strength and higher timeframe agreement; continuation probability weak.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40 and HTFs align.",
+            "layer2_signal": "disable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London targeting Asia BSL early followed by immediate bearish displacement under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 86,
+            "compression_score": 74,
+            "volatility_score": 61,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 25
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after BSL sweep.",
+            "regime_classification": "Morning BSL Raid Bearish Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Day Potential",
+            "liquidity_interpretation": "Asia buy-side liquidity used to fill institutional shorts; early high likely established.",
+            "invalid_if": "Bullish reclaim above swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess BSL taken at structural high in bullish trend followed by vertical continuation.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 89,
+            "compression_score": 73,
+            "volatility_score": 66,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 40
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms strong breakout after BSL sweep.",
+            "regime_classification": "BSL Discovery Expansion",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Vacuum Expansion",
+            "liquidity_interpretation": "Buy stops above structural high trigger rapid expansion; minimal resting liquidity above level.",
+            "invalid_if": "Bearish displacement closes below breakout base.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate BSL probe at range high with long upper wicks and no expansion.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 72,
+            "compression_score": 80,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 53
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral with neutral HTFs. Compression_score above 70 and volatility_score below 40. Expansion_flag false indicates absorption at range high.",
+            "regime_classification": "BSL Absorption Range Rejection",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Rotation",
+            "liquidity_interpretation": "Buy-side liquidity absorbed by passive sellers; no displacement confirms rotational regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess BSL sweep in bullish trend with structure below 60 and shallow follow-through.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 57,
+            "compression_score": 72,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 45
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish but structure_score below 60 weakens structural strength. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement with fragility.",
+            "regime_classification": "Weak Structure BSL Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Structural Risk",
+            "liquidity_interpretation": "Continuation present but poor structure increases probability of deeper pullback.",
+            "invalid_if": "Price breaks below prior structural low with contraction.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep consolidation above taken BSL followed by renewed bullish expansion aligned with HTFs.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 90,
+            "compression_score": 78,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 36
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after consolidation.",
+            "regime_classification": "BSL Support Shift Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reinforcement",
+            "liquidity_interpretation": "BSL taken and held; consolidation forms base before renewed expansion aligned with higher timeframe bias.",
+            "invalid_if": "Price closes below swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweeping Asia SSL during first hour with wick rejection and immediate bullish displacement under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 86,
+            "compression_score": 73,
+            "volatility_score": 59,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms displacement after SSL sweep.",
+            "regime_classification": "Morning Washout Bullish Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Accumulation Confirmation",
+            "liquidity_interpretation": "Asia sell-side liquidity used to fill institutional longs; immediate reclaim confirms reversal intent.",
+            "invalid_if": "Price closes below swept low with sustained bearish expansion.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London violent expansion through Asia SSL without rejection under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 67,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 19
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms sustained breakdown.",
+            "regime_classification": "SSL Panic Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Cascading Liquidation",
+            "liquidity_interpretation": "Sell-side liquidity acts as accelerant; no rejection confirms continuation impulse.",
+            "invalid_if": "Bullish displacement reclaims swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate NY targeting London low during news event with immediate V-shape reversal under bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 0,
+            "structure_score": 79,
+            "compression_score": 71,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction bullish with partial HTF alignment. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms reversal displacement.",
+            "regime_classification": "NYC Reversal from SSL",
+            "bias": "Bullish",
+            "confidence_percent": 85,
+            "risk_state": "Volatility Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity flushed during news; immediate reclaim confirms bullish intent.",
+            "invalid_if": "Price consolidates below swept level with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess SSL sweep followed by consolidation at lows without V-shape under bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 82,
+            "compression_score": 78,
+            "volatility_score": 45,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70 and volatility_score above 40 but expansion_flag false indicates acceptance at lows.",
+            "regime_classification": "SSL Acceptance for PM Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 85,
+            "risk_state": "Late-Day Setup",
+            "liquidity_interpretation": "Sell-side liquidity taken and price consolidates at low, signaling preparation for continuation lower.",
+            "invalid_if": "Bullish displacement breaks above consolidation with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate local SSL sweep above higher timeframe liquidity pool with mixed HTFs and weak structure.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 58,
+            "compression_score": 75,
+            "volatility_score": 37,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 46
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates low-conviction environment.",
+            "regime_classification": "SSL Sweep with HTF Magnet Conflict",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Directional Conflict",
+            "liquidity_interpretation": "Local sell-side liquidity cleared but mixed higher timeframe context weakens continuation edge.",
+            "invalid_if": "HTFs align and expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "disable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweeping Asia SSL then BSL within 30 minutes followed by tight 1-hour consolidation under neutral HTFs.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 76,
+            "compression_score": 84,
+            "volatility_score": 42,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 49
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70. Volatility_score above 40 but expansion_flag false confirms no directional acceptance after dual sweep.",
+            "regime_classification": "Morning Whipsaw Neutralization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Pre-Expansion Compression",
+            "liquidity_interpretation": "Both sides cleared rapidly; consolidation suggests energy build before next displacement.",
+            "invalid_if": "Expansion_flag becomes true with sustained break outside DSS extremes.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess high-impact news producing dual-side sweep followed by failed extreme breaks and range stabilization.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 72,
+            "compression_score": 77,
+            "volatility_score": 66,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 44
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score above 40 with expansion_flag false confirms stabilization after volatility purge.",
+            "regime_classification": "News DSS Stabilization",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Post-Volatility Settlement",
+            "liquidity_interpretation": "Dual-side clearance resets order book; lack of displacement confirms range-bound regime.",
+            "invalid_if": "Directional expansion holds outside DSS range with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate dual-side sweep during compression immediately preceding bullish breakout under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 87,
+            "compression_score": 81,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 35
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakout after purge.",
+            "regime_classification": "DSS Purge into Bullish Breakout",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Transition to Expansion",
+            "liquidity_interpretation": "Both sides cleared in compression phase; bullish displacement confirms expansion aligned with higher timeframe bias.",
+            "invalid_if": "Price re-enters DSS zone with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess dual-side sweep in bearish trend followed by immediate continuation lower without retrace.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 89,
+            "compression_score": 73,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms breakdown continuation.",
+            "regime_classification": "DSS Breakdown Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Commitment",
+            "liquidity_interpretation": "Dual-side clearance removes opposing participants; bearish expansion continues without retracement.",
+            "invalid_if": "Bullish displacement reclaims DSS midpoint with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate dual-side sweep with structure below 60 and mixed HTFs followed by sideways drift.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 52,
+            "compression_score": 78,
+            "volatility_score": 37,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 51
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms contraction and weak structure.",
+            "regime_classification": "DSS Structural Drift",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Low-Edge Environment",
+            "liquidity_interpretation": "Dual-side sweep lacks structural backing and timeframe agreement; sideways behavior dominates.",
+            "invalid_if": "HTFs align and expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "disable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia high followed by sustained bullish displacement with no deep retrace under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 88,
+            "compression_score": 73,
+            "volatility_score": 65,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 38
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after BSL sweep.",
+            "regime_classification": "Bullish Continuation After High Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Trend Expansion",
+            "liquidity_interpretation": "Buy-side liquidity used as breakout fuel; sustained displacement confirms continuation regime.",
+            "invalid_if": "Bearish displacement retraces more than 50% with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia low followed by sustained bearish continuation under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 87,
+            "compression_score": 72,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after SSL sweep.",
+            "regime_classification": "Bearish Continuation After Low Sweep",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Directional Momentum",
+            "liquidity_interpretation": "Sell-side liquidity clearance accelerates breakdown; no reversal signature present.",
+            "invalid_if": "Bullish displacement reclaims swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep of internal liquidity in range with weak displacement and contraction regime.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 74,
+            "compression_score": 81,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms contraction after sweep.",
+            "regime_classification": "Internal Sweep Without Continuation",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Persistence",
+            "liquidity_interpretation": "Internal liquidity event lacks displacement; continuation edge invalid in low-volatility environment.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess bullish-aligned sweep with structure below 60 and shallow follow-through.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 56,
+            "compression_score": 72,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 44
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish but structure_score below 60 weakens structural strength. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement with fragility.",
+            "regime_classification": "Fragile Continuation After Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Structural Risk",
+            "liquidity_interpretation": "Continuation present but poor structural base increases probability of corrective retrace.",
+            "invalid_if": "Price breaks below prior structural low with contraction.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep compression forming bullish flag under full bullish alignment before renewed expansion.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 90,
+            "compression_score": 80,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 37
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after flag formation.",
+            "regime_classification": "Bullish Flag Continuation After Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "Liquidity clearance followed by time-based consolidation; expansion resumes aligned with higher timeframe bias.",
+            "invalid_if": "Bearish displacement breaks flag base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London open sweep of Asia low with immediate bullish engulfing candle under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 89,
+            "compression_score": 73,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 23
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms instant displacement after sweep.",
+            "regime_classification": "Immediate Bullish Engulfing Reversal",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Impulse Reclaim",
+            "liquidity_interpretation": "Sell-side liquidity cleared and immediately reclaimed with strong body close; confirms reversal strength.",
+            "invalid_if": "Price revisits swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London open sweep of Asia high with immediate bearish displacement and no consolidation under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 66,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 27
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate rejection after sweep.",
+            "regime_classification": "Immediate Bearish Displacement",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "High-Velocity Rejection",
+            "liquidity_interpretation": "Buy-side liquidity cleared and instantly rejected; displacement confirms dominant bearish intent.",
+            "invalid_if": "Bullish reclaim above swept high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate Asia session wick sweep with fast rejection but volatility below threshold and no follow-through.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 70,
+            "compression_score": 79,
+            "volatility_score": 33,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 49
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false indicates lack of sustained displacement.",
+            "regime_classification": "Failed Immediate Reversal in Low Volatility",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Low-Volume Rejection",
+            "liquidity_interpretation": "Liquidity probe rejected but without volatility expansion; reversal edge weak in contraction regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess NY sweep of prior day low during news with immediate bullish reclaim under bullish HTF alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 72,
+            "volatility_score": 68,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 24
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms immediate reversal displacement.",
+            "regime_classification": "NY Immediate Reversal Reclaim",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "News Spike Reversal",
+            "liquidity_interpretation": "Sell-side liquidity flushed during news; rapid reclaim confirms absorption and bullish continuation intent.",
+            "invalid_if": "Price consolidates below swept level with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate high-momentum bearish regime where initial bullish rejection fails instantly and continuation resumes.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 86,
+            "compression_score": 71,
+            "volatility_score": 67,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms continuation after failed rejection.",
+            "regime_classification": "Immediate Reversal Failure Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Impulse Dominance",
+            "liquidity_interpretation": "Rejection wick insufficient in high-displacement regime; sell-side expansion resumes aligned with higher timeframe trend.",
+            "invalid_if": "Bullish displacement breaks prior structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia low followed by immediate bearish continuation under full bearish alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 89,
+            "compression_score": 75,
+            "volatility_score": 64,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 21
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after SSL sweep.",
+            "regime_classification": "Bearish Continuation Impulse",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Acceleration Phase",
+            "liquidity_interpretation": "Sell-side liquidity clearance fuels impulse continuation; no reversal acceptance observed.",
+            "invalid_if": "Bullish displacement reclaims swept level with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia high followed by sustained bullish continuation under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 88,
+            "compression_score": 74,
+            "volatility_score": 66,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 37
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after BSL sweep.",
+            "regime_classification": "Bullish Continuation Impulse",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Institutional Expansion",
+            "liquidity_interpretation": "Buy-side liquidity acts as breakout fuel; sustained displacement confirms continuation regime.",
+            "invalid_if": "Bearish displacement closes below breakout base with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate internal sweep during range with contraction and no sustained displacement.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 73,
+            "compression_score": 82,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 50
+        },
+        "response": {
+            "analysis_text": "Trend_direction neutral and HTFs neutral. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms lack of continuation.",
+            "regime_classification": "Continuation Invalid in Contraction",
+            "bias": "Neutral",
+            "confidence_percent": 75,
+            "risk_state": "Range Persistence",
+            "liquidity_interpretation": "Internal liquidity event lacks volatility expansion; continuation edge absent in balanced regime.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess bullish-aligned sweep with structure below 60 and moderate displacement.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 58,
+            "compression_score": 72,
+            "volatility_score": 49,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 43
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish but structure_score below 60 reduces structural quality. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms displacement with risk.",
+            "regime_classification": "Low-Structure Continuation",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Structural Fragility",
+            "liquidity_interpretation": "Continuation present but weak structure increases probability of corrective retrace.",
+            "invalid_if": "Price breaks below prior structural low with contraction.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate post-sweep shallow pullback forming bear flag under full bearish alignment before renewed expansion.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 90,
+            "compression_score": 80,
+            "volatility_score": 63,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 22
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after consolidation.",
+            "regime_classification": "Bearish Flag Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "Liquidity clearance followed by time-based consolidation; expansion resumes aligned with dominant bearish trend.",
+            "invalid_if": "Bullish displacement reclaims flag base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]
+[
+    {
+        "instruction": "Evaluate London sweep of Asia high followed by 60-minute sideways acceptance above level under bearish HTF alignment.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 83,
+            "compression_score": 78,
+            "volatility_score": 37,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 45
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Structure_score above 80 and compression_score above 70. Volatility_score below 40 with expansion_flag false indicates acceptance after liquidity sweep.",
+            "regime_classification": "Time-Based Distribution Before Bearish Reversal",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Delayed Distribution",
+            "liquidity_interpretation": "Buy-side liquidity cleared and time spent above level builds participation before expected bearish reversal aligned with HTF bias.",
+            "invalid_if": "Bullish expansion sustains above consolidation with volatility_score above 40.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess London sweep of Asia low followed by 45-minute base and delayed bullish reversal under full bullish alignment.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 86,
+            "compression_score": 74,
+            "volatility_score": 51,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 26
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms delayed displacement after base formation.",
+            "regime_classification": "Delayed Bullish Reversal from SSL",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Accumulation Confirmation",
+            "liquidity_interpretation": "Sell-side liquidity cleared; consolidation phase absorbs supply before expansion aligned with dominant trend.",
+            "invalid_if": "Price closes below swept low with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate news-driven sweep followed by shallow consolidation and continuation aligned with bearish HTF.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 84,
+            "compression_score": 73,
+            "volatility_score": 65,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 28
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bearish. Compression_score above 70 and volatility_score above 40 with expansion_flag true confirms continuation rather than reversal after sweep.",
+            "regime_classification": "Continuation Misread as Delayed Reversal",
+            "bias": "Bearish",
+            "confidence_percent": 90,
+            "risk_state": "Impulse Dominance",
+            "liquidity_interpretation": "Consolidation against extreme in expansion regime signals continuation aligned with HTF bias.",
+            "invalid_if": "Bullish displacement breaks prior structural high with contraction.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess sweep inside range with structure below 60 and extended sideways action under mixed HTFs.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 53,
+            "compression_score": 82,
+            "volatility_score": 34,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 52
+        },
+        "response": {
+            "analysis_text": "HTFs mixed and structure_score below 60. Compression_score above 70 and volatility_score below 40 with expansion_flag false confirms contraction without directional agreement.",
+            "regime_classification": "Invalid Delayed Reversal in Weak Structure",
+            "bias": "Neutral",
+            "confidence_percent": 50,
+            "risk_state": "Low-Edge Environment",
+            "liquidity_interpretation": "Liquidity event lacks structural and timeframe confirmation; sideways drift dominates.",
+            "invalid_if": "Expansion_flag becomes true with volatility_score above 40 and HTFs align.",
+            "layer2_signal": "disable"
+        }
+    },
+    {
+        "instruction": "Evaluate sweep followed by compression forming bull flag under full bullish alignment before renewed expansion.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 90,
+            "compression_score": 79,
+            "volatility_score": 62,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 34
+        },
+        "response": {
+            "analysis_text": "Trend_direction and both HTFs aligned bullish. Structure_score above 80 and compression_score above 70. Volatility_score above 40 with expansion_flag true confirms continuation after consolidation.",
+            "regime_classification": "Flag Continuation After Sweep",
+            "bias": "Bullish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Reacceleration",
+            "liquidity_interpretation": "Liquidity clearance followed by time-based consolidation; expansion resumes aligned with higher timeframe bias.",
+            "invalid_if": "Bearish displacement breaks flag base with contraction.",
+            "layer2_signal": "enable"
+        }
+    }
+]

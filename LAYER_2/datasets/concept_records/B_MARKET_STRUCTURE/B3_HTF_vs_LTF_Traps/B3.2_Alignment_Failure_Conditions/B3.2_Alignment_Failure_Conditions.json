@@ -1,0 +1,46 @@
+{
+  "concept_name": "Alignment Failure Conditions",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "transition",
+    "range"
+  ],
+  "volatility": "medium",
+  "session": "new_york",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "HTF and LTF structure are technically aligned.",
+    "One or more contextual fuel deficits exist: goal-fulfillment, low volume, or no inducement.",
+    "Continuation candle(s) fail to produce displacement.",
+    "Price stalls, reverses, or chops within structurally \"valid\" zone."
+  ],
+  "optional_conditions": [
+    "High ADR consumption at alignment moment.",
+    "Multiple prior alignments in this session have failed (regime signal).",
+    "HTF wick formation at the alignment zone within 1–2 HTF candles.",
+    "\"Too clean\" structure — straight-line moves on both HTF and LTF without intermediate sweeps."
+  ],
+  "false_positives": [
+    "Genuine multi-TF continuation post-inducement — discriminator: liquidity must have been swept BEFORE alignment.",
+    "Session-open expansion alignment — discriminator: timing within first 60 min of London/NY with displacement.",
+    "Post-news re-alignment — discriminator: occurs ≥30 min after release with HTF FVG formation."
+  ],
+  "failure_modes": [
+    "Slow Bleed: price grinds above/below alignment but fails to expand; trader holds losing position expecting continuation.",
+    "Liquidation Wick: sharp sweep of the aligned zone, then potentially continues in the original direction without the trader.",
+    "Time decay: trader holds aligned setup across session close, position liquidated during dead-zone reversal."
+  ],
+  "invalid_if": [
+    "HTF prints opposing CHoCH closing through last aligned swing.",
+    "Price closes a full HTF candle beyond the aligned target in opposite direction.",
+    "High-impact news prints opposing displacement >2× ATR.",
+    "LTF structure prints CHoCH against alignment direction with displacement."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B3_HTF_vs_LTF_Traps/B3.2_Alignment_Failure_Conditions/B3.2_Alignment_Failure_Conditions.md",
+  "schema_version": "1.0"
+}

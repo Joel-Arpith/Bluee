@@ -1,0 +1,49 @@
+{
+  "concept_name": "BOS Failures",
+  "concept_type": "structure",
+  "regime": [
+    "trend",
+    "transition",
+    "range"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "wick_only_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Wick-only violation of pivot with body close back inside (Wick Fakeout).",
+    "Unmitigated HTF POI within 5–15 pips of break level that price reverses from (HTF Wall Collision).",
+    "Broken pivot is interior to the prior impulse leg, not the dominant external swing (Internal/Swing Confusion).",
+    "High-impact news within ±15 minutes with mean-reversion to pre-news origin (News Inducement)."
+  ],
+  "optional_conditions": [
+    "Reclaim of broken level within 1 candle (accelerates failure classification).",
+    "Opposite-direction displacement candle within 3 candles of failed break.",
+    "FVG forming in the opposite direction shortly after the failed break.",
+    "HTF CHoCH printing in the opposite direction within 1–2 HTF candles.",
+    "Volume spike on the failure candle (especially for distribution-style failures)."
+  ],
+  "false_positives": [
+    "**Clean BOS with normal pullback**: deep retracement that does not reclaim — discriminator is body close back through pivot.",
+    "**Stop-hunt before BOS continuation**: liquidity sweep that precedes (not follows) the BOS — discriminator is sequence of pivot break vs sweep.",
+    "**CHoCH being misread as failed BOS**: actual structural reversal — discriminator is whether HTF bias has flipped.",
+    "**Range rotation**: failed-looking BOS inside an HTF range is rotation, not failure — discriminator is HTF range mapping."
+  ],
+  "failure_modes": [
+    "Trader classifies a slow-follow-through BOS as Wick Fakeout prematurely (before the 2-candle reclaim window completes).",
+    "HTF Wall Collision misdiagnosed when the actual reversal cause was news inducement or session change.",
+    "Internal/Swing Confusion mislabeled because the \"external\" pivot is itself part of a still-developing larger swing.",
+    "News Inducement attributed when actual cause was structural HTF reversal coinciding with release."
+  ],
+  "invalid_if": [
+    "Body close back through broken pivot within 2 candles (this confirms failure but invalidates the original BOS, not the failure classification).",
+    "HTF prints same-direction BOS or CHoCH that overrides the local failure context.",
+    "Failed-BOS direction is fully reversed by a clean opposite-direction BOS with displacement.",
+    "The very next valid BOS on the same level closes cleanly with displacement and no reclaim — invalidates the prior failure as recoverable."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B1_BOS_vs_CHoCH/B1.2_BOS_Failures/B1.2_BOS_Failures.md",
+  "schema_version": "1.0"
+}

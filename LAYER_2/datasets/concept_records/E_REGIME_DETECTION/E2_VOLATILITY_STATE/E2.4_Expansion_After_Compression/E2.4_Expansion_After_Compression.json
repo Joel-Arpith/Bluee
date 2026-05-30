@@ -1,0 +1,46 @@
+{
+  "concept_name": "E2.4 — Expansion After Compression",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "london",
+  "event": "liquidity_sweep",
+  "outcome": "ambiguous",
+  "necessary_conditions": [
+    "A prior compression state was detected and timestamped.",
+    "The compression block (high-low envelope) is explicitly stored as a reference.",
+    "ATR(14), bar-range, and volume series are available on the operating timeframe."
+  ],
+  "optional_conditions": [
+    "A scheduled catalyst aligns with the ignition bar (raises confidence the move is real, not noise).",
+    "Higher-timeframe regime was already `trend` or trending toward it (raises directional confidence).",
+    "Correlated assets fire ignition in the same direction within the same window."
+  ],
+  "false_positives": [
+    "**Looks like E2.4, is actually E2.5 (Sudden Volatility Shock):** the wide bar is event-driven and returns to pre-shock within 15–60 minutes — route to E2.5, not E2.4.",
+    "**Looks like E2.4, is actually a `fakeout`:** the bar pierces and closes outside the block but the next 2 bars revert inside; this is a false start / compression-wall hold, not ignition.",
+    "**Looks like E2.4, is actually E2.2 (sustained `expansion`):** ignition occurred earlier and we're already mid-expansion — don't relabel each new wide bar as fresh ignition; check the prior compression precondition.",
+    "**Looks like E2.4, is actually session-open gap noise:** the bar's wideness is a gap artifact and the in-session range is normal — require in-session confirmation."
+  ],
+  "failure_modes": [
+    "**The Chase:** entering on the ignition candle at market; fills at the worst price of the impulse, stops sit inside the compression block.",
+    "**The Premature Confirm:** treating the ignition candle as confirmed `trend` and sizing up immediately; ignition has a ~30% false-start rate (Tier 1 alone is well above 50%).",
+    "**The Compression-Wall Bounce:** fading the ignition on the thesis that \"the block will hold\"; this fades the regime change itself.",
+    "**The Wrong-Side Sweep:** acting on a Tier 1 probe in its initial direction — these often reverse and ignite the opposite side.",
+    "**The Stop-Inside-Block:** placing a stop inside the compression block on the assumption it will hold as support/resistance; the block is the very thing the impulse just invalidated."
+  ],
+  "invalid_if": [
+    "A confirming pullback fails — price closes back inside the compression block with body `>= 1.0×` ATR. Relabel the ignition as a `fakeout` and reinstate E2.1.",
+    "ATR collapses back below 0.75× baseline within `<= 3` bars of the ignition (compression reasserts itself).",
+    "The ignition is reclassified as exogenous shock (E2.5) once event data confirms it.",
+    "Acceptance completes and a stable directional regime forms — E2.4 is retired in favor of E2.2 / `trend`."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.4_Expansion_After_Compression/E2.4_Expansion_After_Compression.md",
+  "schema_version": "1.0"
+}

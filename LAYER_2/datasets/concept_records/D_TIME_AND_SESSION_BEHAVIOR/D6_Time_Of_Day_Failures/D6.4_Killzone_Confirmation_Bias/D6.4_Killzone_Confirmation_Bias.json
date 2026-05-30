@@ -1,0 +1,40 @@
+{
+  "concept_name": "Killzone Confirmation Bias",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "expansion",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A rigid clock-time entry/exit framework is in force.",
+    "Causality is attributed to the time coordinate rather than order flow.",
+    "An action or inaction driven by the clock (forced wait, time-based exit, off-hours abstention)."
+  ],
+  "optional_conditions": [
+    "Asymmetric tolerance for \"on-time\" vs. \"off-time\" turns.",
+    "Retroactive window-widening to preserve the theory.",
+    "A clean setup occurring outside approved hours."
+  ],
+  "false_positives": [
+    "**Real Open Reaction:** looks like a magic-time confirmation but is genuine open-volume flow; discriminator is presence of real participation change.",
+    "**London Injection:** looks like clock superstition but is a real liquidity event; discriminator is measurable volume injection.",
+    "**Structural Window Exit:** looks like a time-based exit but is price-structure driven; discriminator is whether BOS/exhaustion justifies it independent of the clock."
+  ],
+  "failure_modes": [
+    "Dismissing valid turns that occur off the exact clock time; only counting confirmations.",
+    "Missing clean pre-market entries while paralyzed waiting for the 09:30 wash.",
+    "Exiting valid positions at the window boundary right before they move.",
+    "Inability to act on clear setups during off-hours (opportunity cost)."
+  ],
+  "invalid_if": [
+    "A turn occurring well outside the stated window with order-flow confirmation (clock causality refuted).",
+    "A structurally valid setup or exit independent of the clock.",
+    "A symmetric evaluation of early and late turns dissolving the bias."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D6_Time_Of_Day_Failures/D6.4_Killzone_Confirmation_Bias/D6.4_Killzone_Confirmation_Bias.md",
+  "schema_version": "1.0"
+}

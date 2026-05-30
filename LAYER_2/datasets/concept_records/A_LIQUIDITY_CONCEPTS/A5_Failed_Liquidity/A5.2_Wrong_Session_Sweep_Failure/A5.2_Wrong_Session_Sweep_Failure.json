@@ -1,0 +1,44 @@
+{
+  "concept_name": "Wrong Session Sweep Failure",
+  "concept_type": "liquidity",
+  "regime": [],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Current GMT time falls inside a wrong-session window.",
+    "Sweep occurs at a recognized liquidity pool.",
+    "No scheduled high-impact event firing within ±10 min of the sweep.",
+    "No instrument-specific active-session reclassification applies."
+  ],
+  "optional_conditions": [
+    "Volume profile flat or decelerating at the sweep bar.",
+    "Spread widening rather than tightening.",
+    "Prior-session high/low already taken in earlier bars (sweep is incidental, not directional).",
+    "HTF (4H) trend unclear or transitional (no strong directional sponsorship even when desks return)."
+  ],
+  "false_positives": [
+    "**Looks like a wrong-session sweep, is actually a news-driven sweep:** RBA at 03:30 GMT, BOJ at 02:00 GMT, or any scheduled release during Asia creates institutional flow. Diagnosis: check the economic calendar before applying the disable.",
+    "**Looks like a wrong-session sweep, is actually a JPY-pair Asia setup:** USDJPY, AUDJPY, NZDJPY have Asia as their active session. Diagnosis: instrument-specific session mapping must be applied before clock-based classification.",
+    "**Looks like a wrong-session sweep, is actually a Friday close settlement move:** Friday 20:00–22:00 GMT closes can produce large mechanical moves that look like sweeps but are end-of-week rebalancing. Diagnosis: Friday late-session moves are NOT trade candidates regardless of disable status.",
+    "**Looks like a wrong-session sweep, is actually a valid pre-London Judas swing (06:45–07:00 GMT):** Late handover sweeps within 15 min of London open often ARE the Judas swing setup (A6.2/A6.4). Diagnosis: time-to-London-open < 15 min and Asia-range cluster present → treat as Judas pre-setup, not handover failure."
+  ],
+  "failure_modes": [
+    "**The Asia Day Trader:** Treats Asia-session sweeps of the prior day's high/low as the daily reversal signal. Gets stopped out when London re-takes the level with institutional size.",
+    "**The Late-Night Scalper:** Fades the 19:00 GMT high or low during late NY settlement. Settlement algos do not produce sustainable reversal moves; the fade gets clipped by the next algo run.",
+    "**The Pre-News Setup Trader:** Enters a sweep reversal 20 minutes before NFP because \"the level held.\" The news print negates the technical setup and produces an immediate stop-out.",
+    "**The Handover Ghost:** Enters on 06:30 GMT anticipatory wicks. London has not yet established direction; the wick is noise and London frequently sweeps the opposite side at open."
+  ],
+  "invalid_if": [
+    "Clock advances to 07:00 GMT or 13:00 GMT → disable lifts.",
+    "News-override criteria met (scheduled release + 5-min confirmation bar) → disable lifts.",
+    "Friday 20:00 GMT onward → all liquidity strategies disabled regardless of session (no override).",
+    "Holiday session (US holidays, UK bank holidays) → wrong-session disable extends to standard active windows."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/A_LIQUIDITY_CONCEPTS/A5_Failed_Liquidity/A5.2_Wrong_Session_Sweep_Failure/A5.2_Wrong_Session_Sweep_Failure.md",
+  "schema_version": "1.0"
+}

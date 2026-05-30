@@ -1,0 +1,194 @@
+[
+    {
+        "instruction": "Evaluate liquidity behavior at a prior day high sweep with expansion.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 82,
+            "compression_score": 74,
+            "volatility_score": 55,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 30
+        },
+        "response": {
+            "analysis_text": "Trend and both HTFs are aligned bearish. Structure_score is strong at 82. Compression_score above 70 indicates buildup. Volatility above 40 with expansion_flag true confirms displacement. External_sweep_flag true confirms liquidity collection.",
+            "regime_classification": "Stop Run with Expansion",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Expansion Active",
+            "liquidity_interpretation": "Buy-side liquidity collected above prior high followed by bearish displacement.",
+            "invalid_if": "Expansion_flag becomes false and price consolidates above sweep level.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess equal highs inside range without expansion.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 0,
+            "htf_2_trend_direction": 0,
+            "structure_score": 76,
+            "compression_score": 65,
+            "volatility_score": 38,
+            "expansion_flag": false,
+            "external_sweep_flag": false,
+            "session_low_proximity_score": 55
+        },
+        "response": {
+            "analysis_text": "Trend and HTFs neutral. Structure_score moderate. Compression below 70. Volatility below 40 and no expansion. No external sweep detected.",
+            "regime_classification": "Range Liquidity",
+            "bias": "Neutral",
+            "confidence_percent": 60,
+            "risk_state": "Balanced Range",
+            "liquidity_interpretation": "Equal highs acting as internal range liquidity without confirmed collection.",
+            "invalid_if": "Expansion_flag turns true with volatility above 40.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate stop run without displacement in bullish trend.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 85,
+            "compression_score": 72,
+            "volatility_score": 35,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 40
+        },
+        "response": {
+            "analysis_text": "Trend and HTFs aligned bullish. Structure strong at 85. Compression above 70. Volatility below 40 and no expansion. External_sweep_flag true indicates liquidity collection without displacement.",
+            "regime_classification": "Stop Run Without Displacement",
+            "bias": "Bullish",
+            "confidence_percent": 90,
+            "risk_state": "Absorption",
+            "liquidity_interpretation": "Sell-side liquidity collected below low with continuation bias due to lack of bearish displacement.",
+            "invalid_if": "Expansion_flag becomes true with bearish displacement.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Assess liquidity sweep counter to higher timeframe trend.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 68,
+            "compression_score": 71,
+            "volatility_score": 48,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 25
+        },
+        "response": {
+            "analysis_text": "Trend bullish but both HTFs bearish. Compression above 70. Volatility above 40 with expansion true. External sweep present. Mixed directional context reduces alignment confidence.",
+            "regime_classification": "Counter-HTF Expansion",
+            "bias": "Neutral",
+            "confidence_percent": 80,
+            "risk_state": "Conflict",
+            "liquidity_interpretation": "Liquidity collected but expansion against HTF bias creates instability.",
+            "invalid_if": "HTF alignment shifts or expansion stalls.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Evaluate failed liquidity break with low structure.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 42,
+            "compression_score": 60,
+            "volatility_score": 45,
+            "expansion_flag": true,
+            "external_sweep_flag": false,
+            "session_low_proximity_score": 70
+        },
+        "response": {
+            "analysis_text": "HTFs mixed. Structure_score below 50 weakens structural validity. Expansion true with volatility above 40. No external sweep confirmed.",
+            "regime_classification": "Failed Liquidity",
+            "bias": "Neutral",
+            "confidence_percent": 50,
+            "risk_state": "Structural Weakness",
+            "liquidity_interpretation": "Break attempt lacks structural strength and confirmed sweep.",
+            "invalid_if": "Structure_score improves above 60 with confirmed sweep.",
+            "layer2_signal": "disable"
+        }
+    },
+    {
+        "instruction": "Assess multi-candle compression into range high.",
+        "input": {
+            "trend_direction": 1,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 78,
+            "compression_score": 82,
+            "volatility_score": 50,
+            "expansion_flag": true,
+            "external_sweep_flag": false,
+            "session_low_proximity_score": 45
+        },
+        "response": {
+            "analysis_text": "Trend and HTFs aligned bullish. Compression_score high at 82. Volatility above 40 with expansion true. Structure moderate.",
+            "regime_classification": "Compression Breakout",
+            "bias": "Bullish",
+            "confidence_percent": 85,
+            "risk_state": "Breakout Risk",
+            "liquidity_interpretation": "Range high liquidity weakened by compression and expansion suggests continuation.",
+            "invalid_if": "Expansion_flag turns false with volatility drop.",
+            "layer2_signal": "enable"
+        }
+    },
+    {
+        "instruction": "Evaluate wick-only sweep without follow-through.",
+        "input": {
+            "trend_direction": 0,
+            "htf_1_trend_direction": 1,
+            "htf_2_trend_direction": 1,
+            "structure_score": 74,
+            "compression_score": 55,
+            "volatility_score": 42,
+            "expansion_flag": false,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 60
+        },
+        "response": {
+            "analysis_text": "HTFs aligned bullish but current trend neutral. Structure moderate. No expansion present. External sweep confirmed without displacement.",
+            "regime_classification": "Wick Sweep Absorption",
+            "bias": "Bullish",
+            "confidence_percent": 75,
+            "risk_state": "Delayed Expansion",
+            "liquidity_interpretation": "Sell-side liquidity collected with potential bullish continuation pending expansion.",
+            "invalid_if": "Volatility drops below 35 and no structure break occurs.",
+            "layer2_signal": "restrict"
+        }
+    },
+    {
+        "instruction": "Assess post-sweep expansion aligned with HTF.",
+        "input": {
+            "trend_direction": -1,
+            "htf_1_trend_direction": -1,
+            "htf_2_trend_direction": -1,
+            "structure_score": 88,
+            "compression_score": 75,
+            "volatility_score": 60,
+            "expansion_flag": true,
+            "external_sweep_flag": true,
+            "session_low_proximity_score": 20
+        },
+        "response": {
+            "analysis_text": "Trend and HTFs aligned bearish. Structure high at 88. Compression above 70. Volatility strong with expansion true. External sweep confirms liquidity collection.",
+            "regime_classification": "Post-Sweep Continuation",
+            "bias": "Bearish",
+            "confidence_percent": 92,
+            "risk_state": "Momentum Active",
+            "liquidity_interpretation": "Buy-side liquidity collected followed by sustained bearish expansion.",
+            "invalid_if": "Expansion stalls and volatility drops below 40.",
+            "layer2_signal": "enable"
+        }
+    }
+]

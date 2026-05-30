@@ -1,0 +1,48 @@
+{
+  "concept_name": "Compression Traps",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Compression environment established (declining ATR, overlapping candles, narrowing range).",
+    "Break of compression boundary printed.",
+    "Break candle fails displacement test (<2× compression ATR) OR retest fails.",
+    "Post-break behavior shows immediate reversal, magnet pull, or exhaustion."
+  ],
+  "optional_conditions": [
+    "Liquidity void exists within 1× ATR of boundary.",
+    "Multiple prior compression breaks have failed in recent sessions.",
+    "ADR consumption <50%.",
+    "Session timing in low-reliability window.",
+    "HTF context shows compression at range EQ or inside HTF range."
+  ],
+  "false_positives": [
+    "Valid expansion break — discriminator: ≥2× ATR break candle + FVG + sustained follow-through.",
+    "Inducement-confirmed compression release — discriminator: liquidity swept first, then expansion.",
+    "News-driven compression release — discriminator: macro event drives sustained move."
+  ],
+  "failure_modes": [
+    "Trader chases the break, immediate reversal traps at peak.",
+    "Trader buys the retest expecting confirmation, magnet effect liquidates.",
+    "Exhaustion breakout trap catches the last buyer/seller before violent reversal.",
+    "Repeated compression-trap losses across sessions."
+  ],
+  "invalid_if": [
+    "Vacuum reversal candle closes back inside compression with displacement.",
+    "HTF prints opposing CHoCH with displacement.",
+    "Price returns to compression EQ and holds for ≥3 candles.",
+    "Opposing FVG forms within 5 candles of break."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B5_No_Displacement_Breaks/B5.4_Compression_Traps/B5.4_Compression_Traps.md",
+  "schema_version": "1.0"
+}

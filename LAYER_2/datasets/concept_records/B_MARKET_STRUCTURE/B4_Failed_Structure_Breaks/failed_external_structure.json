@@ -1,0 +1,19 @@
+{
+  "concept_name": "Failed External Structure",
+  "concept_type": "structure",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.2,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B4_Failed_Structure_Breaks/failed_external_structure.md",
+  "schema_version": "1.0"
+}

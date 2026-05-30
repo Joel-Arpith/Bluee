@@ -1,0 +1,48 @@
+{
+  "concept_name": "E4.7 — Transition Lag / Late Recognition",
+  "concept_type": "regime",
+  "regime": [
+    "trend"
+  ],
+  "volatility": "high",
+  "session": "new_york",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ADR (Average Daily Range) series and current session open.",
+    "ATR(14) and rolling MA at working timeframe.",
+    "Anchored VWAP from session open.",
+    "Impulse-candle classifier (body, range, volume thresholds).",
+    "Phase tracker (Impulse / Pullback / Extension)."
+  ],
+  "optional_conditions": [
+    "Standard-deviation bands (Bollinger / Keltner) for distribution-distance measurement.",
+    "Volume profile to identify the prior leg's HVN/LVN structure (extension into LVN = higher Phase 3 risk).",
+    "Time-of-day weighting (late-session entries weighted heavier toward E4.7).",
+    "Historical statistics of post-3-impulse mean reversion in the instrument."
+  ],
+  "false_positives": [
+    "**Looks like E4.7, is actually E4.2:** the \"late\" entry is actually the FIRST retest of a freshly broken range — Phase 1, not Phase 3; do not label E4.7.",
+    "**Looks like E4.7, is actually E4.3:** ATR is rising, not declining post-signal — fresh `expansion`, not exhaustion.",
+    "**Looks like E4.7, is actually E4.9:** stacked confirmations followed by stop-outs are a failure cluster, not just a lag — escalate to E4.9.",
+    "**Looks like E4.7, is actually a HTF Phase 1:** LTF is in Phase 3 but HTF is in Phase 1 — HTF dominates.",
+    "**Looks like E4.7, is actually E4.8:** Daily trending, intraday extended — fractal conflict; the intraday extension may be a HTF pullback."
+  ],
+  "failure_modes": [
+    "**The Confirmation Addict:** \"I need 5 indicators to align\" — by the time they do, the move is over and the trader buys the climax.",
+    "**The Trend Chaser:** buying the 5th consecutive green candle, which is statistically the worst entry on the leg.",
+    "**The Daily Bias on 1-Minute:** Daily-bullish bias applied with 1-minute stops — a normal Daily breath (100-pip retracement) takes out the LTF stop.",
+    "**The Persistence Hodler:** refusing to acknowledge the regime change until price hits the HTF resistance — capitulating into the exact top.",
+    "**Phase-Blindness:** treating Phase 3 as Phase 1 because the textbook pattern looks the same — pattern recognition without phase context."
+  ],
+  "invalid_if": [
+    "Price retraces ≥ 75% to origin → withdraw E4.7, regime reset.",
+    "Higher-timeframe context demotes current LTF Phase 3 to HTF Phase 1 → demote label, the move may have HTF runway.",
+    "New consolidation forms within 10 bars and breaks in the same direction with E4.2-quality confirmations → withdraw label, treat as fresh setup."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.7_Transition_Lag_Late_Recognition/E4.7_Transition_Lag_Late_Recognition.md",
+  "schema_version": "1.0"
+}

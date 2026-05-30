@@ -1,0 +1,42 @@
+{
+  "concept_name": "London Session Manipulation",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "fake_breakout",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Clock window inside 02:00–05:00 EST.",
+    "A defined Asia range with stop clusters at the High/Low.",
+    "Opening volume injection seeking book depth on both sides.",
+    "Presence of liquidity pools (Asia and/or Frankfurt extremes) to be run."
+  ],
+  "optional_conditions": [
+    "A \"Pre-Open Press\" with price hugging one range side (inducement).",
+    "Frankfurt High/Low extremes available to be cleaned out.",
+    "A high-impact news release within the open window.",
+    "A quiet first hour signaling delayed injection."
+  ],
+  "false_positives": [
+    "**Genuine Break:** looks like a Judas Swing but does not reclaim within 2–5 candles; discriminator is reclaim vs. hold with sustained flow.",
+    "**Continuation Day:** looks like a failed reversal but is late-Asia momentum extended through London; discriminator is direction relative to prior session.",
+    "**Slow Open Real Move:** looks like noise to fade but is pre-injection quiet before the 03:30–04:00 EST drive; discriminator is the volume window."
+  ],
+  "failure_modes": [
+    "Entering on the \"confirmed\" Bell structure break: whipsaw as price hunts both local high and low before choosing.",
+    "Chasing the first 15-minute impulse: 100% retrace within 45–60 min (FALSE_START).",
+    "Forcing trades during the Slow Open: stopped by noise before the 03:30–04:00 EST real move.",
+    "Treating Frankfurt High/Low as a defended pivot: London opens and cleans the extremes."
+  ],
+  "invalid_if": [
+    "Sustained body-close break beyond the Asia extreme with no reclaim (genuine break).",
+    "A high-impact news release that overrides all prior technical structure.",
+    "Late-Asia trend acceleration through the London Close heuristic."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.7,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D2_London_Session_Manipulation/D2.1_London_Session_Manipulation/D2.1_London_Session_Manipulation.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,19 @@
+{
+  "concept_name": "Global Invalidation: Volatility Mismatch Failures",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "failure",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.2,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.10_Volatility_Mismatch_Failures/GLOBAL_INVALIDATION_VOLATILITY_MISMATCH.md",
+  "schema_version": "1.0"
+}

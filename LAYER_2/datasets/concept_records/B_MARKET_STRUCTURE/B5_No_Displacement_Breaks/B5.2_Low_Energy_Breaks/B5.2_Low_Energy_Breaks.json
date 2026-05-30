@@ -1,0 +1,48 @@
+{
+  "concept_name": "Low Energy Breaks",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "dead",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Sub-median ATR or sub-median volume environment.",
+    "Technically valid break printed during the low-energy window.",
+    "Lack of displacement, follow-through, or FVG.",
+    "Post-break chop, slow bleed, or reversal materializes."
+  ],
+  "optional_conditions": [
+    "Mid-day or Asia session timing.",
+    "Prior compression phase ≥30 candles.",
+    "HTF range context.",
+    "ADR consumption <50% by break time.",
+    "Pre-news quiet window."
+  ],
+  "false_positives": [
+    "Session-open expansion — discriminator: ATR/volume restored.",
+    "Compression-confirmed breakout — discriminator: ≥2× ATR break candle.",
+    "HTF-driven LTF weak break — discriminator: HTF displacement confirms."
+  ],
+  "failure_modes": [
+    "Trader treats geometry as signal, ignores energy context.",
+    "Slow-bleed BOS lulls trader into adding to losing position.",
+    "Compression-reversal trap catches breakout buyers at peak.",
+    "Repeated low-energy losses deplete capital before real session breakout."
+  ],
+  "invalid_if": [
+    "ATR/volume recovers and break direction is reversed with displacement.",
+    "Compression resolves opposite direction with ≥2× ATR candle.",
+    "HTF prints opposing CHoCH with displacement.",
+    "Session change brings impulsive reversal."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B5_No_Displacement_Breaks/B5.2_Low_Energy_Breaks/B5.2_Low_Energy_Breaks.md",
+  "schema_version": "1.0"
+}

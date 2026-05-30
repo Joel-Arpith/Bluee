@@ -1,0 +1,40 @@
+{
+  "concept_name": "NY Reversal Fallacy",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "structural_breakdown",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Trader holds a counter-trend \"NY reverses London\" expectation.",
+    "An established London directional trend into the NY open.",
+    "NY acting as accelerant (high-volume / news-driven) rather than reverser.",
+    "A mid-day pause or news spike misread as a reversal."
+  ],
+  "optional_conditions": [
+    "A high-impact 08:30 or 10:00 EST release.",
+    "London ADR consumption >60% before NY open.",
+    "A low-volatility lunch drift in the trend direction."
+  ],
+  "false_positives": [
+    "**Real Exhaustion Reversal:** looks like the fallacy but London left ADR headroom and price climaxes into HTF; discriminator is ADR consumption and rejection.",
+    "**True News Reversal:** looks like the trap but the release flips bias with sustained opposite flow; discriminator is pivot-clear-and-resume vs. sustained flip.",
+    "**Structural Lunch Reversal:** looks like the myth but a >50% body-close retrace occurs; discriminator is retrace depth."
+  ],
+  "failure_modes": [
+    "Counter-trend positioning into accelerating momentum; swept by late-session continuation.",
+    "Fading a pre-news move; news spike clears pivots then resumes the original path.",
+    "Expecting a lunch pullback; slow drift continuation bleeds the reversal entry."
+  ],
+  "invalid_if": [
+    "London ADR consumption <60% with a climactic HTF rejection (genuine reversal).",
+    "A news release producing a sustained directional flip.",
+    "A >50% body-close lunch retrace."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D6_Time_Of_Day_Failures/D6.3_NY_Reversal_Fallacy/D6.3_NY_Reversal_Fallacy.md",
+  "schema_version": "1.0"
+}

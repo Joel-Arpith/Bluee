@@ -1,0 +1,48 @@
+{
+  "concept_name": "Weak Structure Breaks",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Technically valid body close beyond pivot.",
+    "Weak displacement, small body, wick-heavy candle, or hanging close.",
+    "Absence of FVG or impulsive continuation.",
+    "Lack of conviction in following 1–2 candles."
+  ],
+  "optional_conditions": [
+    "Doji/spinning top printed at the break.",
+    "Following candle prints equal or larger opposing body.",
+    "Break occurs into an opposing HTF order block within 0.5× HTF ATR.",
+    "Volume divergence between break candle and prior trend.",
+    "Break aligns with B3.3 (HTF range) or B3.1 (counter-trend) contexts."
+  ],
+  "false_positives": [
+    "Genuine BOS with measured retracement — discriminator: displacement follows within 2 candles.",
+    "Compression-release break — discriminator: ≥2× ATR break candle (see B5.4).",
+    "Late-session valid continuation — discriminator: aligned with HTF inducement."
+  ],
+  "failure_modes": [
+    "Trader interprets weak close as valid BOS and enters; immediate reversal.",
+    "Buying the retest of a weak break — secondary entry into the opposing direction trap.",
+    "Stacking weak breaks across multiple levels — repeated losses.",
+    "Confusing distribution candles with continuation."
+  ],
+  "invalid_if": [
+    "Opposing candle ≥1× ATR closes back inside structure.",
+    "Distribution sequence prints: bearish/bullish candle larger than break candle in opposite direction.",
+    "HTF closes back inside prior range.",
+    "Next candle prints opposing FVG."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B4_Failed_Structure_Breaks/B4.2_Weak_Structure_Breaks/B4.2_Weak_Structure_Breaks.md",
+  "schema_version": "1.0"
+}

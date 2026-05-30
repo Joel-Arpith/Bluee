@@ -1,0 +1,37 @@
+{
+  "concept_name": "Late Entries After Confirmation",
+  "concept_type": "failure",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "bos",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "A valid original signal preceded the late entry.",
+    "Excessive confirmation was required before execution (extra close, extra bar, lagging indicator, or extra retest).",
+    "The resulting entry is exhausted, R:R-inverted, or in dead volatility.",
+    "At least one category driver is present (confirmation overrun, risk inversion, lag latency, or timing decay)."
+  ],
+  "optional_conditions": [
+    "Reliance on lagging indicators (MA/MACD) for confirmation (raises C4.003/C4.012 probability).",
+    "News-direction confirmation after the initial spike (raises C4.005 probability).",
+    "Manual lot-size calculation during a fast move (raises C4.010 slippage probability).",
+    "Waiting for a new structural low/high for a \"safe\" stop (raises C4.011 missed-opportunity probability)."
+  ],
+  "false_positives": [
+    "Patient pullback entry: discriminator is entry within 60% of the leg from the stop and a fresh (not mature) impulse.",
+    "Valid breakout retest: distinguished from C4.006 by live mid-session volatility rather than session decay.",
+    "Non-climactic strong close: distinguished from C4.002 by body < 2.5x ATR(14)."
+  ],
+  "failure_modes": [],
+  "invalid_if": [
+    "A fresh impulse reset (BOS count resets) with the entry within 60% of the new leg cancels the R:R-inversion basis (C4.007/C4.008).",
+    "A new high-volatility session open cancels the session-decay basis (C4.006).",
+    "Price retracing to restore a viable stop distance cancels the arbitrary-stop basis (C4.004)."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.65,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/C_FAILURE_PATTERN_MINING/C4_Late_Entries_After_Confirmation/C4.1_Late_Entries_After_Confirmation/C4.1_Late_Entries_After_Confirmation.md",
+  "schema_version": "1.0"
+}

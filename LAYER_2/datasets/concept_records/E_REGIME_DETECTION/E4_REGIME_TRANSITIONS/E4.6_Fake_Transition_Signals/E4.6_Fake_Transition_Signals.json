@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.6 — Fake Transition Signals",
+  "concept_type": "regime",
+  "regime": [
+    "range",
+    "trend",
+    "transition"
+  ],
+  "volatility": "high",
+  "session": "dead",
+  "event": "liquidity_sweep",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Level inventory (range edges, swing points, neckline horizontals, round numbers).",
+    "Candle anatomy detector (body / wick percentages).",
+    "Bar-count tracker for the post-trigger window.",
+    "Session tagging incl. `dead`, `pre_news`, `post_news`."
+  ],
+  "optional_conditions": [
+    "Economic calendar feed for news-hook detection.",
+    "Options-strike map (gamma walls) for round-number qualification.",
+    "Order-flow / footprint showing rejection at the probe extreme.",
+    "Cross-asset confirmation (e.g. correlated pair did NOT break) — high conviction."
+  ],
+  "false_positives": [
+    "**Looks like E4.6, is actually E4.2:** displacement body ≥ 50%, above-average volume, role flip on retest — real Range → Trend.",
+    "**Looks like E4.6, is actually E4.5:** drift past the level on sub-average volume with no decisive reclaim — Paper Tiger, not manipulated sweep.",
+    "**Looks like E4.6, is actually E4.3:** the expansion candle is the start of a Step-Change vol transition, not a sweep — wait for vol regime to stabilize.",
+    "**Looks like E4.6, is actually E4.10:** every signal cancels every other signal — uncertainty window, not a manipulation event.",
+    "**Looks like E4.6, is actually a stop-and-reverse trend:** the break sweeps liquidity AND continues — distinguish by whether the reclaim closes back inside."
+  ],
+  "failure_modes": [
+    "**The Headline Chaser:** clicking buy on a news spike — fills at 50-pip spread, immediate retracement, instant loss.",
+    "**The Level Trader:** resting buy-stops one pip above resistance — provides exit liquidity for smart money at the top tick.",
+    "**The Signal Junkie:** trusting indicator signals that are themselves driven by the fake price move — lagging signals on manipulated price equal lagging losses.",
+    "**Inside-Bar Long:** entering long off the post-sweep inside bar inside the prior range — that inside bar is the pause before the actual reversal.",
+    "**Round-Number Magnet Chase:** chasing the 5-pip break of a big figure — the figure is where options dealers transact, not where retail trends start."
+  ],
+  "invalid_if": [
+    "Time-Price Confirmation (≥ 30 min beyond level) → withdraw E4.6, accept the break as real.",
+    "Trigger candle's wick is ≤ 40% AND next-bar body extends beyond the trigger high/low → withdraw E4.6, re-evaluate as E4.2.",
+    "Higher-timeframe `continuation` print in break direction → demote E4.6 severity; the HTF may absorb the LTF probe."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.6_Fake_Transition_Signals/E4.6_Fake_Transition_Signals.md",
+  "schema_version": "1.0"
+}

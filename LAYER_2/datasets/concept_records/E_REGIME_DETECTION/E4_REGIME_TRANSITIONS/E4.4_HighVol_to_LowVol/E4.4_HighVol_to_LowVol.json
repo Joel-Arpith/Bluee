@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.4 — High-Vol to Low-Vol Transition",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "range",
+    "trend"
+  ],
+  "volatility": "high",
+  "session": "post_news",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "ATR(14) and rolling-mean ATR series.",
+    "Inside-bar detector.",
+    "Volume series (for participation withdrawal confirmation).",
+    "Session tagging including `post_news` and `dead`."
+  ],
+  "optional_conditions": [
+    "Order-book depth feed (direct confirmation of dealer pullback).",
+    "Cross-asset vol (VIX, MOVE) returning to baseline (raises conviction of regime stability).",
+    "Time-since-last-news input.",
+    "Calendar of holidays / early closes."
+  ],
+  "false_positives": [
+    "**Looks like E4.4, is actually `dead` session:** ATR contraction during scheduled lunch lull — routine, not a regime transition.",
+    "**Looks like E4.4, is actually E4.10:** vol falls AND signals cancel — uncertainty window, not a clean high→low transition.",
+    "**Looks like E4.4, is actually E4.6:** single Inside Bar after a shock followed by immediate trend resumption — `fakeout` of calm, not collapse.",
+    "**Looks like E4.4, is actually E4.1:** ATR contraction at a trending extreme driven by structural exhaustion, not by liquidity withdrawal — Trend → Range, not High-Vol → Low-Vol.",
+    "**Looks like E4.4, is actually pre-positioning calm:** vol drops because the next high-impact event is < 30 minutes away — see `pre_news`."
+  ],
+  "failure_modes": [
+    "**The Bottom Picker:** buying because price \"stopped crashing\" inside an Air Pocket — bears are reloading, not gone.",
+    "**The Premature Tighten:** tightening stops to the now-narrow ATR after the Cliff — the first aftershock wick hits a stop that yesterday's wider stop would have survived.",
+    "**The Normalization Bias:** trading the next day as \"normal Tuesday\" after a central-bank intervention or invasion — structure has re-priced, prior levels are gone.",
+    "**Inside-Coil Fade:** fading the Inside Coil as range — coils after shocks are continuation patterns more often than reversal patterns.",
+    "**Stale-Level Trading:** entering against levels drawn before the shock — those levels are no longer the active structural skeleton."
+  ],
+  "invalid_if": [
+    "Volume spike > 2× declining-volume baseline during the bleed → withdraw E4.4, re-evaluate as fresh `expansion` (potential E4.3 print).",
+    "Inside Coil resolves into a wide-range close beyond the coil extreme → withdraw E4.4, label `continuation`.",
+    "ATR resumes upward slope within 4 hours → withdraw label; the \"calm\" was a pause, not a regime."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.4_HighVol_to_LowVol/E4.4_HighVol_to_LowVol.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,19 @@
+{
+  "concept_name": "Global Invalidation: High-Vol → Low-Vol Transition",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "success",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.2,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.4_HighVol_to_LowVol/GLOBAL_INVALIDATION_FALSE_CALM.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.9 — Transition-Induced Failure Clusters",
+  "concept_type": "regime",
+  "regime": [
+    "transition",
+    "trend",
+    "range"
+  ],
+  "volatility": "unstable",
+  "session": "new_york",
+  "event": "fake_breakout",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Trade journal / blotter at trade-by-trade resolution with timestamps and per-asset tagging.",
+    "Rolling drawdown computation per session.",
+    "Active regime-label feed (E4.1 through E4.8) for root-cause attribution.",
+    "Account-level risk caps with hard-lock enforcement."
+  ],
+  "optional_conditions": [
+    "Trader-state input (subjective measures of focus, fatigue, tilt).",
+    "Time-of-day weighting — late-session clusters are more dangerous than morning clusters.",
+    "Per-strategy expectancy windows for distinguishing cluster from baseline variance.",
+    "Cross-asset correlation lookup to detect \"same risk twice\" hidden in different tickers."
+  ],
+  "false_positives": [
+    "**Looks like E4.9, is actually random variance:** three losses inside a system whose drawdown distribution comfortably contains 3-loss streaks — measure against historical baseline.",
+    "**Looks like E4.9, is actually E4.7:** the losses are all late entries — escalate from E4.7 if losses persist, but the root is the late-entry pathology.",
+    "**Looks like E4.9, is actually E4.6 spamming:** each loss is a separate `fakeout` chase — the cluster signature is real but root is fake-signal addiction.",
+    "**Looks like E4.9, is actually a single bad setup compounded:** three losses on three sub-setups of one master setup that has been invalidated — escalate to setup-level review, not asset lock.",
+    "**Looks like E4.9, is actually E4.3 unaccounted:** stops calibrated on pre-`expansion` regime hit on normal price action in new regime — parameter dilution failure, not cluster pathology."
+  ],
+  "failure_modes": [
+    "**The Martingale Recovery:** doubling size on trade 3 after 2R loss — when trade 3 fails, drawdown is 4R and the psychological damage is permanent.",
+    "**The Thesis Rigidness:** holding \"Weekly bullish\" view and buying every dip while 4H structure breaks down — Monthly correction wipes the account before the Weekly thesis is even tested.",
+    "**The Hurry:** lost the morning → \"fix it before close\" → desperation entries on D-grade setups → more losses.",
+    "**The Reversal Chain:** stopped long, flips short, stopped short, flips long — broadening formation hunts both sides; the trader is the prey.",
+    "**Sizing Numbness:** continuing baseline size after 2 losses — third trade has hidden tail risk because regime confidence is destroyed."
+  ],
+  "invalid_if": [
+    "Cool-down completed AND fresh analysis produced → withdraw E4.9 lock on that asset.",
+    "Root-cause regime label (E4.1/E4.6/E4.8) is invalidated (e.g. regime confirmed to be different from what the trader perceived) → release lock early ONLY with explicit override and reduced sizing.",
+    "Session ends → clear intraday E4.9 tags; swing-system E4.9 persists 24 hours regardless of session boundary."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.9_Transition_Induced_Failure_Clusters/E4.9_Transition_Induced_Failure_Clusters.md",
+  "schema_version": "1.0"
+}

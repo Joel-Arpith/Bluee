@@ -1,0 +1,48 @@
+{
+  "concept_name": "Time-Based Structure Failure",
+  "concept_type": "structure",
+  "regime": [
+    "range",
+    "transition",
+    "trend"
+  ],
+  "volatility": "low",
+  "session": "asia",
+  "event": "liquidity_sweep",
+  "outcome": "failure",
+  "necessary_conditions": [
+    "Break occurs within an identified low-reliability time window.",
+    "Volume and ATR are sub-median.",
+    "No HTF displacement supports the break.",
+    "Post-break behavior shows crawl, reversal, or flickering."
+  ],
+  "optional_conditions": [
+    "Multiple prior failed breaks in this time window across recent sessions.",
+    "ADR <50% consumed at break.",
+    "HTF range context.",
+    "Holiday or partial-day session.",
+    "Profit-taking signature near session close."
+  ],
+  "false_positives": [
+    "Asia-session HTF-aligned setup — discriminator: HTF context established before window.",
+    "News-driven lunch break — discriminator: sustained displacement.",
+    "Session-close fade trade — discriminator: next session confirms."
+  ],
+  "failure_modes": [
+    "Trader enters during Asia, chopped by crab market.",
+    "Lunch entry liquidated by structural flickering.",
+    "Session-close break reverses during dead inter-session, position held overnight loses.",
+    "Repeated time-window losses deplete capital before high-participation breakouts."
+  ],
+  "invalid_if": [
+    "Next high-participation session reverses break direction with displacement.",
+    "HTF closes opposite direction beyond pivot.",
+    "Vacuum reversal during dead inter-session.",
+    "Structural flickering \"erases\" the level structurally."
+  ],
+  "visual_tags": [],
+  "confidence_score": 1.0,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/B_MARKET_STRUCTURE/B5_No_Displacement_Breaks/B5.3_Time_Based_Failure/B5.3_Time_Based_Failure.md",
+  "schema_version": "1.0"
+}

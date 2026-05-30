@@ -1,0 +1,43 @@
+{
+  "concept_name": "E5.9 — Conflicting Regime Signals",
+  "concept_type": "invalidation",
+  "regime": [],
+  "volatility": "unstable",
+  "session": "overlap",
+  "event": "conflict",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "At least 3 classifier modules are running and publishing labels per bar.",
+    "A dominance ruleset exists in machine-readable form.",
+    "Per-asset correlation reliability scores are available (for the Correlation Breakdown check)."
+  ],
+  "optional_conditions": [
+    "E5.4 (Transition Ambiguity) is also active — common pairing, often joint disable.",
+    "E5.5 (Structural Breakdown) is also active — structure module is the most common contradictor when it fires."
+  ],
+  "false_positives": [
+    "**Looks like E5.9, is actually E5.4:** the disagreement is across time, not at the same instant. Route to E5.4.",
+    "**Looks like E5.9, is actually E5.8:** one of the modules is operating on stale data. Route to E5.8 first; re-evaluate E5.9 after data restored.",
+    "**Looks like E5.9, is actually E5.5:** the structure module is correctly emitting \"broken\" while others lag — this is structural failure, not conflict.",
+    "**Looks like E5.9, is actually E5.10:** the Same-Bar Both-Direction trigger immediately escalates."
+  ],
+  "failure_modes": [
+    "**The Bias Selection:** trader picks the module that agrees with their pre-formed direction and ignores the others.",
+    "**The Pulse Trade:** trader enters on a momentum spike while structure is still rangebound; momentum decays into the next bar.",
+    "**The Hedging Purgatory:** trader opens opposing positions in the same asset to \"play both sides\" of the conflict — guaranteed loss equal to spread.",
+    "**The Boiling Frog:** expansion fires inside structural balance and trader treats it as continuation; it is consumption of range liquidity.",
+    "**The Hollow Breakout:** compression coexists with a directional break; the break has no momentum behind it because the regime is not yet directional.",
+    "**The Technical Purist Failure:** trader trusts structural sequence alone and is run over by momentum.",
+    "**The Momentum Chaser Failure:** trader trusts momentum alone and is reversed by structural respect."
+  ],
+  "invalid_if": [
+    "A dominance rule that resolves the conflict comes into force (e.g., volatility flips to `expansion` and the dominance ruleset hands it priority).",
+    "All conflicting modules realign for `>= 2` bars.",
+    "E5.10 supersedes."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.8,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E5_STRATEGY_INVALIDATION/E5.9_Conflicting_Regime_Signals/E5.9_Conflicting_Regime_Signals.md",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,49 @@
+{
+  "concept_name": "E4.8 — Mixed Regime Overlap",
+  "concept_type": "regime",
+  "regime": [
+    "trend",
+    "range",
+    "transition"
+  ],
+  "volatility": "unstable",
+  "session": "london",
+  "event": "bos",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Multi-timeframe regime tagging (≥ 3 nested timeframes).",
+    "Both trend logic and range logic instantiated and observable per bar.",
+    "Moving averages (e.g. 20, 50, 200) at working timeframe.",
+    "Broadening-pattern detector (HH/LL alternation with range expansion)."
+  ],
+  "optional_conditions": [
+    "HTF-LTF alignment score (single scalar summarizing conflict severity).",
+    "Volume-by-price (HVN/LVN) at working timeframe — chop concentrates at HVNs.",
+    "Choppiness Index for redundant confirmation.",
+    "Cross-asset confirmation (correlated pair in same conflict raises conviction)."
+  ],
+  "false_positives": [
+    "**Looks like E4.8, is actually E4.1:** structure is overlapping AND ATR contracting AND CHoCH printed — Trend → Range transition, not mixed regime.",
+    "**Looks like E4.8, is actually E4.10:** signals cancel without fractal conflict — uncertainty window at a single scale, not multi-scale conflict.",
+    "**Looks like E4.8, is actually E4.3:** vol expanding in both directions because the regime is transitioning low→high — Step Change masquerading as megaphone.",
+    "**Looks like E4.8, is actually E4.9:** conflict produces a cluster of stop-outs — escalate to E4.9 if losses are accruing.",
+    "**Looks like E4.8, is actually a HTF pullback:** Daily trend with normal HTF pullback printing on M15 — not conflict, just nested pullback."
+  ],
+  "failure_modes": [
+    "**The Timeframe Blender:** taking Daily-bullish bias and trading 5-min entries — chopped by every Hourly correction.",
+    "**The Bias Confirmation:** ignoring the opposing signal because it contradicts the held bias — the market exploits exactly the ignored signal.",
+    "**The Hedging Illusion:** buying AND selling simultaneously to \"stay flat\" inside a Diamond — both legs killed by spread, swap, and broadening vol.",
+    "**MA-Spaghetti Trend Trade:** taking MA-cross signals while the MAs are intertwined — every cross is immediately uncrossed.",
+    "**Grinding-Trend Continuation:** treating overlapping HHs/HLs as trend and sizing for trend R/R — actual move is range, R/R is range R/R."
+  ],
+  "invalid_if": [
+    "One of the three Re-enable triggers (Fanning, Channel, Resolution) fires → withdraw E4.8 and accept the winning regime label.",
+    "Higher-timeframe regime label flips to match working timeframe → conflict resolved by HTF realignment.",
+    "Full Retracement fails to print for ≥ 12 bars AND directional progress > 1.0× ADR → grinding trend was actually trend; withdraw label."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E4_REGIME_TRANSITIONS/E4.8_Mixed_Regime_Overlap/E4.8_Mixed_Regime_Overlap.md",
+  "schema_version": "1.0"
+}

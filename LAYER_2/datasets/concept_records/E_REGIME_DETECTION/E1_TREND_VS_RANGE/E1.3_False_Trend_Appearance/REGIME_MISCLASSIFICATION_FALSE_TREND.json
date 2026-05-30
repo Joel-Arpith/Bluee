@@ -1,0 +1,22 @@
+{
+  "concept_name": "Regime Misclassification: False Trend Appearance",
+  "concept_type": "regime",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "expansion",
+  "outcome": "unresolved",
+  "necessary_conditions": [],
+  "optional_conditions": [],
+  "false_positives": [
+    "**The \"Boomerang\":** Trading a breakout in this regime usually triggers a stop-loss just before price slowly grinds back in your direction (but you are already out).",
+    "**Trendline Bait:** Perfect trendlines are often respected 3-4 times just to build liquidity for a massive counter-trend flush."
+  ],
+  "failure_modes": [],
+  "invalid_if": [],
+  "visual_tags": [],
+  "confidence_score": 0.25,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E1_TREND_VS_RANGE/E1.3_False_Trend_Appearance/REGIME_MISCLASSIFICATION_FALSE_TREND.md",
+  "schema_version": "1.0"
+}

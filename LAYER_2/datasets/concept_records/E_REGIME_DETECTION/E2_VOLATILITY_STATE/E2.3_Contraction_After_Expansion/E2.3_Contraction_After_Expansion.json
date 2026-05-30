@@ -1,0 +1,45 @@
+{
+  "concept_name": "E2.3 — Contraction After Expansion",
+  "concept_type": "regime",
+  "regime": [
+    "transition"
+  ],
+  "volatility": "high",
+  "session": "london",
+  "event": "fake_breakout",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "The prior expansion event is logged (impulse candle, broken level, magnitude).",
+    "ATR(14), volume, and bar-fit calculations available on the operating timeframe.",
+    "The reference level that was broken is explicitly identified and tracked."
+  ],
+  "optional_conditions": [
+    "Higher-timeframe structure shows the broken level was significant (raises stakes — both acceptance and rejection carry larger follow-through).",
+    "Order-book reload data shows passive liquidity rebuilding on the new side (favors acceptance path).",
+    "Correlated assets are also in post-shock contraction (raises probability of synchronized re-expansion)."
+  ],
+  "false_positives": [
+    "**Looks like E2.3, is actually E2.1 (Low Volatility Compression):** ATR is similarly suppressed but there is no recent impulse — this is benign baseline compression, not aftershock.",
+    "**Looks like E2.3, is actually E2.7 (Volatility Decay):** ATR is bleeding down post-impulse but the slope is gradual over 10+ bars rather than collapsing within 5 — that's decay, not the inside-bar collapse signature.",
+    "**Looks like E2.3, is actually `continuation`:** the contraction is actually a healthy pullback with structure (impulse + retrace 38–62% + rejection wick at level) — route to E2.4 continuation, not unresolved contraction.",
+    "**Looks like E2.3, is actually E2.5 (Sudden Volatility Shock):** the impulse was a single-bar spike that returned to origin — relabel as Tier 1 shock, retire E2.3."
+  ],
+  "failure_modes": [
+    "**The V-Bottom Anticipation:** assuming the contraction will resolve back through the impulse direction because \"it always retraces\"; ignores that this contraction may be acceptance of a new range.",
+    "**The Safe Entry Illusion:** treating the tight contraction as a low-risk entry zone with a tight stop; in fact liquidity is zero and tiny noise hits the stop.",
+    "**The Level Bounce Reflex:** trading the broken level like an untested S/R; it is no longer S/R, it is a battleground.",
+    "**The Premature Reversal:** fading the impulse during contraction on a \"exhaustion\" thesis; the impulse direction wins the acceptance path more often than the rejection path when volume confirms.",
+    "**The Inside-Bar Breakout Chase:** acting on the first poke outside the contraction range without volume — these probes are routinely two-sided and unreliable."
+  ],
+  "invalid_if": [
+    "Any of the re-enable paths complete (acceptance, rejection, or re-expansion).",
+    "Time-decay: more than 12 bars on the operating timeframe pass without resolution; relabel as E2.1 compression and treat the impulse as historical.",
+    "The broken level is no longer relevant (a new impulse moves price >2× ATR away from it).",
+    "Higher-timeframe regime classifier reclassifies the entire impulse + contraction as a single transition event — defer to E4."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.9,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/E_REGIME_DETECTION/E2_VOLATILITY_STATE/E2.3_Contraction_After_Expansion/E2.3_Contraction_After_Expansion.md",
+  "schema_version": "1.0"
+}

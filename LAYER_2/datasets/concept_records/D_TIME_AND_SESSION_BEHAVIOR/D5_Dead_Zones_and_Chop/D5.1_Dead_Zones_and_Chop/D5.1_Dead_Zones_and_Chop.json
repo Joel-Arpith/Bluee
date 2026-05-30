@@ -1,0 +1,41 @@
+{
+  "concept_name": "Dead Zones and Chop",
+  "concept_type": "session",
+  "regime": [],
+  "volatility": "any",
+  "session": "any",
+  "event": "compression",
+  "outcome": "unresolved",
+  "necessary_conditions": [
+    "Clock or event window with suppressed/absent institutional participation.",
+    "Volume and/or spread readings consistent with a liquidity vacuum.",
+    "Price structure that looks tradeable but lacks follow-through."
+  ],
+  "optional_conditions": [
+    "A pre-FOMC ping-pong box.",
+    "A bank holiday thinning counterparty depth.",
+    "A narrow 5–10 pip accumulation range inviting scalps.",
+    "A passive Asia drift filling limit orders."
+  ],
+  "false_positives": [
+    "**Scheduled-Event Spike:** looks like a vacuum wick but is real news flow; discriminator is a calendar event and sustained volume.",
+    "**Volume-Backed Break:** looks like a Lunch Trap but body-closes with above-baseline volume; discriminator is volume confirmation.",
+    "**Absorption Decline:** looks like a Knife Catch but bids absorb; discriminator is visible absorption vs. low-bid slicing."
+  ],
+  "failure_modes": [
+    "Breakout trades during lunch: local break then mean return chops both stops.",
+    "Trading the Witching Hour: 5–10× spread kills positions without price moving.",
+    "Buying support in a low-volume melt-down: no absorption, price slices through (Knife Catch).",
+    "Sub-spread scalping: range <10× spread yields net loss even at 50% win rate."
+  ],
+  "invalid_if": [
+    "A scheduled high-impact event injecting sustained directional volume into the window.",
+    "A volume-backed body-close break inside a flagged dead zone.",
+    "Visible bid absorption converting a Knife Catch into genuine support."
+  ],
+  "visual_tags": [],
+  "confidence_score": 0.7,
+  "source_image": null,
+  "source_research_file": "LAYER_1_COMBINED/D_TIME_AND_SESSION_BEHAVIOR/D5_Dead_Zones_and_Chop/D5.1_Dead_Zones_and_Chop/D5.1_Dead_Zones_and_Chop.md",
+  "schema_version": "1.0"
+}
