@@ -1,1 +1,9 @@
-*.zip
+.venv/
+venv/
+layer1_venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
+*.pkg
